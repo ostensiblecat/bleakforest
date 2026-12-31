@@ -3,7 +3,7 @@
    (or in the <head> with defer:           <script src="js/back-to-top.js" defer></script>)
 
    Uses the #back-to-top button if the page already has one; otherwise it adds the button itself,
-   so the script tag is all a page needs. Styling comes from the #back-to-top rules in CSS/styles.css. */
+   so the script tag is all a page needs. Styling comes from the #back-to-top rules in css/styles.css. */
 
 (function () {
     'use strict';

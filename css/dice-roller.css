@@ -1,5 +1,5 @@
 /* Bleak Forest Engine – Dice Roller styles
-   Loaded after CSS/styles.css. Text and background colours inherit from the site stylesheet;
+   Loaded after css/styles.css. Text and background colours inherit from the site stylesheet;
    only the dice carry their own colours (the custom properties on .roller below). */
 
 .roller { --bone: #e9e0cb; --bone-shade: #cfc3a6; --ink: #1f1a16; --edge: #3a2f27;

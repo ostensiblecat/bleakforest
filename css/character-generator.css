@@ -1,5 +1,5 @@
 /* Bleak Forest Engine – Character Generator styles
-   Loaded after CSS/styles.css. Text and background colours inherit from the site stylesheet;
+   Loaded after css/styles.css. Text and background colours inherit from the site stylesheet;
    only the dice carry their own colours (the custom properties on .chargen below).
    Every selector starts with .chargen so nothing here can affect other pages. */
 

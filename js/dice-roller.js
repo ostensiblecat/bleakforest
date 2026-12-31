@@ -4,7 +4,7 @@
 
    The sigil image is white on a transparent background. It is used as an SVG mask, so the
    sigil is drawn in whatever colour the die's ink is (dark on bone dice, cream on the Wyrd die).
-   To change its colour, change --ink / --wyrd-ink in CSS/dice-roller.css.
+   To change its colour, change --ink / --wyrd-ink in css/dice-roller.css.
 
    Danger Die rolls (any roll with the Wyrd die ticked) are read in full: Special Events, the
    Still Watch table and the encounter tables are rolled automatically, and every result links
