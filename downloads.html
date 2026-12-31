@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Downloads</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <style>
+        .download-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4em; margin: 1.2em 0 2em; }
+        @media (max-width: 760px) { .download-grid { grid-template-columns: 1fr; } }
+        .download-card { border: 1px solid rgba(255,255,255,0.12); border-radius: 6px; padding: 0.9em 1em 1em; background: rgba(255,255,255,0.025); }
+        .download-card h3 { margin: 0 0 0.4em; font-size: 1.35em; }
+        .download-card img { display: block; width: 100%; height: auto; border-radius: 3px; margin-bottom: 0.7em; background: #fff; }
+        .download-card p { margin: 0 0 0.6em; }
+        .download-card .file-meta { font-size: 0.9em; opacity: 0.8; }
+        .download-card .download-link { font-size: 1.1em; }
+        .download-card .download-link::before { content: "⬇ "; }
+</style>
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+</head>
+<body>
+<!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Downloads</h3>
+        <ul>
+            <li><a href="#rules-downloads">Rules and Licence</a></li>
+            <li><a href="#map-downloads">Maps and Play Sheets</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html" aria-current="page">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+
+    <!-- MAIN BOOK PAGE -->
+    <main>
+        <div class="top-title">
+            <div class="crest">
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+                <h1>Bleak Forest</h1>
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            </div>
+            <h2>Site: Downloads</h2>
+            <h2>Created by Johnathan L. Bingham</h2>
+        </div>
+<section id="downloads-intro">
+<h1>Downloads</h1>
+<p>Everything on this page is free to download, print and use at your table. The System Reference Document and the licence cover the Open Content you may build on; the maps are for play.</p>
+</section>
+        <img src="images/ornamental-divider1.png" alt="">
+<section id="rules-downloads">
+<h2>Rules and Licence</h2>
+<div class="download-grid">
+<div class="download-card">
+<h3>System Reference Document</h3>
+<p>The core rules mechanics, the Paths Arcane and the Creature Compendium, in neutral wording, as Open Content.</p>
+<p class="file-meta">Version 1.0 · A4 · PDF</p>
+<p><a class="download-link" href="Assets/Bleak-Forest-Engine-SRD-v1.0.pdf" target="_blank" download>Download the PDF</a> · <a href="srd.html">Read it online</a></p>
+</div>
+
+<div class="download-card">
+<h3>Bleak Forest Game Engine Open-ish License v1.0</h3>
+<p>What you may use from the Bleak Forest Engine in your own games, what you may not, and the note to include when you publish.</p>
+<p class="file-meta">Version 1.0 (September 2026) · 2 pages · PDF</p>
+<p><a class="download-link" href="BFEngineLicense.pdf" target="_blank" download>Download the PDF</a> · <a href="BFLicense-1.html">Read it online</a></p>
+</div>
+
+</div>
+</section>
+        <img src="images/ornamental-divider1.png" alt="">
+<section id="map-downloads">
+<h2>Maps and Play Sheets</h2>
+<p>Four A3 sheets, one for each scale of play, from the whole region down to a single fight. Each one nests inside the one above it (see <a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a>).</p>
+<div class="download-grid">
+<div class="download-card">
+<a href="Assets/BFE_Overland_A3_Map_Dashboard_Template_v1_discovered_map.pdf" target="_blank"><img src="images/downloads/BFE_Overland_A3_Map_Dashboard_Template_v1_discovered_map.jpg" alt="Preview of the Overland Map" loading="lazy"></a><h3>Overland Map</h3>
+<p>A discovered map of 8 km Overland hexes for the whole road, with trackers for the day, Watch, weather, Ruin die and Still Watch, and a key for terrain, settlements and sites.</p>
+<p class="file-meta">A3 portrait · PDF</p>
+<p><a class="download-link" href="Assets/BFE_Overland_A3_Map_Dashboard_Template_v1_discovered_map.pdf" target="_blank" download>Download the PDF</a></p>
+</div>
+
+<div class="download-card">
+<a href="Assets/BFE_Operational_A3_Map_Dashboard_Template_v1_discovered_map.pdf" target="_blank"><img src="images/downloads/BFE_Operational_A3_Map_Dashboard_Template_v1_discovered_map.jpg" alt="Preview of the Operational Map" loading="lazy"></a><h3>Operational Map</h3>
+<p>A discovered map of 2 km Operational hexes for one area, with the same trackers and a key for local terrain, conditions, routes, settlements and sites.</p>
+<p class="file-meta">A3 portrait · PDF</p>
+<p><a class="download-link" href="Assets/BFE_Operational_A3_Map_Dashboard_Template_v1_discovered_map.pdf" target="_blank" download>Download the PDF</a></p>
+</div>
+
+<div class="download-card">
+<a href="Assets/BFE_Exploration_A3_Map_Template_v1.pdf" target="_blank"><img src="images/downloads/BFE_Exploration_A3_Map_Template_v1.jpg" alt="Preview of the Exploration Map" loading="lazy"></a><h3>Exploration Map</h3>
+<p>One Operational hex split into 500 m Exploration hexes, with boxes for the location, the Watch, Danger rolls, starting distance and the time to cross a hex.</p>
+<p class="file-meta">A3 landscape · PDF</p>
+<p><a class="download-link" href="Assets/BFE_Exploration_A3_Map_Template_v1.pdf" target="_blank" download>Download the PDF</a></p>
+</div>
+
+<div class="download-card">
+<a href="Assets/BFE_Combat_A3_Map_Template_v1.pdf" target="_blank"><img src="images/downloads/BFE_Combat_A3_Map_Template_v1.jpg" alt="Preview of the Combat Map" loading="lazy"></a><h3>Combat Map</h3>
+<p>One 125 m Encounter hex split into 31.25 m Combat hexes and 8 m melee hexes, with a round tracker, range bands and movement per round.</p>
+<p class="file-meta">A3 landscape · PDF</p>
+<p><a class="download-link" href="Assets/BFE_Combat_A3_Map_Template_v1.pdf" target="_blank" download>Download the PDF</a></p>
+</div>
+
+</div>
+</section>
+
+ </main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+
+// Close the menu after jumping to a section on this page (mobile)
+sidebar.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', closeSidebar);
+});
+</script>
+
+
+    <script src="js/back-to-top.js"></script>
+</body>
+</html>

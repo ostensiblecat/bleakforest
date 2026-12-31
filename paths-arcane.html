@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bleak Forest Engine: The Arcane Framework</title>
+<link href="CSS/styles.css" rel="stylesheet"/>
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+</head>
+<body>
+     <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+   
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html" aria-current="page">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+
+<!-- MAIN BOOK PAGE -->
+<main>
+<div class="top-title">
+<div class="crest">
+<img alt="Sigil" class="title-sigil" src="images/BFSigil3.png"/>
+<h1>Bleak Forest</h1>
+<img alt="Sigil" class="title-sigil" src="images/BFSigil3.png"/>
+</div>
+<h2>Paths Arcane: The Arcane Framework</h2>
+<h2>Created by Johnathan L. Bingham</h2>
+</div>
+<img alt="Necromancer" class="coming-soon" src="images/Haruspisy spell.png"/>
+<section aria-labelledby="arcane-index-title" class="reference-index" id="arcane-index"><h2 id="arcane-index-title">Paths Arcane Index</h2><div class="reference-index-grid"><div class="reference-index-group"><h3><a href="#introduction">General Arcane Rules</a></h3><ul><li><a href="#introduction">Arcane Framework</a></li><li><a href="#known-workings">Known Workings</a></li><li><a href="#components-vs-vitality-as-a-resource">Components vs. Vitality</a></li><li><a href="#arcane-burn-and-extremis">Arcane Burn and Extremis</a></li><li><a href="#standard-spells">Standard Spells &amp; Imbued Items</a></li><li><a href="#components">Components</a></li><li><a href="focus-objects.html">Focus Objects</a></li></ul></div>
+
+<div class="reference-index-group"><h3><a href="alchemy.html#alchemy-overview">Alchemy</a></h3><ul><li><a href="alchemy.html#alchemy-acid-burn">Acid Burn</a></li><li><a href="alchemy.html#alchemy-alchemists-fire">Alchemist’s Fire</a></li><li><a href="alchemy.html#alchemy-distillation-of-shadows">Distillation of Shadows</a></li><li><a href="alchemy.html#alchemy-draught-of-fortitude">Draught of Fortitude</a></li><li><a href="alchemy.html#alchemy-elixir-of-arcane-sight">Elixir of Arcane Sight</a></li><li><a href="alchemy.html#alchemy-elixir-of-elements">Elixir of Elements</a></li><li><a href="alchemy.html#alchemy-night-eyes-potion">Night Eyes Potion</a></li><li><a href="alchemy.html#alchemy-vigour-draught">Vigour Draught</a></li><li><a href="alchemy.html#alchemy-restorative-balm">Restorative Balm</a></li><li><a href="alchemy.html#alchemy-oil-of-enervation">Oil of Enervation</a></li><li><a href="alchemy.html#alchemy-potion-of-invigoration">Potion of Invigoration</a></li><li><a href="alchemy.html#alchemy-oil-of-petrification">Oil of Petrification</a></li><li><a href="alchemy.html#alchemy-philosophers-tincture">Philosopher’s Tincture</a></li><li><a href="alchemy.html#alchemy-quickening-salve">Quickening Salve</a></li><li><a href="alchemy.html#alchemy-oil-of-armoured-skin">Oil of Armoured Skin</a></li><li><a href="alchemy.html#alchemy-major-transformation-elixir">Major Transformation Elixir</a></li><li><a href="alchemy.html#alchemy-minor-transformation-elixir">Minor Transformation Elixir</a></li><li><a href="alchemy.html#alchemy-transmutation-potion">Transmutation Potion</a></li><li><a href="alchemy.html#alchemy-veiled-eyes-potion">Veiled Eyes Potion</a></li></ul></div>
+
+<div class="reference-index-group"><h3><a href="arcana.html#spell-list">Arcana Spells</a></h3><ul><li><a href="arcana.html#spell-acid-spray">Acid Spray</a></li><li><a href="arcana.html#spell-alter-weather">Alter Weather</a></li><li><a href="arcana.html#spell-befuddle">Befuddle</a></li><li><a href="arcana.html#spell-blind">Blind</a></li><li><a href="arcana.html#spell-camouflage">Camouflage</a></li><li><a href="arcana.html#spell-charm">Charm</a></li><li><a href="arcana.html#spell-corrosive-mist">Corrosive Mist</a></li><li><a href="arcana.html#spell-dispel">Dispel</a></li><li><a href="arcana.html#spell-enchant-item">Enchant Item</a></li><li><a href="arcana.html#spell-enervate-drain-stat">Enervate (Drain) Stat</a></li><li><a href="arcana.html#spell-farseer">Farseer</a></li><li><a href="arcana.html#spell-fear">Fear</a></li><li><a href="arcana.html#spell-fierceness">Fierceness</a></li><li><a href="arcana.html#spell-flame-touch">Flame Touch</a></li><li><a href="arcana.html#spell-fireball">Fireball</a></li><li><a href="arcana.html#spell-frost-bolt">Frost Bolt</a></li><li><a href="arcana.html#spell-haste">Haste</a></li><li><a href="arcana.html#spell-hold-creature">Hold Creature</a></li><li><a href="arcana.html#spell-identify">Identify</a></li><li><a href="arcana.html#spell-inferno">Inferno</a></li><li><a href="arcana.html#spell-invisibility">Invisibility</a></li><li><a href="arcana.html#spell-insect-swarm">Insect Swarm</a></li><li><a href="arcana.html#spell-jump">Jump</a></li><li><a href="arcana.html#spell-light">Light</a></li><li><a href="arcana.html#spell-lightning-bolt">Lightning Bolt</a></li><li><a href="arcana.html#spell-mend">Mend</a></li><li><a href="arcana.html#spell-night-eyes">Night Eyes</a></li><li><a href="arcana.html#spell-permanence">Permanence</a></li><li><a href="arcana.html#spell-polymorph">Polymorph</a></li><li><a href="arcana.html#spell-remote-viewing">Remote Viewing</a></li><li><a href="arcana.html#spell-respite">Respite</a></li><li><a href="arcana.html#spell-sanctuary">Sanctuary</a></li><li><a href="arcana.html#spell-shadow-weave">Shadow Weave</a></li><li><a href="arcana.html#spell-shield">Shield</a></li><li><a href="arcana.html#spell-slow-creature">Slow Creature</a></li><li><a href="arcana.html#spell-slow-fall">Slow Fall</a></li><li><a href="arcana.html#spell-succour">Succour</a></li><li><a href="arcana.html#spell-summon-animal">Summon Animal</a></li><li><a href="arcana.html#spell-summon-barrier">Summon Barrier</a></li><li><a href="arcana.html#spell-summon-mist">Summon Mist</a></li><li><a href="arcana.html#spell-sustenance-create-food-and-water">Sustenance (Create Food and Water)</a></li><li><a href="arcana.html#spell-tree-step">Tree Step</a></li><li><a href="arcana.html#spell-vampiric-touch">Vampiric Touch</a></li><li><a href="arcana.html#spell-whispering-wind">Whispering Wind</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="conjuration.html#conjuration-overview">Conjuration Workings</a></h3><ul><li><a href="conjuration.html#conjuration-banish-entity-exorcism-focus">Banish Entity (Exorcism Focus)</a></li><li><a href="conjuration.html#conjuration-bind-entity-binding-focus">Bind Entity (Binding Focus)</a></li><li><a href="conjuration.html#conjuration-summon-entity-summoning-focus">Summon Entity (Summoning Focus)</a></li><li><a href="conjuration.html#conjuration-rebuke-entity-exorcism-focus">Rebuke Entity (Exorcism Focus)</a></li><li><a href="conjuration.html#conjuration-interrogate-binding-focus">Interrogate (Binding Focus)</a></li><li><a href="conjuration.html#conjuration-anoint-exorcism-focus">Anoint (Exorcism Focus)</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="sigilcraft.html#sigilcraft-overview">1st Order Sigils</a></h3><ul><li><a href="sigilcraft.html#sigil-brand-of-tracing">Brand of Tracing</a></li><li><a href="sigilcraft.html#sigil-glyph-of-sensing">Glyph of Sensing</a></li><li><a href="sigilcraft.html#sigil-glyph-of-warning">Glyph of Warning</a></li><li><a href="sigilcraft.html#sigil-rune-of-warding">Rune of Warding</a></li><li><a href="sigilcraft.html#sigil-sigil-of-silence">Sigil of Silence</a></li><li><a href="sigilcraft.html#sigil-ward-of-holding">Ward of Holding</a></li><li><a href="sigilcraft.html#sigil-ward-of-protection">Ward of Protection</a></li><li><a href="sigilcraft.html#sigil-ward-of-stone">Ward of Stone</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="sigilcraft.html#sigilcraft-overview">2nd Order Sigils</a></h3><ul><li><a href="sigilcraft.html#sigil-glyph-of-vision">Glyph of Vision</a></li><li><a href="sigilcraft.html#sigil-rune-of-binding">Rune of Binding</a></li><li><a href="sigilcraft.html#sigil-rune-of-ensnarement">Rune of Ensnarement</a></li><li><a href="sigilcraft.html#sigil-rune-of-unmaking">Rune of Unmaking</a></li><li><a href="sigilcraft.html#sigil-sigil-of-traversal">Sigil of Traversal</a></li><li><a href="sigilcraft.html#sigil-sigil-of-vaulting">Sigil of Vaulting</a></li><li><a href="sigilcraft.html#sigil-ward-of-mirrors">Ward of Mirrors</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="sigilcraft.html#sigilcraft-overview">3rd Order Sigils</a></h3><ul><li><a href="sigilcraft.html#sigil-rune-of-dominion">Rune of Dominion</a></li><li><a href="sigilcraft.html#sigil-rune-of-fate">Rune of Fate</a></li><li><a href="sigilcraft.html#sigil-sigil-of-the-void">Sigil of the Void</a></li><li><a href="sigilcraft.html#sigil-ward-of-sundering">Ward of Sundering</a></li><li><a href="sigilcraft.html#sigil-ward-of-unbreaking">Ward of Unbreaking</a></li><li><a href="sigilcraft.html#sigil-ward-of-the-dragon">Ward of the Dragon</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="healing-arts.html#1st-order-healing-powers">1st Order Healing</a></h3><ul><li><a href="healing-arts.html#healing-bind-wound">Bind Wound</a></li><li><a href="healing-arts.html#healing-calm-the-flesh">Calm the Flesh</a></li><li><a href="healing-arts.html#healing-soothe">Soothe</a></li><li><a href="healing-arts.html#healing-staunch">Staunch</a></li><li><a href="healing-arts.html#healing-poultice">Poultice</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="healing-arts.html#2nd-order-healing-powers">2nd Order Healing</a></h3><ul><li><a href="healing-arts.html#healing-mend-flesh">Mend Flesh</a></li><li><a href="healing-arts.html#healing-set-bone">Set Bone</a></li><li><a href="healing-arts.html#healing-purge">Purge</a></li><li><a href="healing-arts.html#healing-fortify">Fortify</a></li><li><a href="healing-arts.html#healing-restore-attribute">Restore Attribute</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="healing-arts.html#3rd-order-healing-powers">3rd Order Healing</a></h3><ul><li><a href="healing-arts.html#healing-full-mend">Full Mend</a></li><li><a href="healing-arts.html#healing-restore-life">Restore Life</a></li><li><a href="healing-arts.html#healing-deep-purge">Deep Purge</a></li><li><a href="healing-arts.html#healing-sever-the-wound">Sever the Wound</a></li><li><a href="healing-arts.html#healing-wellspring">Wellspring</a></li><li><a href="healing-arts.html#healing-restoration">Restoration</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="psionics.html#psionic-order-1st-order-powers">1st Order Psionic Powers</a></h3><ul><li><a href="psionics.html#psionic-ember-will">Ember Will</a></li><li><a href="psionics.html#psionic-flame-spark">Flame Spark</a></li><li><a href="psionics.html#psionic-mental-fog">Mental Fog</a></li><li><a href="psionics.html#psionic-mind-blast">Mind Blast</a></li><li><a href="psionics.html#psionic-mind-touch">Mind Touch</a></li><li><a href="psionics.html#psionic-pain-touch">Pain Touch</a></li><li><a href="psionics.html#psionic-psychic-shield">Psychic Shield</a></li><li><a href="psionics.html#psionic-sense-presence">Sense Presence</a></li><li><a href="psionics.html#psionic-telekinetic-push">Telekinetic Push</a></li><li><a href="psionics.html#psionic-thought-brand">Thought Brand</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="psionics.html#psionic-order-2nd-order-powers">2nd Order Psionic Powers</a></h3><ul><li><a href="psionics.html#psionic-body-surge">Body Surge</a></li><li><a href="psionics.html#psionic-compel">Compel</a></li><li><a href="psionics.html#psionic-esp">ESP</a></li><li><a href="psionics.html#psionic-mind-crush">Mind Crush</a></li><li><a href="psionics.html#psionic-psionic-ward">Psionic Ward</a></li><li><a href="psionics.html#psionic-pyrokinesis">Pyrokinesis</a></li><li><a href="psionics.html#psionic-sear">Sear</a></li><li><a href="psionics.html#psionic-telekinesis">Telekinesis</a></li><li><a href="psionics.html#psionic-thought-veil">Thought Veil</a></li><li><a href="psionics.html#psionic-waking-dream">Waking Dream</a></li></ul></div>
+    
+<div class="reference-index-group"><h3><a href="psionics.html#psionic-order-3rd-order-powers">3rd Order Psionic Powers</a></h3><ul><li><a href="psionics.html#psionic-astral-projection">Astral Projection</a></li><li><a href="psionics.html#psionic-domination">Domination</a></li><li><a href="psionics.html#psionic-ego-death">Ego Death</a></li><li><a href="psionics.html#psionic-inferno-will">Inferno Will</a></li><li><a href="psionics.html#psionic-mass-mind">Mass Mind</a></li><li><a href="psionics.html#psionic-memory-rend">Memory Rend</a></li><li><a href="psionics.html#psionic-psychic-fortress">Psychic Fortress</a></li><li><a href="psionics.html#psionic-telekinetic-maelstrom">Telekinetic Maelstrom</a></li><li><a href="psionics.html#psionic-true-sight">True Sight</a></li><li><a href="psionics.html#psionic-veil-of-minds">Veil of Minds</a></li></ul></div></div></section>
+    
+<section id="introduction">
+<p>The Arcane Paths form a unified Arcane Framework. Every arcane
+working uses one casting roll: d20 + Spiritus modifier + the rank of its
+core skill (Conjuration, Mysticism or Occultism) against the <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> of the
+working. Focus ranks never add to the roll; a Focus grants Advantage as
+its entry states (Competent: Moderate, Accomplished: Major, Adept:
+Extreme). On a success, pay the cost and apply the effect. On a failure,
+pay the cost as the table below says and roll on the Magical Misfire
+table; a failed Healing check rolls only on a <a href="Bleak-Forest-Core.html#checks-and-saves">natural 1</a>. A natural 1 adds 1 die to the Misfire roll, which uses your Misfire dice, never your Mishap dice; a natural 20 follows the Might
+rules. The three core skills can be loosely defined as the Word
+(Conjuration: True Names), the Writ (Occultism: Spells, Formulae and
+Sigils), and the Way (Mysticism: Powers and Mendings).</p>
+<h3>The Word (Conjuration)</h3>
+<ul>
+<li>True Name working [Conjuration]: compelling, binding, banishing
+and summoning entities. Cost: Vitality or components. Requires the
+entity’s True Name (Rebuke excepted).</li>
+</ul>
+<h3>The Writ (Occultism)</h3>
+<ul>
+<li>Spell [Arcana]: Magic effects that have been written in the
+language of magic. Cost: Spell Components or Vitality. Requires
+grimoire.</li>
+<li>Formula [Alchemy]: crafted consumables. Cost: Components +
+crafting time. Effect resolves when used, not when crafted.</li>
+<li>Sigil binding [Sigilcraft]: prepared charged effects. Cost:
+Components + 1 watch to empower. Limited charges.</li>
+</ul>
+<h3>The Way (Mysticism)</h3>
+<ul>
+<li>Power [Psionics]: no components, no preparation. Cost: Vitality.
+<a href="focus-objects.html#psionic-focus-objects">Focus Object</a> reduces or eliminates Vitality cost.</li>
+<li>Mending [Healing]: no Vitality. Cost: Healing Herbs (see Herb
+Compendium) or a <a href="focus-objects.html#healing-focus-objects">Healing Focus Object</a>. Requires healer’s kit or prepared
+poultice. Healing Herbs are distinct from Alchemical and Spell
+Components. All rules specific to each discipline follow in their own
+sections.</li>
+</ul>
+</section>
+<section id="known-workings">
+<h2>Known Workings</h2>
+<p>You can attempt only a working you know. Spells, formulae and sigils must be written in your <a href="skills.html#occultism">Grimoire</a>; psionic powers and healing mendings are known by heart. Conjuration is different: it needs the entity’s True Name, which you learn in play (see <a href="conjuration.html">Conjuration</a>).</p>
+<h3 id="starting-workings">Starting workings</h3>
+<p>The <a href="skills.html#occultism">Occultism</a> skill, at any rank, gives you the three <a href="arcana.html#cantrips">cantrips</a>: Detect Magic, Read Magic and Mage Candle. Each Focus below also gives you a number of its 1st Order workings equal to its rank + 1.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Focus</th>
+<th>You know</th>
+<th>Competent</th>
+<th>Accomplished</th>
+<th>Adept</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td><a href="skills.html#focus-arcana">Arcana</a></td>
+<td><a href="arcana.html#spell-list">1st Order spells</a></td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr class="centered-column">
+<td><a href="skills.html#focus-alchemy">Alchemy</a></td>
+<td><a href="alchemy.html#alchemical-products">1st Order formulae</a></td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr class="centered-column">
+<td><a href="skills.html#focus-sigilcraft">Sigilcraft</a></td>
+<td><a href="sigilcraft.html#sigilcraft-overview">1st Order sigils</a></td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr class="centered-column">
+<td><a href="skills.html#focus-psionics">Psionics</a></td>
+<td><a href="psionics.html#psionic-order-1st-order-powers">1st Order powers</a></td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr class="centered-column">
+<td><a href="skills.html#focus-healing">Healing</a></td>
+<td><a href="healing-arts.html#1st-order-healing-powers">1st Order mendings</a></td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+Choose them, or roll on the Focus’s 1st Order table where it has one, rerolling repeats. The <a href="character-generator.html">Character Generator</a> rolls them for you. When a Focus rank rises, add one more 1st Order working of that Focus.
+<div id="no-order-limits" class="callout"><strong>No Order limits: risk and reward</strong>
+No Degree or rank is needed for any Order. If you know a working, you may attempt it. Higher Orders hold themselves back: their BAM! rises from <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a> to <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a> to <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a>, they cost more, the cost is paid even on a failure, and every failure rolls on the Magical Misfire table (Healing only on a natural 1). A 3rd Order spell paid with Vitality alone costs 12 Vitality, a typical starting character’s whole pool. Beyond that lie <a href="#arcane-burn">Arcane Burn</a> and <a href="#extremis">Extremis</a>.</div>
+<p>Chance of success for a starting caster with Spiritus +1 and a Skilled (+2) core skill, and for the same character later in play:</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Order (usual BAM!)</th>
+<th>No Focus</th>
+<th>Competent Focus</th>
+<th>Adept Focus, Spiritus +2, Expert (+3)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1st: Average (13)</td>
+<td>55%</td>
+<td>70%</td>
+<td>95%</td>
+</tr>
+<tr class="centered-column">
+<td>2nd: Difficult (16)</td>
+<td>40%</td>
+<td>55%</td>
+<td>95%</td>
+</tr>
+<tr class="centered-column">
+<td>3rd: Challenging (19)</td>
+<td>25%</td>
+<td>40%</td>
+<td>80%</td>
+</tr>
+</tbody>
+</table></div>
+<p>A new character can reach for a 3rd Order working they have found, but it is a desperate move. That choice is the point.</p>
+<h3 id="learning-workings">Learning new workings</h3>
+<ul>
+<li><strong>Copying (spells, formulae and sigils).</strong> Copy a working into your Grimoire from a spell scroll, another practitioner’s Grimoire or formulary, or an untriggered sigil you can study. <a href="arcana.html#cantrip-read-magic">Read Magic</a> makes warded text legible. Copying takes 1 <a href="DistanceMovementTime.html#time-watch">Watch</a> and an Occultism check (d20 + Spiritus modifier + Occultism rank) against the working’s BAM!, with the Advantage of the matching Focus. On a success, the working is yours and a scroll crumbles to dust. On a failure, nothing is lost, but you cannot try that working again until after a <a href="rest-and-recovery.html">Full Rest</a>. On a natural 1, the source is ruined and you roll on the Magical Misfire table.</li>
+<li><strong>Training (any working).</strong> Psionic powers and healing mendings cannot be copied from a page. Learn them from a teacher through a <a href="Advancement.html#training-ordeals">Training Ordeal</a>, which teaches one working of its tier’s Order or lower: Minor 1st, Moderate 2nd, Major 3rd. Occultists can learn this way too.</li>
+<li><strong>Found writings.</strong> Scrolls, formula pages, sigil rubbings and bound lessons turn up as <a href="forage-loot-tables.html#arcane-writings">loot</a>. Learn them by Copying, as above.</li>
+<li><strong>Teachers in settlements.</strong> A practitioner in a village, town or city may let you copy from their Grimoire, or teach a 1st Order psionic power or healing mending in a day, for a fee and without a Training Ordeal (see <a href="settlements.html#arcane-teachers">Arcane teachers</a>).</li>
+<li><strong>Rare Encounters.</strong> Some beings teach a working, or give one as a page, as the reward for a Quest, a Test or a Lore trade (see <a href="Danger-dice-and-encounter-tables.html#rare-encounter-rewards">Rewards</a>).</li>
+<li><strong>Rare finds.</strong> The Narrator may place a working as a reward: a psionic relic, a dying healer’s last lesson, an Echo of a past Recursion.</li>
+<li id="witnessed-workings" class="optional-rule" title="Optional rule"><strong>Witnessed workings (optional).</strong> When you see a working of one of your Focuses performed, by friend or foe, you may try to piece it together after your next <a href="rest-and-recovery.html">Full Rest</a>. Make the Copying check one step harder than the working’s BAM!. On a success you learn it; for a psionic power or healing mending, this works only at 1st Order. On a failure you cannot try that working this way again until you see it again.</li>
+<li><strong>Rising Focus rank.</strong> One more 1st Order working, as above.</li>
+</ul>
+</section>
+<section id="components-vs-vitality-as-a-resource">
+<h2>Components vs. Vitality as a Resource</h2>
+<p>Every arcane discipline has a cost, paid in components, Vitality, or
+both. Components (such as herbs, powders, and oils) are consumed when an
+effect is created or used. Alchemy requires specific formulae and
+ingredients, while Psionics uses no components and draws entirely on the
+caster’s Vitality. Conjuration and Arcana may use the listed components,
+a combination of components and Vitality, or Vitality alone. Magic is
+never risk-free: spending Vitality weakens the caster in combat because
+Vitality represents health. Each discipline’s cost reflects how readily
+and reliably its magic can be used.</p>
+<h3>When costs are paid (whatever the result of the roll):</h3>
+<p>Arcana spells and Conjuration workings: Vitality and components are
+paid on a success or a failure.</p>
+<ol class="roman-list">
+<li><strong>Psionic powers:</strong> Vitality is paid only on a success.</li>
+<li><strong>Imbued items (Alchemy and Sigilcraft):</strong> components are consumed on a
+success or a failure; Vitality is paid only on a success.</li>
+<li><strong>Healing Arts:</strong> the Healing Herb is consumed only on a success.</li>
+</ol>
+<div class="callout"><strong>Exception:</strong> under the optional <a href="arcana.html#spell-duels">Spell Duels</a> rule, a tied Spell Duel refunds both casters’ costs.</div>
+<h3 id="components-by-availability" class="optional-rule" title="Optional rule">Components by Availability</h3>
+<p>Named components (Charcoal, Fae Dust, Dragon Blood) give magic its texture, but some tables would rather not track them. With this optional rule, a component is simply its availability: <strong>Common</strong>, <strong>Uncommon</strong> or <strong>Rare</strong>, as sorted in the <a href="#components">component tables</a> below.</p>
+<ul>
+<li><strong>Paying for a working.</strong> Any component of the right availability will do. A cost of “4 components (1 Uncommon, 1 Rare)” needs any 2 Common, 1 Uncommon and 1 Rare. Ignore the named Spell Component lines.</li>
+<li><strong>Alchemy and Sigilcraft.</strong> A formula or sigil that names its components needs one of each listed availability: Shadow Essence (R), Ectoplasm (UC), Grave Dust (C) and Ashes (C) becomes 1 Rare, 1 Uncommon and 2 Common. A component with no mark counts as Common, unless it appears in the Uncommon or Rare table.</li>
+<li><strong>Healing Herbs</strong> work the same way: “1 Rare Healing Herb” needs any Rare herb. Herbs and components remain separate stocks.</li>
+<li><strong>Finding and buying.</strong> When you forage, loot or buy a component, record only its availability, so your pouch reads “Common ×5, Uncommon ×2, Rare ×1”. Components are Tiny items.</li>
+<li><strong>Story still wins.</strong> The Narrator may name a specific component when the story calls for one, such as the dragon’s blood the party must hunt for.</li>
+</ul>
+
+<div class="callout"><strong>Rules for every discipline:</strong> Arcana spells and Conjuration workings
+need speech; a caster who cannot speak cannot cast them (Psionics,
+Healing and triggering an imbued item need none). If paying a Vitality
+cost takes you to 0 Vitality, the working still resolves; then make the
+Critical Damage check at once. You cannot pay more Vitality than you have unless you declare <a href="#extremis">Extremis</a>, and paying more than a quarter of your maximum risks <a href="#arcane-burn">Arcane Burn</a>.</div>
+</section>
+<section id="arcane-burn-and-extremis">
+<h2>Arcane Burn and Extremis</h2>
+<p><a href="attributes-might.html#vitality">Vitality</a> spent on magic returns with rest, but pushing past your limits leaves marks that do not. Two rules cover it: <strong>Arcane Burn</strong> for overreaching, and <strong>Extremis</strong> for casting what you cannot afford.</p>
+<h3 id="arcane-burn">Arcane Burn</h3>
+<p>When the Vitality you pay for a single working is more than a quarter of your maximum Vitality, make a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> (d20 + Corpus modifier) against that working’s <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> once it resolves. On a failure, you gain the <a href="conditions-death.html#arcane-burn-cond">Arcane Burn</a> condition.</p>
+<ul>
+<li><strong>Arcane Burn:</strong> <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a> on every arcane working (casting rolls, crafting checks for imbued items, and healing checks) until you complete a <a href="rest-and-recovery.html">Full Rest</a>. Healing does not remove it.</li>
+<li><strong>Burning again.</strong> Failing the save while you already have Arcane Burn worsens it to <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Major Disadvantage</a>, still until a Full Rest. It goes no further.</li>
+<li><strong>What counts.</strong> Count only the Vitality you actually pay: components and a <a href="focus-objects.html">Focus Object</a> both lower it. Count a working’s initial cost only; Vitality spent to sustain it round by round does not count. Vitality paid to craft an imbued item does not trigger the save. A cost paid on a failed casting (Arcana and Conjuration pay either way) still counts.</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Maximum Vitality</th>
+<th>8</th>
+<th>12</th>
+<th>16</th>
+<th>20</th>
+<th>24</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td><strong>Burn save when you pay</strong></td>
+<td>3+</td>
+<td>4+</td>
+<td>5+</td>
+<td>6+</td>
+<td>7+</td>
+</tr>
+</tbody>
+</table></div>
+<div class="example-box"><strong>EXAMPLE:</strong> Elan (maximum Vitality 12, Corpus +0) casts Frost Bolt with no components and pays 4 Vitality, more than a quarter of 12. After the bolt resolves they make a Corpus save against <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>: 9 + 0 = 9, a failure. They gain Arcane Burn, and every arcane working is one step harder until they complete a Full Rest. Had they paid 2 Vitality and an Ice component, there would have been no save.</div>
+<h3 id="extremis">Extremis</h3>
+<p>You can pay a Vitality cost only down to 0. If a cost takes you exactly to 0, the working resolves and you make the <a href="conditions-death.html#reaching-0-vitality">Critical Damage check</a> as usual. If the cost is more than the Vitality you have left, you cannot pay it with Vitality, unless you declare Extremis.</p>
+<p><strong>Extremis</strong> is a last-ditch act. Declare it before the casting roll. Pay all your remaining Vitality, then sacrifice 1 <a href="attributes-might.html#corpus-body">Corpus</a> for each point of the cost still owed. You gain the Corpus <a href="conditions-death.html#conditions">condition</a> that matches the Corpus lost at once, with no Critical Damage check. Your Vitality is then 0, so any further damage goes straight to your attributes.</p>
+<ul>
+<li><strong>Payment.</strong> The sacrifice follows the working’s own payment rule: Arcana and Conjuration pay it even if the casting fails; Psionics pays only on a success.</li>
+<li><strong>Preparation helps.</strong> Components and a Focus Object reduce the cost before the shortfall is worked out.</li>
+<li><strong>Arcane Burn still applies.</strong> Make its Corpus save after the sacrifice, with any penalty your new condition brings.</li>
+<li><strong>Recovery.</strong> Lost Corpus returns at 1 point per Full Rest. At Corpus 0 you die.</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Vitality left (Corpus 12), casting a 12-Vitality working</th>
+<th>Corpus sacrificed</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column"><td>10</td><td>2</td><td>Bloodied (Minor)</td></tr>
+<tr class="centered-column"><td>7</td><td>5</td><td>Wounded (Moderate)</td></tr>
+<tr class="centered-column"><td>4</td><td>8</td><td>Maimed (Severe)</td></tr>
+<tr class="centered-column"><td>1</td><td>11</td><td>Extreme, at Corpus 1</td></tr>
+</tbody>
+</table></div>
+<div class="example-box"><strong>EXAMPLE:</strong> Elan (Corpus 12) has 4 Vitality left when a Lych begins its final rite. They have no components, and Inferno costs 12 Vitality. They declare Extremis: 4 Vitality, then 8 Corpus. Corpus falls to 4, more than half lost, so they are Maimed. The casting roll succeeds and the Lych burns. Then the Arcane Burn save: Corpus against <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a>, at Major Disadvantage for Maimed. It fails. The rite is broken, and Elan will not cast well again for days.</div>
+</section>
+<section id="standard-spells">
+<h2>Standard Spells (Arcana)</h2>
+<p>Casting a spell requires that you have the spell in your grimoire and
+that it is charged by paying the prescribed cost. Spell costs may be
+fuelled by one of the following three ways:</p>
+<ul>
+<li>Using the components as listed,</li>
+<li>spending Vitality together with fewer components, or</li>
+<li>spending Vitality alone if no components are available.</li>
+</ul>
+<p>Spell costs are paid on a success or a failure. Every spell of an
+Order costs the same:</p>
+<ul>
+<li><strong>Cantrips:</strong> 1 Vitality and 1 component; or 2 Vitality</li>
+<li><strong>1st Order spell:</strong> 2 components; or 2 Vitality and 1 component; or
+4 Vitality</li>
+<li><strong>2nd Order spell:</strong> 3 components (minimum 1 Uncommon); or 4 Vitality
+and 2 components; or 8 Vitality</li>
+<li><strong>3rd Order spell:</strong> 4 components (minimum 1 Uncommon and 1 Rare); or
+6 Vitality and 3 components; or 12 Vitality</li>
+</ul>
+<h3>Imbued Items (Sigils, Glyphs, Wards, and Alchemical Items)</h3>
+<p>Sigils, Glyphs, Wards, and Alchemical items are different from
+spells. They are created once and then work when activated, consumed, or
+used. The success or failure determination of imbued items occurs at the
+creation process against the <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> Rating of imbued item. Imbued items
+are triggered at will and persist without further effort, though
+their creator can only maintain a limited number of imbued items at any
+given time.</p>
+<p>Component costs for imbuing persistent items:</p>
+<ul>
+<li>1st Order Glyph, Ward, Sigil, or Alchemical Item: 2
+components</li>
+<li>2nd Order Glyph, Ward, Sigil, or Alchemical Item: 3 components
+(minimum 1 Uncommon)</li>
+<li>3rd Order Glyph, Ward, Sigil, or Alchemical Item: 4 components
+(minimum 1 Uncommon and 1 Rare)</li>
+</ul>
+<p>The components are consumed as part of the process. Sigils, glyphs
+and wards take 1 Watch to create at any Order. Alchemical items take 1
+Watch at 1st Order, 2 Watches at 2nd Order and 1 day at 3rd Order (as in
+Playing the Game). On a success, pay the Vitality cost: 2 at 1st Order,
+4 at 2nd, 6 at 3rd. On a failure, the components are still consumed; no
+Vitality is spent, and you roll on the Magical Misfire table.</p>
+<p>A practitioner may keep a limited number of active imbued items they
+created: 3 at Competent, 6 at Accomplished or 9 at Adept, using the
+higher of their Alchemy and Sigilcraft Focus ranks. This one cap covers
+every sigil, glyph, ward and alchemical item; individual entries have no
+limits of their own.</p>
+<div class="callout"><strong>A Note on Crafting Several Items:</strong> In one crafting period, a
+practitioner may create one imbued item per Focus rank (up to three).
+Each item beyond the first costs +2 Vitality per Order on top of its
+normal cost (magic is demanding and exacts a price).</div>
+<h3>Long or interrupted work.</h3> Crafting that takes more than one Watch can be split into planned breaks, and an interruption calls for a work save before you go back to it (see <a href="action&amp;encounters.html#long-work">Long work and the work save</a>).</p>
+<div class="example-box">
+<strong>EXAMPLE: Imbuing a Sigil and Triggering It</strong>
+<p>Elan (Spiritus +1, Occultism Expert +3, Sigilcraft
+Accomplished, Vitality 16) inscribes a Glyph of Warning on their camp
+threshold. Cost: 2 components (Chalk and Feather), and 2 Vitality on a
+success. They spend 1 Watch. The Glyph is <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>; Accomplished
+Sigilcraft gives <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Major Advantage</a>, two steps easier, so the target is
+<a href="Bleak-Forest-Core.html#bam-easy">Easy (10)</a>. Roll: 9 + 1 + 3 = 13. Success. Vitality 16 → 14. The glyph is
+invisible and active.</p>
+<p>Three Watches later, a Ghoul crosses the threshold during the night.
+The glyph rings out: every sleeper within Near range wakes, and Elan knows which threshold was crossed. The glyph is consumed and
+must be re-inscribed. Had the crafting check failed, the components
+would have been spoiled, no Vitality spent, and a Misfire rolled.</p></div>
+<div class="example-box"><strong>EXAMPLE: Spending Vitality to Cast</strong>
+<p>Elan (Spiritus +1, Occultism Skilled +2, Vitality 14) casts
+Frost Bolt (1st Order) with no components, so the cost is 4 Vitality.
+Roll: d20 + 1 + 2 vs. Average (13). Result: 11 + 3 = 14. Success.
+Vitality 14 → 10, and the bolt deals 1d6 cold damage. With one Common
+component (Ice), the cost would have been 2 Vitality and the component.
+Components matter.</p>
+<p>On a failure, the cost is still paid and Elan rolls on the
+Magical Misfire table.</p></div>
+</div>
+</section>
+<section id="components">
+<h2>Components</h2>
+<h3 id="components-common-1">Alchemical &amp; Spell Components - Common (Part 1)</h3>
+<strong>Usage:</strong> [A] = Alchemy, [S] = Spell, [H] = Healing
+Herb (can serve as Healing Arts component)<br>
+<strong>Alchemical base:</strong> Elixir [E], Oil [O], Potion [P],
+Powder [Pd], Salt [S], Salve [Sv]
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th><p>Die Roll</p>
+<p>(1-3)d6/(1d20)</p></th>
+<th>Component</th>
+<th>Size</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr id="component-charcoal" class="centered-column">
+<td>1</td>
+<td>Charcoal [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-frog-toad-skin" class="centered-column">
+<td>2</td>
+<td>Frog/Toad Skin [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-feather" class="centered-column">
+<td>3</td>
+<td>Feather [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-grave-dust" class="centered-column">
+<td>4</td>
+<td>Grave Dust [S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-lifes-blood" class="centered-column">
+<td>5</td>
+<td>Life’s Blood [A][S][H]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-venom" class="centered-column">
+<td>6</td>
+<td>Venom [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-sulphur" class="centered-column">
+<td>7</td>
+<td>Sulphur [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-spider-web" class="centered-column">
+<td>8</td>
+<td>Spider web [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-tallow" class="centered-column">
+<td>9</td>
+<td>Tallow [A][S][H]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-fungal-spores" class="centered-column">
+<td>10</td>
+<td>Fungal Spores [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-carapace" class="centered-column">
+<td>11</td>
+<td>Carapace [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-zombie-flesh" class="centered-column">
+<td>12</td>
+<td>Zombie Flesh [S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-bone" class="centered-column">
+<td>13</td>
+<td>Bone [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-glass" class="centered-column">
+<td>14</td>
+<td>Glass [A]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-iron" class="centered-column">
+<td>15</td>
+<td>Iron [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-salt" class="centered-column">
+<td>16</td>
+<td>Salt [A][S][H]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-chalk" class="centered-column">
+<td>17</td>
+<td>Chalk [S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-spring-water" class="centered-column">
+<td>18</td>
+<td>Spring Water [A][S][H]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-moss" class="centered-column">
+<td>19</td>
+<td>Moss [A][S][H]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-turpentine" class="centered-column">
+<td>20</td>
+<td>Turpentine [A]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="components-common-2">Alchemical &amp; Spell Components - Common (Part 2)</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th><p>Die Roll</p>
+<p>(4-6)d6/(1d20)</p></th>
+<th>Component</th>
+<th>Size</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr id="component-lamp-oil">
+<td>1</td>
+<td>Lamp oil [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-olive-oil">
+<td>2</td>
+<td>Olive Oil [A]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-cats-whiskers">
+<td>3</td>
+<td>Cat’s Whiskers [S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-alcohol">
+<td>4</td>
+<td>Alcohol (Beer/Wine/Spirits) [A] [S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-lichen">
+<td>5</td>
+<td>Lichen [A][S][H]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-ashes">
+<td>6</td>
+<td>Ashes [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-wax">
+<td>7</td>
+<td>Wax [A][S][H]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-tree-resin">
+<td>8</td>
+<td>Tree Resin [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-vinegar">
+<td>9</td>
+<td>Vinegar [A]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-fur-pelt">
+<td>10</td>
+<td>Fur/Pelt [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-guano">
+<td>11</td>
+<td>Guano [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-tusk-canine-tooth">
+<td>12</td>
+<td>Tusk/Canine tooth [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-claw">
+<td>13</td>
+<td>Claw [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-mushroom-toadstool">
+<td>14</td>
+<td>Mushroom/Toadstool [A][S][H]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-glow-worm">
+<td>15</td>
+<td>Glow worm [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-lead">
+<td>16</td>
+<td>Lead [A]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-tin">
+<td>17</td>
+<td>Tin [A]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-zinc">
+<td>18</td>
+<td>Zinc [A]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-acid">
+<td>19</td>
+<td>Acid [A][S]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+<tr id="component-copper-coin">
+<td>20</td>
+<td>Copper coin [A]</td>
+<td>T</td>
+<td>1cp</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="components-uncommon">Alchemical &amp; Spell Components - Uncommon</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th><p>Die Roll</p>
+<p>1d20</p></th>
+<th>Component</th>
+<th>Size</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr id="component-lambent-moth-wings">
+<td>1-2</td>
+<td>Lambent Moth Wings [A][S]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+<tr id="component-ectoplasm">
+<td>3-4</td>
+<td>Ectoplasm [A][S]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+<tr id="component-mandrake-root">
+<td>5-6</td>
+<td>Mandrake Root [A][S]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+<tr id="component-phosphorus">
+<td>7-8</td>
+<td>Phosphorus [A][S]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+<tr id="component-bane-tree-sap">
+<td>9-10</td>
+<td>Bane Tree Sap [A][S]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+<tr id="component-magic-feather">
+<td>11-12</td>
+<td>Magic Feather (harpy, griffin, etc.) [A][S]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+<tr id="component-magic-blood">
+<td>13-14</td>
+<td>Magic Blood [A][S]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+<tr id="component-pother-berry">
+<td>15-16</td>
+<td>Pother Berry [A][S]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+<tr id="component-fae-dust">
+<td>17-18</td>
+<td>Fae Dust [A][S]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+<tr id="component-silver-coin">
+<td>19-20</td>
+<td>Silver coin [A]</td>
+<td>T</td>
+<td>1sp</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="components-rare">Alchemical &amp; Spell Components - Rare</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th><p>Die Roll</p>
+<p>1d20</p></th>
+<th>Component</th>
+<th>Size</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr id="component-dragon-blood" class="centered-column">
+<td>1-2</td>
+<td>Dragon Blood [A][S]</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+<tr id="component-demon-blood" class="centered-column">
+<td>3-4</td>
+<td>Demon Blood [A][S]</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+<tr id="component-fire-salts" class="centered-column">
+<td>5-6</td>
+<td>Fire Salts [A][S]</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+<tr id="component-ice-salts" class="centered-column">
+<td>7-8</td>
+<td>Ice Salts [A][S]</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+<tr id="component-earth-salts" class="centered-column">
+<td>9-10</td>
+<td>Earth Salts [A][S]</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+<tr id="component-air-salts" class="centered-column">
+<td>11-12</td>
+<td>Air Salts [A][S]</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+<tr id="component-shadow-essence" class="centered-column">
+<td>13-14</td>
+<td>Shadow Essence [A][S]</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+<tr id="component-bleak-tree-sap" class="centered-column">
+<td>15-16</td>
+<td>Bleak Tree Sap [A][S]</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+<tr id="component-shimmer-flower-pollen" class="centered-column">
+<td>17-18</td>
+<td>Shimmer flower Pollen</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+<tr id="component-gold-coin" class="centered-column">
+<td>19-20</td>
+<td>Gold coin [A]</td>
+<td>T</td>
+<td>1gp</td>
+</tr>
+</tbody>
+</table></div>
+<div id="components-other" class="callout"><strong>Other components named in entries count as the tier shown:</strong>
+Ice, Wine (as Alcohol), Knotted Cord, Iron Rod (as Iron) — Common.
+Mercury, Marshmarrow Root, Blight Owl Feather, Lambent Moth Eyes,
+powdered Quartz or Pearl, Lodestone, Demon Blood (Lesser) — Uncommon.
+Water Salts — Rare. Where an entry names a component that is in no
+table, any component of the same tier with a fitting description will
+do.</div>
+</section>
+
+</main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+
+// Close the menu after jumping to a section on this page (mobile)
+sidebar.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', closeSidebar);
+});
+</script>
+    <script src="js/back-to-top.js"></script>
+   
+</body>
+</html>

@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Actions &amp; Encounters</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+
+</head>
+<body>
+
+    <!-- TABLE CONTENTS SIDEBAR -->
+     <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Actions &amp; Encounters</h3>
+        <ul>
+            <li><a href="#action-economy-header">Action Economy</a></li>
+            <li class="nav-subhead">Strategic</li>
+            <li><a href="#strategic-turns">Strategic Turn Actions</a></li>
+            <li><a href="#watch-actions">Watch Actions</a></li>
+            <li><a href="#interruptions">Interruptions</a></li>
+            <li><a href="#long-work">Long Work</a></li>
+            <li class="nav-subhead">Tactical</li>
+            <li><a href="#encounter-procedure-reference">Tactical Turn Actions</a></li>
+            <li><a href="#surprise">Surprise</a></li>
+            <li><a href="#initiative">Initiative</a></li>
+            <li><a href="#parley">Parley</a></li>
+            <li><a href="#encounter-behaviour-table-by-demeanour-d20">Behaviour by Demeanour (d20)</a></li>
+            <li><a href="#hide">Hide</a></li>
+            <li><a href="#flee">Flee</a></li>
+            <li><a href="#ruse">Ruse</a></li>
+            <li><a href="#submit">Submit</a></li>
+            <li><a href="#combat">Combat</a></li>
+            <li><a href="#encounter-aftermath-and-return">Aftermath</a></li>
+            <li class="nav-subhead">Pushing Yourself</li>
+            <li><a href="#diminishing-returns">Diminishing Returns</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+
+    <!-- MAIN BOOK PAGE -->
+    <main>
+        <section id="introduction">
+         <div class="top-title">
+            <div class="crest">
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            <h1>Bleak Forest</h1>
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+        </div>
+             <h2>Playing the Game: Actions &amp; Encounters</h2>
+        <h2>© Johnathan L. Bingham & Ostensible Cat Design</h2>
+        
+</div>
+            <img src="images/Sheyla Wolfblooded and the siege of Blackrazon Keep.png" alt=" Siege of Blackrazor Keep" class="coming-soon">
+
+<h1 id="action-economy-header">Action Economy</h1>
+<p>This page holds the detail of what characters can do. The <a href="order-of-play.html">Order of Play</a> shows when each step comes up; this page shows how each action works, in the two phases of play:</p>
+<ul>
+<li><strong>Strategic turn:</strong> one Watch (4 hours). Each character takes one Watch action, the main thing they spend the Watch doing, and fits brief tasks such as eating around it (see <a href="#strategic-turns">Strategic Turn Actions</a>).</li>
+<li><strong>Tactical turn:</strong> one 6-second round in an encounter. Each character takes one Move action, one Standard action and one Reaction (see <a href="#encounter-procedure-reference">Tactical Turn Actions</a>).</li>
+</ul>
+<p>Either way, a turn has one main action. Skills or magic can add more, and a character can push for extra actions, but every extra action builds strain under <a href="#diminishing-returns">Diminishing Returns</a>, which can lead to <a href="mishaps-misfires.html">Mishaps, Misfires and Corruption</a>.</p>
+
+<h2 id="strategic-turns">Strategic Turn Actions</h2>
+<p>Strategic turns are for travel, exploration, foraging, rest, crafting and the slow work of an Ordeal.</p>
+<ul>
+<li><strong>One Watch, one action.</strong> Each character chooses a Watch action at the start of the Watch (see <a href="order-of-play.html#strategic-order-of-play">Each Watch</a>). The action fills the Watch.</li>
+<li><strong>Each character chooses their own.</strong> Characters who stay in one place can each do something different: one forages, one repairs a shield, one rests while another stands guard. Travel and Explore move whoever takes them, so a party that travels together all take Travel that Watch.</li>
+<li><strong>Longer actions take several turns.</strong> A Full Rest, a 2nd Order potion or a long ritual takes several Watches, one strategic turn each. Long work can be split up (see <a href="#long-work">Long work and the work save</a>), and anything that breaks into an action follows the <a href="#interruptions">Interruptions</a> rules.</li>
+<li><strong>Brief tasks fit inside the Watch.</strong> Something that takes a Tick or less, such as a Recovery, eating, applying a remedy, casting a spell or making a quick check, is not a Watch action. Fit it in around your main action. The Narrator says when brief tasks add up to more than a Watch can hold.</li>
+<li><strong>Doing two things at once</strong> is an extra action: foraging while you travel, or repairing while you stand guard. Each extra Watch action uses the <a href="#diminishing-returns">Diminishing Returns</a> table.</li>
+</ul>
+<h3 id="watch-actions">Watch actions</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Watch action</th>
+<th>Takes</th>
+<th>In short</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><a href="#travel-action">Travel</a></td><td>1 Watch</td><td>Move across the map. Two Watches make a travel day; a third is a Forced March.</td></tr>
+<tr><td><a href="#explore-action">Explore</a></td><td>1 Watch</td><td>Search the area, Operational hex by Operational hex.</td></tr>
+<tr><td><a href="#forage-action">Forage</a></td><td>1 Watch</td><td>One attempt, plus one more for each Survival Focus rank.</td></tr>
+<tr><td><a href="#rest-action">Short Rest</a></td><td>1 Watch</td><td>The whole Watch, undisturbed.</td></tr>
+<tr><td><a href="#rest-action">Full Rest</a></td><td>2 Watches in a row</td><td>Takes two strategic turns.</td></tr>
+<tr><td><a href="#stand-guard-action">Stand guard</a></td><td>1 Watch</td><td>Keep watch while others rest.</td></tr>
+<tr><td><a href="#repair-action">Repair</a></td><td>1 Watch</td><td>For each significant repair.</td></tr>
+<tr><td><a href="#craft-action">Craft (Alchemy)</a></td><td>1, 2 or 6 Watches</td><td>1st Order 1 Watch; 2nd Order 2; 3rd Order a full day.</td></tr>
+<tr><td><a href="#ritual-action">Ritual or Sigil</a></td><td>1 Watch or more</td><td>A Glyph or Ward takes 1 Watch; longer rituals as their rules state.</td></tr>
+<tr><td><a href="#ordeal-task-action">Ordeal task</a></td><td>1 Watch</td><td>Play out the task’s encounters, then make the task check.</td></tr>
+<tr><td><a href="#settlement-watch-actions">Trade, Seek services, Gather rumours, Hire</a></td><td>1 Watch</td><td>In a settlement only.</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li id="travel-action"><strong>Travel:</strong> move across the map. Every Overland hex is crossed through its Operational hexes: roll each one’s local terrain as you enter it, take your speed from it, and roll the Danger Die once for the Watch, on the worst local terrain crossed (see <a href="Terrain.html#which-terrain-row">How the tiers work together</a>). Then apply the weather for the Overland hex, and record time and distance (see <a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a>). Two Watches of movement make a <a href="DistanceMovementTime.html#the-eight-hour-travel-day">travel day</a>; anything beyond that in a 24 hour/6 watch period is a <a href="DistanceMovementTime.html#mode-forced-march">Forced March</a>. Off roads, trails, rivers or a coast in hard terrain or poor visibility, the character leading the way makes a <a href="Terrain.html#getting-lost">navigation check</a> for the Watch. On a <a href="ordeals.html#discovered-map">discovered map</a>, roll each new hex as the characters enter it. Travel between an Ordeal’s sites is ordinary travel; in a Major Ordeal each site is its own Overland hex.</li>
+<li id="explore-action"><strong>Explore:</strong> search the area in depth, one 500 m <a href="DistanceMovementTime.html#operational-scouting-and-exploration">Exploration hex</a> at a time. A thorough search of one takes about an hour, so a Watch of Explore searches about 4, and you roll the Danger Die in each one (see <a href="Danger-dice-and-encounter-tables.html#where-to-roll">Where and when to roll</a>). Roll the <a href="Terrain.html#local-terrain">local terrain</a> of each Operational hex the first time you enter it. To look for a landmark, an encounter site or a way through a hazard, say what you are looking for. A Wits check (<a href="Bleak-Forest-Core.html#bam-difficult">Difficult 16</a>) inside an Ordeal’s footprint finds one of its <a href="ordeals.html#fragments-preparation-and-omens">Fragments</a>: every Fragment of the Ordeal lies inside the footprint, each task’s Fragment at or on the way to that task’s site. Beware <a href="ordeals.html#red-herrings">False Fragments</a>. Exploring also turns up <a href="Terrain.html#features-and-tactical-ground">features</a> such as water and shelter.</li>
+<li id="forage-action"><strong>Forage:</strong> look for food, water, <a href="healing-arts.html#herb-compendium">Healing Herbs</a> or <a href="paths-arcane.html#components">Alchemical Components</a>. Declare <em>Herb Search</em> or <em>Component Search</em> before rolling. Make a Wits check against the Forage BAM! of the <a href="Terrain.html#local-terrain">local terrain</a> of the Operational hex you are in, rolling the local terrain first if it is not yet known. Then roll the Forage Die pool (1d6, +1d6 per <a href="skills.html#focus-survival">Survival Focus</a> rank, to 4d6), add the dice and read the <a href="forage-loot-tables.html#foraging">Foraging</a> table: Common results use <a href="forage-loot-tables.html#forage-i">Forage I</a>, Uncommon <a href="forage-loot-tables.html#forage-ii">Forage II</a>, Rare <a href="forage-loot-tables.html#forage-iii">Forage III</a> and Exceptional <a href="forage-loot-tables.html#forage-iv">Forage IV</a>. Each Survival Focus rank gives one more attempt in the same Watch, rolling the full pool again; the extra attempts are part of the same action. Nothing can be foraged on <a href="Terrain.html#terrain-dead-forest">Dead</a> ground.</li>
+<li id="rest-action"><strong>Rest</strong> (see <a href="rest-and-recovery.html#types-of-rest">Rest &amp; Recovery</a>):
+<ul>
+<li><strong>Recovery</strong> (1 Tick, a brief task): restores 1 Vitality and clears 1 Mishap die and 1 Misfire die.</li>
+<li><strong>Short Rest</strong> (1 Watch): restores all Vitality, clears all Mishap and Misfire dice and removes 1 Fatigue.</li>
+<li><strong>Full Rest</strong> (2 Watches): restores all Vitality, clears all Mishap and Misfire dice and all Fatigue, and heals 1 point of each damaged attribute. A Full Rest in a <a href="rest-and-recovery.html#safe-place">safe place</a>, outside any active Ordeal’s footprint, also <a href="doom-and-boon.html#restoring-doom">restores 1 Doom</a>.</li>
+<li>You cannot rest on <a href="Terrain.html#terrain-conditions">Bleak or Dead</a> ground without a guard. Rest inside an Ordeal’s footprint is never safe, and no Full Rest is possible at the Cause’s site. Each Short or Full Rest uses 1 pip of Food and 1 of Water (see <a href="rest-and-recovery.html#food-water-and-rest">Food, Water, and Rest</a>).</li>
+</ul></li>
+<li id="stand-guard-action"><strong>Stand guard:</strong> keep watch while others rest (see <a href="rest-and-recovery.html#setting-a-guard">Setting a Guard</a>). A guard who deals with trouble alone lets the sleepers keep resting.</li>
+<li id="repair-action"><strong>Repair:</strong> make a Wits check, with <a href="skills.html#focus-repair">Repair Focus</a> Advantage, against the item’s Repair BAM! to restore 1 <a href="Equipment.html#durability">Durability</a>. Needs suitable tools; 1 Watch per significant repair.</li>
+<li id="craft-action"><strong>Craft (Alchemy):</strong> craft an alchemical item with the Occultism skill and <a href="skills.html#focus-alchemy">Alchemy Focus</a>, an Alchemy Kit and the right components. 1st Order takes 1 Watch, 2nd Order 2 Watches, 3rd Order a full day (6 Watches). See <a href="alchemy.html#alchemy-overview">Alchemy</a>.</li>
+<li id="ritual-action"><strong>Ritual or Sigil:</strong> inscribe a sigil (1 Watch for Glyphs and Wards) or perform an extended ritual. See <a href="sigilcraft.html#sigilcraft-overview">Sigilcraft</a> and <a href="paths-arcane.html">Paths Arcane</a> for timing and components.</li>
+<li id="ordeal-task-action"><strong>Ordeal task:</strong> once an Ordeal’s Omen has manifest, go to an Ordeal's task locale and attempt to resolve it: play out the task’s encounters, then the party Lead makes the task check with characters acting as Seconds supporting (see <a href="ordeals.html#ordeal-structure">Ordeal Structure</a>).</li>
+<li id="settlement-watch-actions"><strong>Trade, Seek services, Gather rumours, Hire retainers:</strong> Watch actions in a settlement (see <a href="settlements.html#settlement-actions">In a Settlement</a>). Use the <a href="settlements.html#arriving-at-a-settlement">Arriving at a Settlement</a> procedure the first time the characters reach one.</li>
+</ul>
+
+<img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head"> 
+<h3 id="interruptions">Interruptions</h3>
+<p>An <strong>interruption</strong> is anything that stops you partway through a Watch action: an encounter, a Special Event or Setback that needs dealing with, an Omen manifesting that begins an Ordeal, a hazard, or being woken or called away. Resolve the interruption first, then use the rules below to see what happens to the action.</p>
+<ul>
+<li><strong>When the interruption strikes:</strong> If it matters, roll 1d6 for the Mark (hour) of the Watch in which it comes, rerolling 5 and 6: 1 is the first hour, 4 the last.</li>
+<li><strong>Weather does not interrupt:</strong> Weather is rolled at the start of each Watch and lasts for length of the watch, so you know weather conditions before you choose your action. Weather can change how the action goes, and it can sometimes rule some actions out, such as crafting with no shelter in a downpour. If a Special Event changes the weather partway through a Watch, treat it as an interruption.</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>If the interruption takes a Tick or less</th>
+<th>If it takes longer, moves you elsewhere, or begins an Ordeal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Travel, Explore, Forage, Repair, Stand guard, Ordeal task</td>
+<td>Carry on. The Watch counts in full.</td>
+<td>The action is broken off. You retain the distance travelled before the interruption, and any successful Foraging results are kept; the other actions yield nothing this Watch and must be started again.</td>
+</tr>
+<tr>
+<td>Short or Full Rest</td>
+<td colspan="2">A rest must be undisturbed: any encounter a resting character takes part in breaks the rest action, though they still gain the effects of Recovery for each Tick they rested. Characters who slept through an interruption, (i.e. because the guard dealt with it), keep resting. A Full Rest broken in its second Watch counts as a Short Rest if its first Watch was undisturbed.</td>
+</tr>
+<tr>
+<td>Craft, Ritual or Sigil work</td>
+<td colspan="2">Any interruption breaks your concentration. Before you go back to the work, make a <strong>work save</strong> (below). On a success, keep your progress: every full Watch already spent counts, and so does the current Watch if the interruption took a Tick or less. On a failure, the work is spoiled.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="long-work">Long work and the work save</h4>
+<p>Crafting, rituals and other work that takes several Watches can be split up, as long as the work is continued in the same location where it was started.</p>
+<ul>
+<li><strong>Planned breaks.</strong> At the end of a Watch you may set the work aside to Rest or Stand guard and pick it up again later, with no save, as long as you return to it within 1 day (6 Watches).</li>
+<li><strong>The work save.</strong> Make it when you return to work that was interrupted partway through a Watch, or when you took any other Watch action, such as Travel or Forage, before returning to it. It is a Spiritus save against the BAM! of the item or ritual, the same BAM! as its crafting check. Where none is given, use Average (13) for 1st Order, Difficult (16) for 2nd Order and Challenging (19) for 3rd Order.</li>
+<li><strong>Spoiled work.</strong> On a failed save, the Watches spent are lost and you must start again. The components are spoiled, as on a failed crafting check. The work save is a save, not a check, so it never causes a Misfire.</li>
+<li><strong>Too long away.</strong> Work left for more than 1 day, or moved, is spoiled without a save.</li>
+</ul>
+<div class="example-box"><strong>Example:</strong> Elan starts brewing a 2nd Order potion, which takes 2 Watches. The first Watch goes well. In the second, the Danger Die calls an encounter; a 1d6 roll of 3 puts it in the third hour. The fight takes three Ticks (more than the one tick threshold), so that Watch does not count. Before going back to the brew, Elan makes a Spiritus save against Difficult (16) and succeeds: the first Watch still counts, and one more Watch finishes the potion. Had they failed, the components would have been spoiled and they would have had to start again.</div>
+<img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head"> 
+<section id="encounter-procedure-reference">
+<h2>Tactical Turn Actions</h2>
+<p>An encounter begins when the Danger Die, a Special Event, an Omen, an Ordeal task, or the story puts the characters face to face with someone or something. If the encounter is not already set, roll it on the <a href="Danger-dice-and-encounter-tables.html#encounter-tables">Encounter Tables</a>. Then work through these steps:</p>
+<ol id="encounter-actions" class="indent">
+<li><strong>Distance and visibility.</strong> Determine how far apart the two sides are at the start. The starting distance coupled with the <a href="Terrain.html#local-terrain">local terrain</a> and the weather affect the party's visibility of each other as follows: 250–500 m on open ground, 125–375 m in broken or wooded ground, within 125 m in close ground or poor visibility (see <a href="Danger-dice-and-encounter-tables.html#when-danger-finds-you">When the Danger Die finds something</a>). Use 125 m Encounter hexes for the approach and long-range shooting, and 31.25 m Combat hexes once exact positions matter (see <a href="DistanceMovementTime.html#from-encounter-to-combat">From Encounter to Combat</a>).</li>
+<li><strong><a href="#surprise">Surprise.</a></strong> Make an opposed Anima check. The winner acts first and may take a free action.</li>
+<li><strong><a href="#parley">Disposition.</a></strong> If the creature’s or encountered party's attitude is not known, roll 2d6: 2–3 Hostile, 4–6 Wary, 7–9 Curious, 10–11 Friendly, 12 Helpful.</li>
+<li><strong>Choose an approach</strong> to the encounter from the table below.</li>
+<li><strong><a href="#initiative">Initiative</a></strong>, make and initiative check only when the order of actions matters: 1d6 + Anima modifier, and you win ties.</li>
+<li><strong>Play it out</strong> in 6-second rounds where timing matters. On your turn you have one Move action, one Standard action and one Reaction.</li>
+<li><strong><a href="#encounter-aftermath-and-return">Aftermath.</a></strong> Apply the results, then return to the Watch.</li>
+</ol>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>When available</th>
+<th>Resolution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#parley">Parley</a></td>
+<td>Not if Hostile or Inimical</td>
+<td>Talk, trade, negotiate passage or recruit. A Guile check shifts disposition by one step in the desired direction.</td>
+</tr>
+<tr>
+<td><a href="#ruse">Ruse</a></td>
+<td>Not if Hostile</td>
+<td>Try to deceive the other party. Make an opposed Anima check adding your Guile rank. Win: the bribe, deception or theft succeeds. Lose: Hostile, roll initiative. Natural 1: the enemy gains surprise.</td>
+</tr>
+<tr>
+<td><a href="#hide">Hide</a></td>
+<td>Needs cover</td>
+<td>Make an opposed Anima check against the creature’s Anima, or Average (13).</td>
+</tr>
+<tr>
+<td><a href="#flee">Flee</a></td>
+<td>Always</td>
+<td>Make an Anima save (Average 13) to break away; on a failure, each engaged enemy gets a free attack first. If they follow, run a <a href="Pursuit-and-Evade.html#quick-chase">chase</a>.</td>
+</tr>
+<tr>
+<td><a href="#combat">Fight</a></td>
+<td>Always</td>
+<td>Determine the ranges and positions, roll initiative, and fight in six second tactical rounds.</td>
+</tr>
+<tr>
+<td><a href="#submit">Submit</a></td>
+<td>Always</td>
+<td>Make an Anima check against the creature's BAM! or <a href="Bleak-Forest-Core.html#bam-difficult">Difficult 16</a> (whichever is higher). Success: give up your loot and pass. Failure: hostilities continue.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout">At any point, a character may spend 1 <a href="doom-and-boon.html#boon-points">Boon Point</a> to reroll one of their d20 rolls, invoke their Drive for Minor Advantage, or pass a Critical Damage check automatically. Accepting a Temptation encounter calls for a <a href="doom-and-boon.html#doom-save">Doom save</a>.</div>
+</section>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<section id="surprise">
+<h2>Surprise</h2>
+Make an opposed Anima check for each party. The higher score gains
+surprise and acts first.
+</section>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<section id="initiative">
+<h2>Initiative</h2>
+<strong>Simple:</strong> Roll 1d6 and add your Anima modifier. The
+higher total acts first. On a tie, you act first. This uses the same
+rule as Combat Initiative. For a dynamic pitched battle, optionally
+re-roll at the start of each round.<br>
+<strong>Complex:</strong> Optional (tactical): re-roll Initiative
+each round. Each party rolls d20 + Anima modifier; highest acts first
+that round. Ties go to you.
+</section>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<section id="parley">
+<h2>Parley</h2>
+<p>When you meet a creature or NPC and don't know their attitude, roll
+two six-sided dice (2d6): 2–3 Hostile; 4–6 Wary; 7–9 Curious; 10–11
+Friendly; 12 Helpful. Check the table below:</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Roll (2d6)</th>
+<th>2-3</th>
+<th>4-6</th>
+<th>7-9</th>
+<th>10-11</th>
+<th>12</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>Reaction</td>
+<td>Hostile</td>
+<td>Wary</td>
+<td>Curious</td>
+<td>Friendly</td>
+<td>Helpful</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Hostile</strong> creatures will attack if they pass a
+Morale save or try to hinder the players if they fail. </li>
+<li><strong>Wary</strong> creatures will deceive or hinder you if
+they pass a Morale check, or avoid you if they fail.</li>
+<li><strong>Curious</strong> creatures will be Wary or Friendly
+depending on your approach to them. Determine your intent (friendly,
+neutral, or hostile).</li>
+</ul>
+<strong>Friendly approach:</strong> make a Guile check (d20 + Anima
+modifier + Guile rank) against <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>. On a success, roll 1d6: 1–4
+the creatures are Friendly, 5–6 they are Helpful. On a failure, they are
+Wary.<br>
+<strong>Neutral approach:</strong> roll 1d6: 1–3 the creatures are
+Wary, 4–6 they are Friendly.<br>
+<strong>Aggressive approach:</strong> roll 1d6: 1–4 the creatures are
+Wary, 5–6 they are Hostile.<br>
+<ul>
+<li><strong>Friendly</strong> creatures are kindly disposed and will
+help if it costs them little: sharing information, answering questions
+and giving directions. They won’t endanger themselves for you, but may
+offer cover if it doesn’t put them at immediate risk.</li>
+<li><strong>Helpful</strong> creatures give whatever aid they can,
+even at some cost to themselves. They may offer food or healing, lead
+you to the nearest safe spot, or shield you from Hostile pursuit. If
+suitably enticed, there is a 1 in 6 chance they will travel with
+you.</li>
+</ul>
+<p>In addition, there are two other reaction categories that are not
+normally able to be altered except by exceptional skill or magical
+means:</p>
+<ul>
+<li><strong>Devoted</strong> creatures are completely dedicated to
+the target of their devotion. They will go to great lengths to aid their
+ally, even risking life and limb to do so.</li>
+<li><strong>Inimical</strong> creatures are completely incensed
+and/or unable to be reasoned with. Creatures with this disposition are
+always hostile and will seek to attack. Usually these are creatures of
+an alien/demonic/undead origin and/or lack any means of reasoning.
+Creatures in this category will attack until incapacitated, subdued, or
+killed. Only through specialized skill or magic, can this reaction
+category be altered.</li>
+</ul>
+</section>
+  <img class="divider-image2" src="images/divider2.png" alt="Divider Image">      
+<section id="encounter-behaviour-table-by-demeanour-d20">
+<h2 class="optional-rule" title="Not essential in Narrator-led play: see Ways to Play">Encounter Behaviour Table by Demeanour (d20)</h2>
+<p>
+This table provides solo players and GMs with a quick way to randomly
+determine encounter behaviour based on demeanour. Roll 1d20 and consult
+the appropriate row.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Demeanour</th>
+<th>1-2</th>
+<th>3-4</th>
+<th>5-6</th>
+<th>7-8</th>
+<th>9-10</th>
+<th>11-12</th>
+<th>13-14</th>
+<th>15-16</th>
+<th>17-18</th>
+<th>19-20</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hostile</strong></td>
+<td>Attacks immediately</td>
+<td>Threatens, demands tribute</td>
+<td>Attempts to ambush</td>
+<td>Issues ultimatum, gives you one chance to flee</td>
+<td>Intimidates, then attacks if resisted</td>
+<td>Calls for reinforcements or sets a trap</td>
+<td>Tries to capture or restrain you</td>
+<td>Uses a special ability or environmental hazard</td>
+<td>Taunts or insults you</td>
+<td>Attempts to destroy your equipment or supplies</td>
+</tr>
+<tr>
+<td><strong>Wary</strong></td>
+<td>Keeps distance, observes</td>
+<td>Issues a warning</td>
+<td>Demands you state your purpose</td>
+<td>Is suspicious, but may cautiously negotiate a trade</td>
+<td>Attempts to send you away or mislead (treat as a <a href="ordeals.html#red-herrings">Red Herring</a>) </td>
+<td>Retreats if approached, but may return</td>
+<td>Sets up a defensive position</td>
+<td>Tests you with a minor challenge or riddle</td>
+<td>Watches silently, waiting for you to act</td>
+<td>Sends a messenger or animal to spy on you</td>
+</tr>
+<tr>
+<td><strong>Curious</strong></td>
+<td>Approaches cautiously</td>
+<td>Asks questions</td>
+<td>Offers minor trade or information</td>
+<td>Follows you at a distance</td>
+<td>Tests your intentions with a harmless trick</td>
+<td>Invites you to share a meal or story</td>
+<td>Mimics your actions or speech</td>
+<td>Offers to exchange stories or secrets</td>
+<td>Examines your belongings with fascination</td>
+<td>Asks to join you for a short time (not more than one watch - will leave if faced with threats or danger)</td>
+</tr>
+<tr>
+<td><strong>Friendly</strong></td>
+<td>Greets warmly</td>
+<td>Offers aid or supplies</td>
+<td>Shares useful information</td>
+<td>Invites you to join them</td>
+<td>Asks for your help with a small task</td>
+<td>Offers to travel together for a Watch</td>
+<td>Sings, tells a joke, or entertains</td>
+<td>Shares a rumour or warning about the area</td>
+<td>Offers to introduce you to an ally</td>
+<td>Gives you a token of friendship</td>
+</tr>
+<tr>
+<td><strong>Helpful</strong></td>
+<td>Heals or protects you</td>
+<td>Gives a rare item or secret</td>
+<td>Warns of nearby danger</td>
+<td>Offers to guide you</td>
+<td>Shares a rumour or prophecy</td>
+<td>Asks nothing in return, simply helps</td>
+<td>Offers lore about the local area (treat as a fragment)</td>
+<td>Intervenes on your behalf in a future encounter</td>
+<td>Offers sanctuary or a safe place to rest</td>
+<td>Sacrifices something valuable for your benefit</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="how-to-use">How to Use this Table:</h3>
+<ol>
+<li class="indent">Determine the demeanour (Hostile, Wary, Curious, Friendly,
+Helpful).</li>
+<li class="indent">Roll 1d20 and consult the corresponding cell.</li>
+<li class="indent">Narrate the behaviour as the encounter’s opening move or
+attitude.</li>
+<li class="indent">Adjust for context (creature type, location, your
+actions).</li>
+</ol>
+</section>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<section id="hide">
+<h2>Hide</h2>
+<p>Hiding lets you pass through unseen and avoid the encounter. It needs cover to succeed: apply the cover described for the <a href="Terrain.html#local-terrain">local terrain</a>, a building, a ditch, or darkness, fog or a downpour that limits sight. On open ground with clear weather and daylight, such as Grassland, Farmland or a Clearing, there is nothing to hide behind.</p>
+Make an opposed Anima check (+ Wiles rank) against the creature’s Anima, or against a BAM! of Average (13) if it has none listed. Win, and you stay unseen. Lose, and you are spotted: roll disposition, if not yet known, and choose another approach. Your <a href="skills.html#focus-evasion">Evasion Focus</a> gives Advantage by Focus rank.
+</section>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<section id="flee">
+<h2>Flee</h2>
+<p>Not every encounter is worth fighting. Make an Anima save (Average 13) to break away. On a failure, each enemy engaged with you makes one free attack before you move. If the creature does not follow, you are away. If it does, run a <a href="Pursuit-and-Evade.html#quick-chase">Quick Chase</a>. Fleeing an encounter inside an Ordeal task causes a <a href="ordeals.html#setbacks-and-the-ruin-die">Setback</a>.</p>
+</section>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<section id="ruse">
+<h2>Ruse</h2>
+<p>A Ruse is an attempt to bribe, deceive, or steal from an encountered
+party before hostilities begin. It is not available once combat has
+commenced. Resolve a Ruse as an opposed Anima check: both parties roll
+d20 and add their Anima modifier; you also add your Guile skill rank if
+you have it. The higher total wins. On a victory, the bribe is accepted,
+the deception succeeds, or the theft goes unnoticed — determine the
+exact outcome based on narrative logic. If the outcome feels genuinely
+ambiguous, roll 1d6: on a 1–3 the worse reasonable outcome occurs, on a
+4–6 the better one does. On a failure, the encountered party immediately
+becomes Hostile and initiative is rolled; the failed Ruse costs any
+goodwill already established. On a critical failure (<a href="Bleak-Forest-Core.html#checks-and-saves">natural 1</a> on your
+roll), the enemy also gains surprise and acts first in the ensuing
+combat.</p>
+</section>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<section id="submit">
+<h2>Submit</h2>
+<p>Submitting is an attempt to appease the other side and avoid a fight. Make an Anima check (<a href="Bleak-Forest-Core.html#bam-difficult">Difficult 16</a>). On a success, you give up all loot and pass through. On a failure, hostilities continue. The other side may also surrender to you to avoid a fight, letting you pass, often at the cost of treasure or equipment.</p>
+</section>
+
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<section id="combat">
+<h2>Combat</h2>
+<p>Once hostilities commence, combat has been enjoined. Both parties
+make an Initiative Check to determine who acts first: roll 1d6 and add
+your Anima modifier. The higher total acts first. On a tie, you act
+first. Initiative is fixed for the encounter unless a special ability
+specifies otherwise.</p>
+
+<p>When Combat begins, resolve play in 6-second rounds. Before the first
+round, confirm surprise and roll initiative. On your turn, you may take
+one Move action and one Standard action. A Move action covers movement
+up to your applicable combat rate. A Standard action covers making an
+attack, casting a spell or psionic power, using a skill, consuming or
+applying an item, or another significant activity. You may also take one
+Reaction per round in response to a valid trigger. A Reaction is
+expended when used and refreshes at the start of your next turn.</p>
+<p>Additional attacks (via Multiple Attacks, Quick Shot, or Dual
+Wielding) are taken as part of the same Standard action. Each successive
+attack in a round is made at one <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> step higher than the previous (the
+first attack uses the target’s normal BAM!; a second uses one step
+harder; a third two steps harder; and so on). You may never lower the
+BAM! of a successive attack below the BAM! of the first attack in that
+round. The maximum number of attack attempts from all sources combined
+(Multiple Attacks, Quick Shot, Dual Wielding, and special abilities) is
+four per round.</p>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<h3 id="morale">Morale</h3>
+<p>When an enemy is reduced to 0 Vitality it must make an Anima save
+(d20 + Anima modifier vs. <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>) or flee. In a group encounter,
+make an Anima save (Average 13) when:</p>
+<ul>
+<li>a group of opponents takes its first casualty</li>
+<li>a group suffers half their losses.</li>
+</ul>
+    <img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<h3 id="attack">Attack</h3>
+<p>To attack, roll 1d20 against the target’s <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> and add any relevant
+attribute, skill, magic, and situational modifiers, such as advantage,
+cover, or range. If no BAM! is listed, use Average (13).</p>
+<h4 id="creature-attacks">When a creature attacks you</h4>
+<p>A creature rolls 1d20 + its Corpus modifier (or the attribute its attack uses) + the rank of any skill its stat block gives it for the attack + its <a href="attributes-might.html#might-tiers-and-effects">Might Tier</a> (+1 at Tier I, +2 at Tier II, +3 at Tier III; nothing at Might 0) + the <a href="#creature-attack-bonus">attack bonus</a> for your Degree (+0, +2 or +4), against your <strong>defence</strong>: 10 + your Corpus modifier + your Athleticism rank + half your Degree, rounded down (+1 at 2nd and 3rd Degree, +2 at 4th and 5th, +3 at 6th and 7th, +4 at 8th and 9th). Cover, darkness and other modifiers shift your defence up or down in steps, as they do a creature’s BAM!, and a second or later attack in a round is one step harder, as yours are. Armour does not change your defence; it reduces the damage that gets through (see <a href="Equipment.html#armour">Armour</a>). <a href="skills.html#focus-defensive-manoeuvres">Defensive Manoeuvres</a> can still turn a hit aside.</p>
+<p class="example-box">Example: Wren has Corpus +1 and Athleticism at Apprentice (+1), and she is at 1st Degree (+0), so her defence is 12. A creature with Corpus +2 and Combat at Expert (+3) needs 7 or more on the d20 to hit her; its second attack that round needs 10. A Tier II creature with the same numbers needs only 5. At 4th Degree her defence will be 14.</p>
+<p>Most encounters grow harder with the party’s Degree. In
+<em>Escape the Bleak Forest</em>, use Average (13) with 0–1 Locked
+attributes and <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a> with 2–3. Degree scaling begins in
+<em>Hail Three Wyrd Sisters</em>.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Party’s Degree</th>
+<th>Baseline creature BAM!</th>
+<th>Creature attack bonus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1st–3rd</td>
+<td>Average (13)</td>
+<td>+0</td>
+</tr>
+<tr class="centered-column">
+<td>4th–6th</td>
+<td>Difficult (16)</td>
+<td>+2</td>
+</tr>
+<tr class="centered-column">
+<td>7th–9th</td>
+<td><a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></td>
+<td>+4</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout" id="creature-attack-bonus">Creatures grow more dangerous as well as harder to hit: every creature adds the attack bonus for the party’s Degree to its attack rolls, as the baseline BAM! rises. Individual creatures may have a higher or lower BAM! than this
+baseline, as listed in their stat blocks. Advantage and Disadvantage,
+skills and magic can modify it further.</div>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>BAM!</th>
+<th>Easy</th>
+<th>Average</th>
+<th>Difficult</th>
+<th>Challenging</th>
+<th>Formidable</th>
+<th>Inconceivable</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td><strong>Target Score</strong></td>
+<td>10</td>
+<td>13</td>
+<td>16</td>
+<td>19</td>
+<td>22</td>
+<td>25</td>
+</tr>
+</tbody>
+</table></div>
+    <img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<h3 id="modifiers">Modifiers:</h3>
+<h4 id="cover">Cover</h4>
+<p>Attackers are at a Disadvantage to attack when the target has cover
+as follows:</p>
+<ul>
+<li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a> (shift BAM! up one step) for ¼ partial
+cover,</li>
+<li>Major Disadvantage (shift BAM! up two steps) for half
+cover</li>
+<li>Extreme Disadvantage (shift BAM! up three steps) for ¾
+cover</li>
+</ul>
+<div class="callout">If not otherwise specified, assume the base to attack is Average (13)
+and apply the Disadvantage for the cover.</div>
+<h4 id="darkness">Darkness</h4>
+<p>Actions that rely on visual perception, including targeting or
+foraging, are performed at Extreme Disadvantage (shift BAM! up three
+steps from current difficulty) unless supported by enhanced senses,
+magic, or psionics.</p>
+<h4 id="dual-wielding">Dual Wielding</h4>
+<p>A Master Combat character with Adept Multiple Attacks Focus can
+attack with both weapons, but the off-hand attack takes Moderate
+Disadvantage (one step), making dual wielding viable but introducing
+meaningful trade-offs rather than eliminating the penalty entirely.</p>
+<h4 id="multiple-attacks">Multiple Attacks</h4>
+<p>Each attempted attack per round after the first is made at
+disadvantage as follows:</p>
+<ul>
+<li>Moderate Disadvantage (shift BAM! up one step) for the Second
+Attack,</li>
+<li>Major Disadvantage (shift BAM! up two steps) for the Third
+Attack</li>
+<li>Extreme Disadvantage (shift BAM! up three steps) for the Fourth
+Attack</li>
+</ul>
+<div class="callout"><strong>Note:</strong> four attempts per round is the maximum attack attempts from all
+sources combined. This includes Dual Wielding, Multiple Attacks, Quick
+Shot, and any special abilities. In addition, any failed attack roll
+past the first in a round gives the opponent a tactical opening: they
+may either gain Moderate Advantage on their next attack against you, or
+disengage one range band without triggering a free strike. This choice
+is made immediately and represents the enemy capitalising on your
+overextension. Note on Diminishing Returns: the escalating disadvantage
+penalties defined here (Moderate for 2nd attack, Major for 3rd, Extreme
+for 4th) are the definitive penalty track for attack sequences. Mishap
+dice accumulate normally for other actions taken on the same turn but do
+not stack with or replace the Multiple Attacks penalty progression.</div>
+<h4 id="two-handed-fighting">Two handed fighting:</h4>
+<p>When you wield any melee weapon with both hands (including one-handed
+weapons held in two hands), you gain +1 on damage rolls. You cannot use
+a shield while fighting two-handed. Two-handed weapons (battle axe,
+two-handed sword, spear, etc.) always benefit from this bonus as they
+require both hands by nature.</p>
+</section>
+<img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head">
+<section id="encounter-aftermath-and-return">
+<h2>Encounter Aftermath</h2>
+<p>When the encounter ends, note where everyone ended up and how much time passed, then apply:</p>
+<ul>
+<li><strong>Harm:</strong> damage, <a href="conditions-death.html#conditions">Conditions</a> and Fatigue. If a character died, resolve <a href="conditions-death.html#full-recursion-death">death or Recursion</a>, including the final Doom save.</li>
+<li><strong>Strain:</strong> any <a href="mishaps-misfires.html">Mishap or Misfire dice</a> gained and personal <a href="mishaps-misfires.html#the-corruption-pool">Corruption</a>.</li>
+<li><strong>Gear:</strong> ammunition and items used, and lost <a href="Equipment.html#durability">Durability</a>.</li>
+<li><strong>Gains:</strong> <a href="forage-loot-tables.html#loot">loot</a> and Fragments.</li>
+<li><strong>Consequences:</strong> Doom, changes in disposition, and the scenario’s own results. Losing or fleeing an encounter inside an Ordeal task causes a <a href="ordeals.html#setbacks-and-the-ruin-die">Setback</a>.</li>
+<li><strong>Moving on:</strong> if the encounter carried the characters into a new Exploration hex, roll the Danger Die there.</li>
+</ul>
+<p>Then go back to the Watch. If there is time left and the interrupted action is still possible, finish it (see <a href="#interruptions">Interruptions</a>); otherwise end the Watch.</p>
+</section>
+<img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head">
+<section id="diminishing-returns">
+<h2>Diminishing Returns</h2>
+<p>You can push yourself to take more actions than indicated above, but each extra
+action builds up strain. Each further action becomes harder, and any
+failure becomes more severe. This is called Diminishing Returns. The
+strain goes into the pool that matches the extra action: <strong>Misfire
+dice</strong> if it is a Spiritus skill check or a working, and
+<strong>Mishap dice</strong> for anything else.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Extra action</th>
+<th>Penalty</th>
+<th>Mishap or Misfire dice gained</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1st extra (2nd action)</td>
+<td><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a></td>
+<td>+1</td>
+</tr>
+<tr class="centered-column">
+<td>2nd extra (3rd action)</td>
+<td>Major Disadvantage</td>
+<td>+2</td>
+</tr>
+<tr class="centered-column">
+<td>3rd extra (4th action)</td>
+<td>Extreme Disadvantage</td>
+<td>+3</td>
+</tr>
+</tbody>
+</table></div>
+
+<div class="callout">Four actions per turn is the maximum from all sources combined.
+Additional attacks within one Standard action follow the Multiple
+Attacks steps instead of this table. For how Mishap and Misfire dice
+are held, rolled and cleared, see <a href="mishaps-misfires.html#mishaps-and-misfires">Mishaps and Misfires</a>.</div>
+<div class="callout"><strong>Strain and harm:</strong> what pushing yourself and getting hurt do to you lives on its own reference pages.
+<ul>
+<li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a>: the Mishap and Misfire dice pools, when and how to roll them, the <a href="mishaps-misfires.html#skill-mishap">Skill Mishap</a> and <a href="mishaps-misfires.html#magical-misfire">Magical Misfire</a> tables, and <a href="mishaps-misfires.html#corruption">Corruption</a>.</li>
+<li><a href="conditions-death.html">Conditions &amp; Death</a>: damage, Critical Damage, Conditions, Fatigue, death and Recursion.</li>
+</ul></div>
+</section>
+</section>
+</main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+</script>
+    <script src="js/back-to-top.js"></script>
+</body>
+</html>

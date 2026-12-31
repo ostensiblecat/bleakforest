@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Character Creation</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+
+    <style>
+        /* Page-specific additions; everything else comes from CSS/styles.css */
+        .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+        .table-scroll table { margin: 0; }
+        .chapter-title { margin-top: 3em; }
+        main ol li, main ul li { margin-bottom: 0.35em; }
+        main ul ul, main li > ol, main li > ul { margin-top: 0.35em; }
+        main h5 { font-size: 1.05em; margin: 1.2em 0 0.4em; }
+        main h6 { font-size: 0.95em; margin: 1em 0 0.3em; }
+        .roll-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1em; margin: 1em 0 2em; }
+        .roll-card h5, .roll-card h6 { margin-top: 0; }
+        .roll-card table { width: 100%; margin: 0; }
+    </style>
+</head>
+<body>
+ <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Quick Start</h3>
+        <ul>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#what-you-need">What you need to get started</a></li>
+            <li><a href="#create-your-character-in-4-steps">4 Steps of Character Creation</a></li>
+            <li><a href="#attribute-generation-step-1">Step 1: Attribute Generation</a></li>
+            <li><a href="#vitality-calculation-step-2">Step 2: Vitality Calculation</a></li>
+            <li><a href="#option-1">Step 3: Skills and Focus (Option 1)</a></li>
+            <li><a href="#skills-and-focus-option-2">Step 3: Skills and Focus (Option 2)</a></li>
+            <li><a href="#starting-gear-step-4">Step 4: Starting Gear</a></li>
+            <li><a href="#key-terms-to-know-now">Key Terms</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html" aria-current="page">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+    
+
+    <!-- MAIN BOOK PAGE -->
+    <main>
+        <div class="top-title">
+            <div class="crest">
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+                <h1>Bleak Forest</h1>
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            </div>
+            <h2>Character Options: Character Creation</h2>
+            <h2>Created by Johnathan L. Bingham</h2>
+        </div>
+<img src="images/Hellknight and Death Legate.png" alt="Hellknight and Death Legate" class="coming-soon">
+<section id="introduction">
+<p>Careers, jobs, and vocations; whatever name you ascribe to it, you
+define your approach to the world, not some label or category. Here
+you’ll find the details to create your character, build your skill set,
+and find your destiny in the Bleak Forest.</p>
+</section>
+<h2>Quick Start</h2>
+  
+<div class="callout"><strong>If you have never played a Bleak Forest Engine game before, read this
+section first. </strong> It tells you what you need to know to get started
+creating your character and where to go to get more details for things
+like skills, spells, and playing the game.</div>
+
+
+<section id="what-you-need">
+<h2>What You Need</h2>
+<ul>
+<li>One six-sided die (d6) and one twenty-sided die (d20)</li>
+<li>Pencil and paper (or a printed character sheet)</li>
+<li>This book</li>
+</ul>
+</section>
+<img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head">
+<section id="create-your-character-in-4-steps">
+<h2>Create Your Character in 4 Steps</h2>
+<p>Character creation involves determining the statistics, skills, and
+starting basic equipment for the character.<br><br>
+The character creation process is as follows:</p>
+<ul>
+<li><a href="attributes-might.html#attributes"><strong>Attribute Generation:</strong></a> Roll 3d6 for each stat in
+order; do not change the scores or alter the order (after all, this is
+the core conceit of the game). If your starting bonuses total zero or
+lower, you may roll again.</li>
+<li><a href="attributes-might.html#vitality"><strong>Vitality Calculation:</strong></a> Calculate your starting
+Vitality score by adding up your attribute bonuses and adding them (or
+subtracting) the result from a base of 12.</li>
+<li><a href="#option-1"><strong>Skills and Focus (Option 1):</strong></a> Roll one d6 on each
+of the three Attribute Skill tables (Corpus, Anima, Spiritus) to
+determine your starting skill in each area. These three skills are
+granted for free at Apprentice (+1) rank. Next, roll for a focus for each
+skill granted at Competent Rank.</li>
+<li><a href="#skills-and-focus-option-2"><strong>Skills and Focus (Option 2):</strong></a> Spend 9 skill points on skills and Focus abilities, 1 point per rank. No skill may
+start above Expert (+3), and no Focus may have more ranks than its
+skill. See Skills and Focus (Option 2) below.</li>
+<li><a href="#starting-gear-step-4"><strong>Determine starting gear</strong></a></li>
+</ul>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<h3 id="attribute-generation-step-1">Attribute Generation (Step 1)</h3>
+ <a href="attributes-might.html#attributes"><strong>Roll Attributes:</strong></a> Roll 3d6 for each stat in order
+(Corpus, Anima, Spiritus), do not change the scores or alter the order
+(after all, this is the core conceit of the game). If your starting
+bonuses total zero or lower, you may roll again.
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">    
+<h3 id="vitality-calculation-step-2">Vitality Calculation (Step 2)</h3>
+<a href="attributes-might.html#vitality"><strong>Calculate Vitality:</strong></a> Base score of 12 + Corpus
+modifier + Anima modifier + Spiritus modifier. This is your hit points
+and spell fuel. (Minimum 1, maximum 24 at start.)
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<h3 id="skills-and-focus-step-3">Skills and Focus (Step 3)</h3>
+You can choose between the two skill generations listed below. One
+injects some randomness into the character build process and the second
+gives you a bit of control over our character creation.
+<h4 id="option-1">(Option 1)</h4>
+<p>Roll once on each Attribute-based Skill table to determine a starting
+skill for each attribute (<a href="attributes-might.html#corpus-body">Corpus</a>, <a href="attributes-might.html#anima-mind">Anima</a>, and <a href="attributes-might.html#spiritus-spirit">Spiritus</a>). You begin with
+<a href="skills.html#skill-apprentice">Apprentice rank</a>Apprentice rank for the selected skills. Roll once on the corresponding
+<a href="skills.html#skill-focus">Skill Focus</a> table to generate a focus for the selected Attribute skill.
+You have three remaining skill points to allocate as you choose with the
+following stipulations: No skill can be raised higher than <a href="skills.html#skill-expert">Expert (+3)</a>
+in rank and you may not assign more ranks to a Focus than you have ranks
+in its associated base skill (see Skills for more information).</p>
+<div class="roll-grid"><div class="roll-card"><h5><a href="skills.html#corpus-skills-1">Corpus Skills</a></h5><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#athleticism">Athleticism</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#combat">Combat</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#endurance">Endurance</a></td>
+</tr>
+</tbody>
+</table></div><div class="roll-card"><h6 id="athleticism-focus"><a href="skills.html#athleticism">Athleticism Focus</a></h6><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#focus-chain-reaction">Chain Reaction</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#focus-defensive-manoeuvres">Defensive Manoeuvres</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#focus-iron-will">Iron Will</a></td>
+</tr>
+</tbody>
+</table></div><div class="roll-card"><h6 id="combat-focus"><a href="skills.html#combat">Combat Focus</a></h6><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#focus-martial-arts">Martial Arts</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#focus-multiple-attacks">Multiple Attacks</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#focus-area-quick-shot">Quick Shot</a></td>
+</tr>
+</tbody>
+</table></div><div class="roll-card"><h6 id="endurance-focus"><a href="skills.html#endurance">Endurance Focus</a></h6><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#focus-hardened">Hardened</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#focus-recovery">Recovery</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#focus-resilience">Resilience</a></td>
+</tr>
+</tbody>
+</table></div></div>
+<div class="roll-grid"><div class="roll-card"><h5><a href="skills.html#anima-skills-1">Anima Skills</a></h5><table>
+
+<thead>
+<tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#guile">Guile</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#wiles">Wiles</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#wits">Wits</a></td>
+</tr>
+</tbody>
+</table></div><div class="roll-card"><h6 id="guile-focus"><a href="skills.html#guile">Guile Focus</a></h6><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#focus-devoted-follower">Devoted Follower</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#focus-influence">Influence</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#focus-soul-bound">Soul Bound</a></td>
+</tr>
+</tbody>
+</table></div><div class="roll-card"><h6 id="wiles-focus"><a href="skills.html#wiles">Wiles Focus</a></h6><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#focus-ambush">Ambush</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#focus-evasion">Evasion</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#focus-skulduggery">Skulduggery</a></td>
+</tr>
+</tbody>
+</table></div><div class="roll-card"><h6 id="wits-focus"><a href="skills.html#wits">Wits Focus</a></h6><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#focus-repair">Repair</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#focus-survival">Survival</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#focus-lore">Lore</a></td>
+</tr>
+</tbody>
+</table></div></div>
+<div class="roll-grid"><div class="roll-card"><h5><a href="skills.html#spiritus-skills-1">Spiritus Skills</a></h5><table>
+
+<thead>
+<tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#conjuration">Conjuration</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#mysticism">Mysticism</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#occultism">Occultism</a></td>
+</tr>
+</tbody>
+</table></div><div class="roll-card"><h6 id="conjuration-focus"><a href="skills.html#conjuration">Conjuration Focus</a></h6><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#focus-binding">Binding</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#focus-exorcism">Exorcism</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#focus-summoning">Summoning</a></td>
+</tr>
+</tbody>
+</table></div><div class="roll-card"><h6 id="mysticism-focus"><a href="skills.html#mysticism">Mysticism Focus</a></h6><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#focus-mystic-channel">Mystic Channel</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#focus-healing">Healing</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#focus-psionics">Psionics</a></td>
+</tr>
+</tbody>
+</table></div><div class="roll-card"><h6 id="occultism-focus"><a href="skills.html#occultism">Occultism Focus</a></h6><table><thead><tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Skill</th>
+</tr></thead>
+
+<tbody>
+
+<tr class="centered-column">
+<td>1-2</td>
+<td><a href="skills.html#focus-alchemy">Alchemy</a></td>
+</tr>
+<tr class="centered-column">
+<td>3-4</td>
+<td><a href="skills.html#focus-arcana">Arcana</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-6</td>
+<td><a href="skills.html#focus-sigilcraft">Sigilcraft</a></td>
+</tr>
+</tbody>
+</table></div></div>
+<h4 id="skills-and-focus-option-2">Skills and Focus (Option 2)</h4>
+<p><strong>Spend 9 skill points:</strong> You begin with 9 skill points,
+which you may distribute among skills and Focus abilities as you choose.
+Each rank in a skill or Focus costs 1 point. At character creation, no
+base skill may be raised above Expert (+3). You must possess a base
+skill before purchasing one of its Focus abilities, and you may not
+assign more ranks to a Focus than you have ranks in its associated base
+skill (see Skills for more information).</p>
+<h4 id="arcane-knowledge">Arcane Knowledge</h4>
+<p>If you have <a href="skills.html#occultism">Occultism</a>, you know the three <a href="arcana.html#cantrips">cantrips</a>. Each Arcana, Alchemy, Sigilcraft, Psionics or Healing Focus gives you 1st Order workings of that Focus equal to its rank + 1: Competent 2, Accomplished 3, Adept 4. Choose them or roll for them. Higher Orders are learned in play, and nothing stops you attempting one you find. See <a href="paths-arcane.html#known-workings">Known Workings</a>.</p>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<h3 id="starting-gear-step-4">Starting Gear (Step 4)</h3>
+<p>At the start of the game, you begin with some basic gear. You also
+roll once on the Starting Simple Weapons Table. If you possess the
+Combat skill, you can roll on the Starting Armour list to determine if
+you begin with any armour and then roll 1d6 to determine if you begin
+with a melee or ranged weapon (or perhaps both): 1-3 roll on Starting
+Martial Weapons Table, 4-5 Roll on Starting Ranged Weapons Table, 6 roll
+once on both tables.</p>
+<ul>
+<li>simple clothing (when worn, this takes no inventory
+slot)</li>
+<li>backpack</li>
+<li>provisions pouch (three days rations, and water)</li>
+<li>three torches (in provisions pouch).</li>
+<li>Components pouch</li>
+</ul>
+<div class="callout"><p>This gear takes up no slots in the adventurer’s backpack. Any
+starting gear tied to a Skill or Focus such as an alchemists or repair
+kit or codex or grimoire usually requires one slot in your <a href="Equipment.html#inventory">inventory</a>
+(see <a href="skills.html#corpus-anima-and-spiritus-skills">skill listing</a> for more information).</p></div>
+    <img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<p>Roll on the Simple Weapons Table. If you have the Combat skill, roll
+on the Martial or Ranged Weapons tables instead:</p>
+
+<h3 id="starting-simple-weapons">Starting Simple Weapons</h3>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Die Roll (1d20)</th>
+<th>Weapon</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1-4</td>
+<td><a href="Equipment.html#simple-club">Club</a></td>
+</tr>
+<tr class="centered-column">
+<td>5-8</td>
+<td><a href="Equipment.html#ranged-dart">Dart</a></td>
+</tr>
+<tr class="centered-column">
+<td>9-12</td>
+<td><a href="Equipment.html#simple-knife">Knife</a></td>
+</tr>
+<tr class="centered-column">
+<td>13-16</td>
+<td><a href="Equipment.html#simple-sling">Sling</a></td>
+</tr>
+<tr class="centered-column">
+<td>17-20</td>
+<td><a href="Equipment.html#simple-staff">Staff</a></td>
+</tr>
+</tbody>
+</table></div>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">    
+<h3 id="starting-martial-weapons">Starting Martial Weapons</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Die Roll (2d6)</th>
+<th>Weapon</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>2</td>
+<td><a href="Equipment.html#martial-flail">Flail</a></td>
+</tr>
+<tr class="centered-column">
+<td>3</td>
+<td><a href="Equipment.html#martial-battle-axe">Battle Axe</a></td>
+</tr>
+<tr class="centered-column">
+<td>4</td>
+<td><a href="Equipment.html#martial-axe">Axe</a></td>
+</tr>
+<tr class="centered-column">
+<td>5</td>
+<td><a href="Equipment.html#martial-mace">Mace</a></td>
+</tr>
+<tr class="centered-column">
+<td>6</td>
+<td><a href="Equipment.html#martial-hammer">Hammer</a></td>
+</tr>
+<tr class="centered-column">
+<td>7-8</td>
+<td><a href="Equipment.html#martial-dagger">Dagger</a></td>
+</tr>
+<tr class="centered-column">
+<td>9</td>
+<td><a href="Equipment.html#martial-spear">Spear</a></td>
+</tr>
+<tr class="centered-column">
+<td>10</td>
+<td><a href="Equipment.html#martial-short-sword">Sword, Short</a></td>
+</tr>
+<tr class="centered-column">
+<td>11</td>
+<td><a href="Equipment.html#martial-long-sword">Sword, Long</a></td>
+</tr>
+<tr class="centered-column">
+<td>12</td>
+<td><a href="Equipment.html#martial-two-handed-sword">Sword, Two-handed</a></td>
+</tr>
+</tbody>
+</table></div>
+<img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<h3 id="starting-ranged-weapons">Starting Ranged Weapons</h3>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Die Roll (1d6)</th>
+<th>Weapon</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1</td>
+<td><a href="Equipment.html#ranged-longbow">Bow, Long</a></td>
+</tr>
+<tr class="centered-column">
+<td>2-3</td>
+<td><a href="Equipment.html#ranged-hand-crossbow">Crossbow, Hand</a></td>
+</tr>
+<tr class="centered-column">
+<td>4-5</td>
+<td><a href="Equipment.html#ranged-javelin">Javelin</a></td>
+</tr>
+<tr class="centered-column">
+<td>6</td>
+<td><a href="Equipment.html#ranged-heavy-crossbow">Crossbow, Heavy</a></td>
+</tr>
+</tbody>
+</table></div>
+    <img class="divider-image2" src="images/divider2.png" alt="Divider Image">
+<h3 id="starting-armour">Starting Armour</h3>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Die Roll (2d6)</th>
+<th>Armour</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>2-7</td>
+<td>None</td>
+</tr>
+<tr class="centered-column">
+<td>8</td>
+<td><a href="Equipment.html#armour-arming-doublet">Arming Doublet</a></td>
+</tr>
+<tr class="centered-column">
+<td>9</td>
+<td><a href="Equipment.html#armour-leather">Leather</a></td>
+</tr>
+<tr class="centered-column">
+<td>10</td>
+<td><a href="Equipment.html#armour-studded-leather">Studded Leather</a></td>
+</tr>
+<tr class="centered-column">
+<td>11</td>
+<td><a href="Equipment.html#armour-lamellar">Lamellar</a></td>
+</tr>
+<tr class="centered-column">
+<td>12</td>
+<td><a href="Equipment.html#armour-chainmail">Chainmail</a></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head">
+<section id="key-terms-to-know-now">
+<h2>Key Terms to Know Now</h2>
+<ul>
+<li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage"><strong>Advantage / Disadvantage:</strong></a> Advantage shifts the
+<a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> down (easier) and Disadvantage shifts it up (harder), in steps.
+Four tiers are used throughout: Minor (+1/−1 to the roll), Moderate (1
+step), Major (2 steps), Extreme (3 steps). See Advantage and
+Disadvantage in Playing the Game.</li>
+<li><a href="attributes-might.html#anima-mind"><strong>Anima:</strong></a> one of the three core attributes. Anima
+represents your mind and mental capabilities. It reflects your emotions,
+determination, and how you interact with others and is tied to skills
+that require charm, finesse, or specialized knowledge.</li>
+<li><a href="attributes-might.html#attributes"><strong>Attribute:</strong></a> one of three core statistic (Corpus,
+Anima, Spiritus) that help define a character’s physical and mental
+capabilities.</li>
+<li><a href="Bleak-Forest-Core.html#core-mechanic"><strong>BAM! (Basic Activity Modifier):</strong></a> The target
+number you must meet or beat on a roll to succeed for checks and saves.
+A higher BAM! means the task is harder.</li>
+<li><a href="conditions-death.html#conditions"><strong>Condition:</strong></a> A wound or impairment to an
+attribute. Minor through Extreme severity. Conditions impose penalties
+until healed.</li>
+<li><a href="attributes-might.html#corpus-body"><strong>Corpus:</strong></a> one of the three core attributes. Corpus
+represents your body and physical capabilities. It reflects how well you
+can lift things, climb, dodge, and how well you endure hardship. Corpus
+is tied to skills that require physical prowess such as combat,
+defensive manoeuvring, and survival.</li>
+<li><a href="doom-and-boon.html#doom"><strong>Doom:</strong></a> a fate track used by games that track it,
+such as Hail Three Wyrd Sisters. It starts at 6 (maximum 12); at 0 the
+character is lost. A <a href="doom-and-boon.html#doom-save">Doom save</a> is d20 + Anima modifier + your Doom state’s Doom Save Bonus against the
+listed BAM!. Games that do not use Doom ignore rules that change
+it.</li>
+<li><a href="Bleak-Forest-Core.html#saves"><strong>Save:</strong></a> A defensive roll (d20 + attribute
+modifier) to resist something bad. Named by the attribute: “Corpus
+save”, “Anima save”, “Spiritus save”.</li>
+<li><a href="attributes-might.html#spiritus-spirit"><strong>Spiritus:</strong></a> one of the three core attributes.
+Spiritus represents your spirit or essence. It reflects your mystical
+capability, magical aptitude, and how you interact with supernatural
+beings. It is tied to skills that require magic and esoteric
+knowledge.</li>
+<li><strong>Stat (Statistic):</strong> A number that describes part
+of your character. Stats include the three core Attributes (Anima,
+Corpus, and Spiritus) as well as other values such as Vitality.
+Collectively, these values are referred to as stats.</li>
+<li><a href="attributes-might.html#vitality"><strong>Vitality</strong>:</a> Your hit points. Lost from damage;
+restored by resting or healing.</li>
+<li><a href="DistanceMovementTime.html#time-watch"><strong>Watch:</strong></a> A 4-hour block of time. Six watches make
+a day. You can travel, rest, forage, or do tasks in a watch.</li>
+</ul>
+</section>
+<img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head">
+
+
+
+</main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+
+// Close the menu after jumping to a section on this page (mobile)
+sidebar.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', closeSidebar);
+});
+</script>
+<script src="js/back-to-top.js"></script>
+
+</body>
+</html>

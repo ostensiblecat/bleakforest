@@ -1,17 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M8SPDDS3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bleak Forest TTRPG</title>
-    <link rel="stylesheet" href="css/styles.css">
-      <script src="js/readable-font.js"></script>
+    <title>Ostensible Cat Design</title>
+    <meta name="description" content="Bleak Forest: a free tabletop RPG system of Ominous Positivity by Johnathan L. Bingham. Read the rules, download the SRD and map templates, and get in touch.">
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="js/readable-font.js"></script>
+    <style>
+        /* Home page: the way into the rules */
+        .enter-rules {
+            margin: 1.6em auto 2.2em;
+            padding: 1.4em 1.2em 1.5em;
+            max-width: 46em;
+            text-align: center;
+            border: 1px solid var(--accent-color);
+            border-radius: 8px;
+            background: rgba(138, 10, 10, 0.12);
+        }
+        .enter-rules h2 { margin: 0 0 0.3em; }
+        .enter-rules p { margin: 0 0 1em; }
+        .rules-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.8em;
+        }
+        .rules-button {
+            display: inline-block;
+            padding: 0.6em 1.3em;
+            border: 1px solid var(--accent-color);
+            border-radius: 6px;
+            color: var(--highlight);
+            text-decoration: none;
+            font-size: 1.15em;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        .rules-button:hover, .rules-button:focus-visible {
+            background: var(--accent-color);
+            color: #fff;
+        }
+        .rules-button.primary {
+            background: var(--accent-color);
+            color: #fff;
+            font-size: 1.4em;
+            padding: 0.7em 1.8em;
+        }
+        .rules-button.primary:hover, .rules-button.primary:focus-visible {
+            background: #a51414;
+        }
+
+        /* Home page: the video */
+        .video-wrap {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin: 1em auto 2em;
+            aspect-ratio: 16 / 9;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 6px;
+            overflow: hidden;
+            background: #000;
+        }
+        .video-wrap iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Home page: the contact form */
+        .contact-form {
+            max-width: 36em;
+            margin: 1em 0 2em;
+            display: grid;
+            gap: 0.9em;
+        }
+        .contact-form label {
+            display: block;
+            margin-bottom: 0.3em;
+        }
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 0.6em 0.7em;
+            font: inherit;
+            font-family: var(--font-sans);
+            font-size: 1rem;
+            color: var(--text-color);
+            background: #141418;
+            border: 1px solid #33343a;
+            border-radius: 5px;
+        }
+        .contact-form textarea { min-height: 9em; resize: vertical; }
+        .contact-form input:focus, .contact-form textarea:focus {
+            outline: 2px solid var(--accent-color);
+            outline-offset: 1px;
+        }
+        .contact-form .botcheck { display: none; }
+        .contact-form button {
+            justify-self: start;
+            padding: 0.6em 1.6em;
+            font: inherit;
+            font-size: 1.15em;
+            color: #fff;
+            background: var(--accent-color);
+            border: 0;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .contact-form button:hover, .contact-form button:focus-visible { background: #a51414; }
+        .contact-form button[disabled] { opacity: 0.6; cursor: wait; }
+        .signoff { margin: 0.6em 0 1em; }
+        .form-status { min-height: 1.4em; margin: 0; }
+        .form-status.ok { color: #9fd49f; }
+        .form-status.error { color: #ff9b9b; }
+    </style>
 </head>
 <body>
 
@@ -23,18 +130,98 @@
     <nav>
         <button class="close-sidebar" aria-label="Close Menu">✕</button>
         <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
-        <h3>Navigation</h3>
+        <h3>Getting Started</h3>
         <ul>
-            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints & T-Shirts!</a></li>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>On This Page</h3>
+        <ul>
+            <li><a href="#introduction">Welcome</a></li>
+            <li><a href="#video">Watch the Video</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html" aria-current="page">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
             <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
             <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
             <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
             <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
-            <li><a href="https://discord.gg/yRpzrfF6D5">Bleak Forest on Discord</a></li>
-            <li><a href="about-me.html">About Me!!!</a></li>
         </ul>
 
-        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <a href="Bleak-Forest-Core.html">  <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp"></a>
         <div class="sidebar-copyright">
             © Ostensible Cat Games 2026<br>
             by Johnathan L. Bingham
@@ -45,19 +232,75 @@
 
     <!-- MAIN BOOK PAGE -->
     <main>
-            <section id="introduction">
-         <div class="top-title">
+        <section id="introduction">
+        <div class="top-title">
             <div class="crest">
-            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
-            <h1>Bleak Forest</h1>
-            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+                <h1>Ostensible Cat Design</h1>
+            </div>
+            <img src="images/leaf-border.png" alt="Leafy Border" class="cc-leaf-border">
+            <h2>Bleak Forest Tabletop RPG System</h2>
+            <h2>A Tabletop RPG System of Ominous Positivity</h2>
+            <h2>Created by Johnathan L. Bingham</h2>
         </div>
-        <h2>A Tabletop RPG System of Ominous Positivity</h2>
-        <h2>Created by Johnathan L Bingham</h2>       
-</div>
-          
 
-<img src="images/BFComingSoon3.png" alt="Bleak Forest Core Rules Engine Coming Soon" class="coming-soon">
+<img src="images/BFIntro_graphic_31122026.png" alt="Bleak Forest Core Rules Engine" class="coming-soon">
+
+<div class="enter-rules">
+    <h2>Enter the Bleak Forest</h2>
+    <div style="margin:0 0 1em">The Alpha play-test rules are free to read online, with the SRD and map templates ready to download.</div>
+    <div class="rules-buttons">
+        <a class="rules-button primary" href="Bleak-Forest-Core.html">Read the Core Rules</a>
+    </div>
+    <div class="rules-buttons" style="margin-top:0.8em">
+        <a class="rules-button" href="quick-start.html">Quick Start</a>
+        <a class="rules-button" href="character-creation.html">Make a Character</a>
+        <a class="rules-button" href="downloads.html">Downloads</a>
+    </div>
+</div>
+
+<p>Welcome to the Bleak Forest! I'm pleased, after many years, to FINALLY throw back the curtains and show what I've been working on for so long. This is the ALPHA Playtest release, so I expect there will still be many areas that need work. Having said that, I think it is complete enough for me to let others start feeling it out. I consider this very much a living document/website/game, so expect things to change around as the rules meet actual play with people other than myself. I'm looking forward to (and honestly, quite a bit nervous about) running some playtest sessions of Bleak Forest at the <a href="https://kapcon.org.nz/">KapCon</a> gaming convention here in Whanganui-a-Tara Wellington, Aotearoa New Zealand on Wellington Anniversary Weekend, 23 & 24 January 2027. If you go to the <a href="downloads.html">Downloads</a> section, you will find the SRD, Map Templates, etc. for you to use to set up your own playtest game. I look forward to hearing your feedback and how things went. You can reach out via the <a href="#contact">contact me form</a>, or the <a href="https://discord.gg/EZ2afvUhq">Discord</a> link in the sidebar.</p>
+<p>I do want to add that this is a labour of love. I love making stuff (art, stories, game design, etc.) just for the sake of it. While I have worked in the background for various small press publishers over the years, contributing to projects such as Northwind Adventures' Hyperborea and Expeditious Retreat Press' Advanced Adventures line for OSRIC, amongst others, I have always wanted to work on something of my own. So, this may be a little self-indulgent, but I do hope it finds an audience. Further, I wanted to make a TTRPG that was easy to access and free to use. Ultimately, I'd like to publish this system as a physical object with art and the like, to get it on game store (and hopefully players') shelves - particularly down here in Aotearoa New Zealand. I like the idea of a game made here in New Zealand being easily accessible to Kiwi gamers and at a reasonable price point. No shade on anyone else, but importing and buying games is an expensive endeavour down here.</p>
+<p>Anyway, I am squeaking this out on the last day of 2026. I did say earlier in the year that I would have something released in 2026, and I have amazingly - if a little too close to the deadline - completed the task. Hooray for battling my neurospicy brain to get something done! This is an ending of sorts, but only the end of the very beginning. The real work now begins. Thank you, and I hope you enjoy. Cheers, and Happy Gaming!</p>
+<div class="signoff">Best Regards,</div>
+<h1>Johnathan L. Bingham</h1>
+<div class="signoff">December 31, 2026<br>Whanganui-a-Tara Wellington, Aotearoa New Zealand</div>
+        </section>
+
+        <img src="images/ornamental-divider1.png" alt="">
+
+        <section id="video">
+            <h2>Watch: Welcome to the Bleak Forest</h2>
+            <div class="video-wrap">
+                <iframe src="https://www.youtube-nocookie.com/embed/BFqxut20Oxk" title="Bleak Forest on YouTube" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="signoff">Can't see the video? <a href="https://youtu.be/BFqxut20Oxk">Watch it on YouTube</a>.</div>
+        </section>
+
+        <img src="images/ornamental-divider1.png" alt="">
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Questions, play-test reports, or just a hello: send a message and I'll get back to you. If you'd like to be listed in the <a href="credits.html#credits-playtesting">play-test credits</a>, include the name you want shown.</p>
+            <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="9e03883d-4adb-4a21-ad45-0865cc61fc4b">
+                <input type="hidden" name="subject" value="New message from the Bleak Forest website">
+                <input type="hidden" name="from_name" value="Ostensible Cat Design website">
+                <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off">
+                <div>
+                    <label for="contact-name">Name</label>
+                    <input type="text" id="contact-name" name="name" autocomplete="name" required>
+                </div>
+                <div>
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email" autocomplete="email" required>
+                </div>
+                <div>
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" required></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+                <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
         </section>
     </main>
 <script>
@@ -79,8 +322,39 @@ function closeSidebar() {
 hamburger.addEventListener('click', openSidebar);
 closeBtn.addEventListener('click', closeSidebar);
 overlay.addEventListener('click', closeSidebar);
+sidebar.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', closeSidebar));
+
+// Contact form: send without leaving the page; falls back to a normal post if scripts are off.
+const form = document.getElementById('contact-form');
+const statusLine = document.getElementById('form-status');
+form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const button = form.querySelector('button[type="submit"]');
+    button.disabled = true;
+    statusLine.className = 'form-status';
+    statusLine.textContent = 'Sending…';
+    try {
+        const res = await fetch(form.action, {
+            method: 'POST',
+            headers: { 'Accept': 'application/json' },
+            body: new FormData(form)
+        });
+        const data = await res.json();
+        if (res.ok && data.success) {
+            form.reset();
+            statusLine.className = 'form-status ok';
+            statusLine.textContent = 'Thank you! Your message has been sent.';
+        } else {
+            throw new Error(data.message || 'The message could not be sent.');
+        }
+    } catch (err) {
+        statusLine.className = 'form-status error';
+        statusLine.textContent = 'Sorry, something went wrong: ' + err.message + ' You can also reach me on Discord.';
+    } finally {
+        button.disabled = false;
+    }
+});
 </script>
 
-
 </body>
-    </html>
+</html>

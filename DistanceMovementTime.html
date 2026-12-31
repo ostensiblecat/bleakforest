@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Distance, Movement, &amp; Time</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+</head>
+<body>
+  <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Distance, Movement, &amp; Time</h3>
+        <ul>
+            <li><a href="#distance-time-and-the-hex-hierarchy">Distance &amp; Hex Hierarchy</a></li>
+            <li><a href="#the-league-and-the-travel-budget">Travel Budget</a></li>
+            <li><a href="#the-eight-hour-travel-day">Travel Day</a></li>
+            <li><a href="#operational-scouting-and-exploration">Scouting &amp; Exploration</a></li>
+            <li><a href="#from-encounter-to-combat">Encounter to Combat</a></li>
+            <li><a href="#range-bands">Range Bands</a></li>
+            <li><a href="#time-units">Time Units</a></li>
+            <li><a href="#movement">Movement</a></li>
+            <li><a href="#strategic-movement">Strategic Movement</a></li>
+            <li><a href="#special-movement">Special Movement</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html" aria-current="page">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div> 
+    
+    <!-- MAIN BOOK PAGE -->
+    <main>
+	<div class="top-title">
+            <div class="crest">
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            <h1>Bleak Forest</h1>
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+        </div>
+             <h2>Playing the Game: Distance, Movement, &amp; Time</h2>
+        <h2>© Johnathan L. Bingham & Ostensible Cat Design</h2>
+
+</div>
+        <span id="travel"></span>
+<section id="distance-time-and-the-hex-hierarchy">
+<h2>Distance, Movement, and Time</h2>
+<p>Bleak Forest is about more than carrying out the will of the Fates and setting the cosmic cycle right. It’s also about the journey. Where you go, how long it takes you to get there, and how far you can push yourself all matter. Tracking time, movement, and distance gives those choices weight and gives your journey through the Forest a tangible structure to follow.</p>
+<h2>Distance, Time, and the Hex Hierarchy</h2>
+<p>Bleak Forest uses nested hex maps. Each map tier is a quarter of the width of the one above it, and each tier has a specific purpose in determining travel, environment, and encounters. Travel is always passed down through the successive hex tiers: crossing an Overland hex means crossing its Operational hexes, and in turn, means entering its Exploration hexes, where the Danger Die determines whether play drops to Encounter and Combat hexes. Melee hexes are for positioning and reach within a Combat hex; they are the smallest tier and do not break down any further from a mapping perspective.</p>
+<ul>
+<li><strong>8 km Overland hexes</strong> for travel across a region (think of a map of a country). Each has one dominant <a href="Terrain.html#overland-terrain">terrain type</a>, such as Forest, Hills or Mountains, which sets its weather, navigation and the local terrains inside it, and shows only the places that are of major regional import and well known: towns, cities, holdfasts and landmarks.</li>
+<li><strong>2 km Operational hexes</strong> for local travel and scouting. Each has its own <a href="Terrain.html#local-terrain">local terrain</a>, rolled from the Overland type (Light Forest, a clearing or Dense Forest inside a Forest hex), and holds the locations of regional import that may be less commonly known on the wider scale: villages, hamlets, ruins and dungeon entrances.</li>
+<li><strong>500 m Exploration hexes</strong> for exploring, foraging, tracking, hiding and making camp (think of a close-up of a village). The Danger Die is rolled each time you enter one. They keep their Operational hex’s terrain type and add <a href="Terrain.html#features-and-tactical-ground">features</a> such as a spring, a deadfall or a ruined wall.</li>
+<li><strong>125 m Encounter hexes</strong> for when an encounter is indicated and determine the range between the parties, chase and pursuit distances, and long-range missile combat.</li>
+<li><strong>31.25 m Combat hexes</strong> for melee, positioning and weapon range.</li>
+<li><strong>8 m Melee hexes</strong> primarily for positioning in melee combat and determining reach for <a href="#range-self">Self</a> to <a href="#range-near">Near</a> ranges.</li>
+</ul>
+<p>The core unit of distance is the <a href="#the-league-and-the-travel-budget"><strong>League</strong></a>, and is fixed 4 km. The time it takes to travel a League depends on your Base Movement, load, terrain and weather. Base Movement 9 travels one League per hour before modifiers, the system’s central reference point; the other movement rates scale above and below it.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Map Tier</th>
+<th>Hex Width</th>
+<th>Crossing-Time Rule</th>
+<th>What Mechanical Issues Resolve Here</th>
+<th>Game Phase</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td id="map-overland">Overland</td>
+<td>8 km (2 Leagues)</td>
+<td>8 ÷ final trekking speed (hours)</td>
+<td>Route planning, the dominant terrain type, weather, navigation, major places and faction territory. Crossing one always passes through its Operational hexes.</td>
+<td>Strategic</td>
+</tr>
+<tr>
+<td id="map-operational">Operational</td>
+<td>2 km (½ League)</td>
+<td>2 ÷ final trekking speed (hours)</td>
+<td>Local terrain: speed, foraging, cover and the Danger modifier. Lesser places such as villages and ruins, local hazards and dungeon approaches.</td>
+<td>Strategic</td>
+</tr>
+<tr>
+<td id="map-exploration">Exploration</td>
+<td>500 m (⅛ League)</td>
+<td>0.5 ÷ final trekking speed (hours); careful movement takes at least
+1 Tick</td>
+<td>The Danger Die, rolled on entering each one; foraging, tracking, stealth, camps and features. No new terrain: use the Operational hex’s.</td>
+<td>Strategic</td>
+</tr>
+<tr>
+<td id="map-encounter">Encounter</td>
+<td>125 m (1⁄32 League)</td>
+<td>Use the declared tactical movement mode and 6-second rounds</td>
+<td>Chases, ambushes, long-range exchanges and approach distance, with sightlines from the local terrain.</td>
+<td>Tactical</td>
+</tr>
+<tr>
+<td id="map-combat">Combat</td>
+<td>31.25 m (1⁄128 League)</td>
+<td>Resolve by 6-second rounds and combat movement rate</td>
+<td>Positioning, charges, weapon range and close fighting, with cover from the local terrain.</td>
+<td>Tactical</td>
+</tr>
+<tr>
+<td id="map-melee">Melee</td>
+<td>8 m (1⁄512 League)</td>
+<td>Resolve by 6-second rounds and combat movement rate</td>
+<td>Reach and who is engaged with whom, from Self to Near range; theatre-of-the-mind zones.</td>
+<td>Tactical</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout">Each flat-topped hex tier is four hexes tall, top to bottom, and nests in the tier above it. Thus the 125
+m Encounter tier maintains the 4:1 progression between the 500 m
+Exploration tier and the 31.25 m Combat tier, and the 8 m Melee tier does the same inside a Combat hex.</div>
+<h3 id="the-league-and-the-travel-budget" class="optional-rule" title="Not essential in Narrator-led play: see Ways to Play">The League and the Travel Budget</h3>
+<ul>
+<li><strong>League:</strong> A League is always 4 km, regardless of
+how long it takes to travel.</li>
+<li><strong>Map translation:</strong> An Overland hex is 2 Leagues,
+an Operational hex is ½ League, an Exploration hex is ⅛ League, an
+Encounter hex is 1⁄32 League, and a Combat hex is 1⁄128 League.</li>
+<li><strong>Crossing time:</strong> Divide the distance by the
+party’s final trekking speed after applying load, terrain, weather,
+mounts, vehicles, and Fatigue. <strong>Note:</strong> this is based on the trekking speed of the slowest member of the party.</li>
+<li><strong>Modifiers:</strong> Difficult terrain and adverse weather
+modify movement rate and add to trekking time.</li>
+</ul>
+<h3 id="the-eight-hour-travel-day">The Eight-Hour Travel Day</h3>
+<p>A full day is comprised of six 4-hour Watches, though a standard travel day
+allows only 8 hours of active movement: two Watches spent travelling.
+Before terrain and weather are factored in, an Encumbered character at Base 3 move covers 16
+km, a heavily loaded character at Base move 6 covers 24 km, a medium-loaded
+character at Base move 9 covers 32 km, and a lightly loaded character at Base
+12 move covers 40 km. Apply terrain and weather multipliers to these
+distances to determine travel time (use the slowest traveller’s final rate for a group moving
+together to determine the party's final travel rate). Travel beyond two Watches in the same day is a <a href="#mode-forced-march"><strong>Forced
+March</strong>.</a></p>
+<h3 id="operational-scouting-and-exploration">Operational Scouting and Exploration</h3>
+<p>When your party leaves a major route to look for a landmark, approach an encounter site, or find a way through a local hazard, switch to <a href="#map-operational"><strong>2 km Operational Hexes</strong></a>. Use the local terrain of each Operational hex you enter, rolling it the first time you enter the area if it has not yet been determined via the map (see <a href="Terrain.html#zooming-in">Zooming in</a>). Before terrain and weather, crossing one Operational hex takes:</p>
+<ul>
+<li>60 minutes at Base Move 3</li>
+<li>40 minutes at Base Move 6</li>
+<li>30 minutes at Base Move 9</li>
+<li>24 minutes at Base Move 12</li>
+</ul>
+<p>When you slow down to forage, follow tracks, hide your passage, set up camp, or take a closer look at your surroundings, switch to <a href="#map-exploration"><strong>500 m Exploration Hexes</strong></a>. Before terrain and weather, crossing one takes:</p>
+<ul>
+<li>15 minutes at Base Move 3</li>
+<li>10 minutes at Base Move 6</li>
+<li>7½ minutes at Base Move 9</li>
+<li>6 minutes at Base Move 12</li>
+</ul>
+<div class="callout">To keep things simple at the table, careful movement through an Exploration hex always takes <strong>at least 1 Tick (10 minutes)</strong> even if you could cross it faster. That leaves time for stopping to search and interact with your surroundings.</div>
+<h3 id="from-encounter-to-combat">From Encounter to Combat</h3>
+<p><a href="Danger-dice-and-encounter-tables.html#when-danger-finds-you">When the Danger Die finds something</a>, an encounter begins within an Exploration hex. You then switch to the 125 m
+Encounter hexes to establish approach distance, pursuit, or long-range
+fire. The starting distance between parties is then determined, with cover from the local terrain. Four Encounter hexes span one Exploration hex (500 m, or ⅛ League). Crossing an
+Encounter hex uses the movement mode declared for that round. Tactical
+walking covers the following distance in a 6 second tactical round:</p>
+<ul>
+<li> 2 m at Base Move 3</li>
+<li> 4 m at Base Move 6</li>
+<li> 6 m at Base Move 9</li> 
+<li>8 m at Base Move 12 </li> 
+</ul>
+<p>Thus based upon final travel rates, crossing a 125 m Encounter hex takes about 63, 32, 21, or 16 rounds respectively. Running covers 6, 12, 18, or 24 m per
+round. When precise positioning matters, shift to 31.25 m Combat hexes
+and resolve movement round by round using the character’s <a href="#mode-combat">combat
+movement rate</a>. Inside a Combat hex, use 8 m <a href="#map-melee">Melee Hexes</a> to settle reach and who is engaged with whom.</p>
+<h3 id="range-bands">Range Bands</h3>
+<ul>
+<li id="range-self"><strong>Self:</strong> The character and anything carried or
+worn.</li>
+<li id="range-close"><strong>Close:</strong> Within 3 m; immediate reach and close
+melee.</li>
+<li id="range-near"><strong>Near:</strong> More than 3 m and up to 25 m.</li>
+<li id="range-far"><strong>Far:</strong> More than 25 m and up to 100 m.</li>
+<li id="range-distant"><strong>Distant:</strong> More than 100 m and up to 300
+m.</li>
+<li id="range-span"><strong>Span:</strong> More than 300 m and up to 500 m (one Exploration
+Hex).</li>
+</ul>
+<h3 id="time-units">Time Units</h3>
+<ul>
+<li id="time-round"><strong>Round:</strong> One exchange of actions in combat. A
+round lasts 6 seconds for all movement calculations.</li>
+<li id="time-tick"><strong>Tick:</strong> 10 minutes of exploration, recovery, or
+camp activity.</li>
+<li id="time-mark"><strong>Mark:</strong> 1 hour, equal to 6 Ticks. Before terrain
+and weather, a traveller covers 2 km at Base 3, 3 km at Base 6, 4 km at
+Base 9, or 5 km at Base 12 during one Mark.</li>
+<li id="time-watch"><strong>Watch:</strong> 4 hours, equal to 4 Marks. Distance
+covered equals the party’s final hourly trekking speed × 4.</li>
+<li id="time-day"><strong>Day:</strong> 24 hours, divided into 6 Watches.</li>
+<li id="time-travel-day"><strong>Travel day:</strong> 8 hours of active movement in a
+single 24 hour period (does not need to be consecutive), equal to 2
+Watches.</li>
+</ul>
+</section>
+
+<section id="movement">
+<h2>Movement</h2>
+<p>Humans and humanoids have a Base Movement set by how full their
+Inventory is. Base Movement governs walking, running, combat movement,
+trekking, climbing and swimming. A group travelling together uses the
+lowest current Base Movement among its members.</p>
+<br>Base 12 is a fit adult under a light load, keeping up a comfortable 5
+km/h walking pace. Base 9 is 4 km/h, Base 6 is 3 km/h and Base 3 is 2
+km/h. For Base Movement 3–12, trekking speed is Base Movement ÷ 3 + 1
+km/h; Base Movement 0 always means a speed of 0.
+<br>Tactical rates are short-burst abstractions; never convert them into
+hourly travel speeds. Trekking speed governs all movement measured in
+Marks, Watches, Leagues and travel hexes.
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Load</th>
+<th>Inventory filled</th>
+<th>Base Movement</th>
+<th>Trekking speed</th>
+<th>Per Watch / Travel day</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td id="light-load">Light</td>
+<td>Empty to 30%</td>
+<td>12</td>
+<td>5 km/h</td>
+<td>20 km / 40 km</td>
+<td>—</td>
+</tr>
+<tr class="centered-column">
+<td id="medium-load">Medium</td>
+<td>31–60%</td>
+<td>9</td>
+<td>4 km/h</td>
+<td>16 km / 32 km</td>
+<td>—</td>
+</tr>
+<tr class="centered-column">
+<td id="heavy-load">Heavy</td>
+<td>61–90%</td>
+<td>6</td>
+<td>3 km/h</td>
+<td>12 km / 24 km</td>
+<td>—</td>
+</tr>
+<tr class="centered-column">
+<td id="encumbered-load">Encumbered</td>
+<td>91% to full</td>
+<td>3</td>
+<td>2 km/h</td>
+<td>8 km / 16 km</td>
+<td>Cannot run</td>
+</tr>
+<tr class="centered-column">
+<td id="immobile-load"><a href="conditions-death.html#immobilised-cond">Immobilised</a></td>
+<td>Over capacity</td>
+<td>0</td>
+<td>Cannot move</td>
+<td>0 km / 0 km</td>
+<td>At Risk</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="tactical-move">Tactical Movement</h3>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Mode</th>
+<th>Distance per 6-second round (Base 3 / 6 / 9 /
+12)</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td id="mode-walk">Walking</td>
+<td>Two-thirds Base Movement: 2 / 4 / 6 / 8 m</td>
+<td>Allows mapping and careful observation of your surroundings.</td>
+</tr>
+<tr>
+<td id="mode-run">Running</td>
+<td>Twice Base Movement: — / 12 / 18 / 24 m</td>
+<td>Prevents mapping and other careful activity. A runner is
+automatically surprised, cannot surprise others, and may draw attention
+through noise. Encumbered characters cannot run.</td>
+</tr>
+<tr>
+<td id="mode-combat">Combat</td>
+<td>Half Base Movement: 1.5 / 3 / 4.5 / 6 m</td>
+<td>You may move this distance and still take an action, such as
+attacking, casting, advancing or retreating.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="strategic-movement">Strategic Movement</h3>
+<p><strong id="mode-trekking">Trekking:</strong> You calculate trekking speed by dividing the Base Movement rate by 3
+and adding 1 kilometre per hour. Thus:
+<ul>
+<li>Base 3 travels at 2 km/h</li>
+<li>Base 6 at 3 km/h</li>
+<li>Base 9 at 4 km/h</li> 
+<li>Base 12 at 5 km/h</li>
+</ul>
+During one 4-hour Watch, these
+rates cover 8 km, 12 km, 16 km, and 20 km respectively; during the
+standard 8-hour travel day, they cover 16 km, 24 km, 32 km, and 40 km
+before terrain and weather are factored in. To determine any map crossing time, divide the hex width by the party's final modified
+trekking speed.</p>
+<p><strong id="mode-forced-march">Forced March:</strong> Any travel on foot beyond two Watches
+in the same day is a Forced March. You must make a Corpus save at the end of each
+additional hour travelled. On a success, that hour hour of travel is completed at the
+current trekking rate. On a failure, add 1 Fatigue to your Inventory and halve
+the party’s trekking speed from the beginning of the next hour until
+a Full Rest removes that Fatigue.</p>
+<h3 id="special-movement">Special Movement</h3>
+<ul>
+<li><strong>Climbing:</strong> Make a Climb <a href="Bleak-Forest-Core.html#activity-check">Activity Check</a> against
+the specified <a href="Bleak-Forest-Core.html#core-mechanic">BAM! determined for the surface to be scaled</a>, adding your Corpus modifier. Climbing movement is
+half your applicable walking or combat speed.</li>
+<li><strong>Falling:</strong> Suffer 1d6 Vitality damage for every 3
+m fallen. If the damage exceeds your current Vitality, apply the excess to
+your Corpus ability score directly.</li>
+<li><strong>Moving Through:</strong> you move freely through your allies.
+Moving through an enemy requires a Corpus check (Difficult 16).</li>
+<li><strong>Swimming:</strong> you swim at half your applicable walking or
+combat speed. Make a Corpus check in rough water (BAM! Difficult (16)). When holding your breath,
+make a Corpus check as required; failure causes 1d6 damage per round
+until you exit the hazard.</li>
+</ul>
+</section>
+            <img src="images/CrownedSkullwhite.png" alt="Skull Icon" class="crown-skull">
+
+    </main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+</script>
+    <script src="js/back-to-top.js"></script>
+</body>
+</html>

@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Conditions &amp; Death</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+   <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+
+</head>
+<body>
+
+   <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Conditions &amp; Death</h3>
+        <ul>
+            <li><a href="#damage-1">Damage</a></li>
+            <li><a href="#taking-physical-damage">Physical Damage</a></li>
+            <li><a href="#reaching-0-vitality">Zero Vitality</a></li>
+            <li><a href="#shields-and-absorb-the-blow">Shields &amp; Absorbing Blows</a></li>
+            <li><a href="#conditions">Conditions</a></li>
+            <li><a href="#minor-conditions">Minor Conditions</a></li>
+            <li><a href="#moderate-conditions">Moderate Conditions</a></li>
+            <li><a href="#severe-conditions">Severe Conditions</a></li>
+            <li><a href="#extreme-conditions">Extreme Conditions</a></li>
+            <li><a href="#special-conditions">Special Conditions</a></li>
+            <li><a href="#fatigue-cond">Fatigue</a></li>
+            <li><a href="#full-recursion-death">Recursion &amp; Death</a></li>
+            <li><a href="#echoes">Echoes</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html" aria-current="page">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+    <!-- MAIN BOOK PAGE -->
+    <main>
+        <div class="top-title">
+            <div class="crest">
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+                <h1>Bleak Forest</h1>
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            </div>
+            <h2>Playing the Game: Conditions &amp; Death</h2>
+            <h2>Created by Johnathan L. Bingham</h2>
+        </div>
+        
+       
+    
+<img src="images/Life Eternal from Death.png" alt="Life Eternal from Death winged angel" class="coming-soon">
+ <h1>Conditions & Death</h1>
+<section id="damage-1">
+<h2>Damage</h2>
+<p>The Bleak Forest can be grim and unpredictable. There are many factors that can injure, maim, and even kill an adventurer. Walking the Fated Road is not easy and sometimes even death is not a reprieve. This page discusses how you take and are affected by damage.</p>
+<h4 id="taking-physical-damage">Taking Physical Damage</h4>
+When you take physical damage:
+<ul>
+<li>Reduce the damage taken by your Armour Rating.</li>
+<li>Subtract any remaining damage from your Vitality.</li>
+</ul>
+<div class="callout">If armour absorbs all the damage, you lose no Vitality. Some
+abilities and effects may bypass or reduce armour; these exceptions are
+explained in their own rules.</div>
+<h4 id="reaching-0-vitality">Reaching 0 Vitality</h4>
+When your Vitality falls to 0 or lower, you become
+impaired and must immediately make a <strong>Critical
+Damage Check</strong> as follows:<br><br>
+<div class="indent"><strong>Corpus save:</strong> d20 + Corpus modifier vs. Difficult
+(16):
+<ul>
+<li><strong>Success:</strong> Your Vitality becomes 0, but you take
+no attribute damage from that hit.</li>
+<li><strong>Failure:</strong> Apply the excess damage directly to the
+relevant attribute—usually Corpus for physical attacks and sustain a <a href="#conditions">condition</a> depending on the attribute damage sustained.</li>
+</ul>
+</div>
+<strong>Excess damage</strong> is the amount by which an attack reduces your Vitality score
+below 0.
+While your Vitality remains at 0, all further damage goes directly to
+the relevant attribute. You do not make another Critical Damage
+Check.
+<div class="callout"><strong>Paying for magic:</strong> if you decide to spend Vitality to pay for an Arcane working’s cost, you can only bring you score down to 0 (the Critical Damage Check applies if you do go to zero). To exceed your available Vitality, you must declare <a href="paths-arcane.html#extremis">Extremis</a> and sacrifice Corpus instead of making this check.</div>
+<h3 id="shields-and-absorb-the-blow">Shields and Absorb the Blow</h3>
+<p>A shield normally adds to your Armour Rating. You may instead elect use it
+to <strong>Absorb the Blow</strong>, taking all the damage rolled to the shield. Shield types have the following absorption capacity:</p>
+<ul>
+<li><strong><a href="Equipment.html#armour-buckler">Buckler:</a></strong> absorbs up to 3 damage</li>
+<li><strong><a href="Equipment.html#armour-shield">Shield:</a></strong> absorbs up to 6 damage</li>
+<li><strong><a href="Equipment.html#armour-tower-shield">Tower Shield:</a></strong> absorbs up to 12 damage</li>
+</ul>
+<div class="callout">If the shield's absorption capacity has not been exceeded, apply the damage
+to the shield’s Durability. Damaged shields can be repaired using the
+normal equipment repair rules. If the attack deals more damage than the shield can absorb, the
+remaining damage is then transferred to armour as per the normal rules, then applied to Vitality for the remainder.<br><br>
+A shield reduced to 0 Durability is
+destroyed and is beyond repair.</div>
+</section>
+
+<section id="conditions">
+<h2>Conditions</h2>
+<p>After taking attribute damage and being stabilised, you gain a
+Condition applied to the relevant attribute based on the amount of damage taken. Each attribute has one
+slot for each Condition level (Minor, Moderate, Severe, and Extreme)
+which is applied when you have sustained attribute damage past a
+defined threshold:</p>
+<ul>
+<li><strong>Minor:</strong> 1–2 points of attribute damage</li>
+<li><strong>Moderate:</strong> 3 or more points, up to half the
+attribute’s maximum score</li>
+<li><strong>Severe:</strong> More than half the attribute’s maximum
+score, leaving at least 3 points</li>
+<li><strong>Extreme:</strong> The attribute is reduced to 1 or 2
+points</li>
+</ul>
+<h3 id="minor-conditions">Minor Conditions</h3>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Condition</th>
+<th>Effect</th>
+<th>Duration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Corpus</td>
+<td id="condition-bloodied">Bloodied</td>
+<td><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Disadvantage</a> (-1 to d20 rolls) on Corpus checks and saves.
+Vitality recovery time is doubled for the duration of condition</td>
+<td>Until a Short Rest or healing is applied</td>
+</tr>
+<tr>
+<td>Anima</td>
+<td id="condition-dizzied">Dizzied</td>
+<td>Minor Disadvantage (-1 to d20 rolls) on Anima checks and saves.
+Vitality recovery time is doubled for the duration of condition</td>
+<td>Until a Short Rest or healing is applied</td>
+</tr>
+<tr>
+<td>Spiritus</td>
+<td id="condition-confounded">Confounded</td>
+<td>Minor Disadvantage (-1 to d20 rolls) on Spiritus checks and saves.
+Vitality recovery time is doubled for the duration of condition</td>
+<td>Until a Short Rest or healing is applied</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="moderate-conditions">Moderate Conditions</h3>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Condition</th>
+<th>Effect</th>
+<th>Duration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Corpus</td>
+<td id="condition-wounded">Wounded</td>
+<td>Moderate Disadvantage on Corpus checks and saves. Vitality recovery
+time is doubled for the duration of the condition</td>
+<td>Until a Full Rest or 2nd Order healing</td>
+</tr>
+<tr>
+<td>Anima</td>
+<td id="condition-concussed">Concussed</td>
+<td>Moderate Disadvantage on Anima checks and saves. Vitality recovery
+time is doubled for the duration of the condition</td>
+<td>Until a Full Rest or 2nd Order healing</td>
+</tr>
+<tr>
+<td>Spiritus</td>
+<td id="condition-confused">Confused</td>
+<td>Moderate Disadvantage on Spiritus checks and saves. Vitality
+recovery time is doubled for the duration of condition</td>
+<td>Until a Full Rest or 2nd Order healing</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="severe-conditions">Severe Conditions</h3>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Condition</th>
+<th>Effect</th>
+<th>Duration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Corpus</td>
+<td id="condition-maimed">Maimed</td>
+<td>Major Disadvantage on Corpus checks and saves. Vitality recovery
+time is doubled for the duration of the condition. There is a 50% chance of
+permanently losing 1 Corpus</td>
+<td>1d6 weeks, or 3rd Order healing</td>
+</tr>
+<tr>
+<td>Anima</td>
+<td id="condition-brutalised">Brutalised</td>
+<td>Major Disadvantage on Anima checks and saves. Vitality recovery time
+is doubled for the duration of the condition. There is a 50% chance of
+permanently losing 1 Anima</td>
+<td>1d6 weeks, or 3rd Order healing</td>
+</tr>
+<tr>
+<td>Spiritus</td>
+<td id="condition-traumatised">Traumatised</td>
+<td>Major Disadvantage on Spiritus checks and saves. Vitality recovery
+time is doubled for the duration of the condition. There is a 50% chance of
+permanently losing 1 Spiritus</td>
+<td>1d6 weeks, or 3rd Order healing</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="extreme-and-special-conditions">Extreme and Special Conditions</h3>
+<h4 id="extreme-conditions">Extreme Conditions</h4>
+<p>Extreme Conditions depend on the situation, but they are permanent or
+chronic. Examples include blindness, deafness, and missing limbs. They
+permanently impair the affected attribute.</p>
+<h4 id="special-conditions">Special Conditions</h4>
+<p>Special Conditions are usually temporary. They include:</p>
+<ul>
+<li><a href="#arcane-burn-cond">Arcane Burn</a></li>
+<li><a href="#blinded-cond">Blinded</a></li>
+<li><a href="#encumbered-cond">Encumbered</a></li>
+<li><a href="#fatigue-cond">Fatigued</a></li>
+<li><a href="#poisoned-cond">Poisoned</a></li>
+<li><a href="#restrained-or-held-cond">Restrained or Held</a></li>
+<li><a href="#bleeding-cond">Bleeding</a></li>
+<li><a href="#bound-cond">Bound</a></li>
+<li><a href="#charmed-cond">Charmed</a></li>
+<li><a href="#cursed-cond">Cursed</a></li>
+<li><a href="#diseased-cond">Diseased</a></li>
+<li><a href="#distracted-cond">Distracted</a></li>
+<li><a href="#dominated-cond">Dominated</a></li>
+<li><a href="#exhausted-cond">Exhausted</a></li>
+<li><a href="#frightened-cond">Frightened</a></li>
+<li><a href="#immobilised-cond">Immobilised</a></li>
+<li><a href="#knocked-prone-cond">Knocked Prone</a></li>
+<li><a href="#locked-cond">Locked</a></li>
+<li><a href="#petrified-cond">Petrified</a></li>
+<li><a href="#sickened-cond">Sickened</a></li>
+<li><a href="#slowed-cond">Slowed</a></li>
+<li><a href="#stunned-cond">Stunned</a></li>
+</ul>
+<h4 id="arcane-burn-cond" class="make-underline">Arcane Burn</h4>
+Moderate Disadvantage on every arcane working (casting rolls, crafting checks and healing checks) until a Full Rest. Gaining it again while it lasts worsens it to Major Disadvantage. Healing does not remove it. Caused by overreaching with Vitality: see <a href="paths-arcane.html#arcane-burn">Arcane Burn</a>.
+<h4 id="blinded-cond" class="make-underline">Blinded</h4>
+You cannot see. Attacks and sight-based checks are at Extreme
+Disadvantage, and attacks against you have Moderate Advantage.
+<h4 id="encumbered-cond" class="make-underline">Encumbered</h4>
+While Encumbered, your movement is reduced and you
+cannot run. Your normal carrying capacity is 10 inventory slots,
+modified by your Corpus modifier. For example, Corpus 16 gives a +3
+modifier, for a total capacity of 13 slots. Movement Rates and Load
+bands are:
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Movement Rate</th>
+<th>Load Band</th>
+<th>Inventory</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12</td>
+<td>Light load</td>
+<td>Inventory Empty up to 30% filled</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Medium Load</td>
+<td>Inventory 31 to 60% filled</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Heavy Load</td>
+<td>Inventory 61 to 90% filled</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Encumbered</td>
+<td>Inventory 91% filled, up to full</td>
+</tr>
+<tr>
+<td>0</td>
+<td><a href="#immobilised-cond">Immobilised</a></td>
+<td>Over capacity: more items than slots</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="fatigue-cond" class="make-underline">Fatigue</h4>
+You cannot recover Vitality or attribute points if you lack food,
+water, or rest. After 24 hours without food, water or rest, make a
+Corpus save; on a failure, gain 1 Fatigue marker. Each marker takes up
+one inventory slot. If you have no free slots, you must drop an item or
+become <a href="#immobilised-cond">Immobilised</a> until you make room. Repeat the save each Watch you
+remain without them.
+<div class="indent">
+<h4 id="removing-fatigue" class="make-underline">Removing Fatigue</h4>
+<ul>
+<li>An uninterrupted <strong>Short Rest</strong> of 1 Watch removes 1
+Fatigue marker.</li>
+<li>An uninterrupted <strong>Full Rest</strong> of 2 Watches, or 8
+hours, removes all Fatigue.</li>
+</ul>
+<h4 id="fatigue-ceiling" class="make-underline">Fatigue Ceiling</h4>
+Your Fatigue Ceiling equals twice your Corpus modifier, with a
+minimum of 2. Examples:
+<ul>
+<li>Corpus modifier +2: Fatigue Ceiling 4</li>
+<li>Corpus modifier 0 or lower: Fatigue Ceiling 2</li>
+</ul>
+<p>If your Fatigue exceeds this limit, you become
+<a href="#immobilised-cond"><strong>Immobilised</strong></a>: you cannot move or act, except to speak,
+make saves, and drop items.</p>
+<ul>
+<li>Immediately make a Corpus save against <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>. On a
+failure, lose 1 Corpus.</li>
+<li>Repeat this save every hour you remain at or above your Fatigue
+Ceiling without addressing the cause.</li>
+</ul>
+<p>Eating, drinking, and completing a 4-hour Short Rest end the
+Immobilised condition and stop the hourly saves.</p>
+<p>Corpus lost to Fatigue recovers at a rate of 1 point per Full Rest as
+per normal. If Corpus falls to 0, you die. If Corpus falls to exactly 1,
+immediately make one Corpus save against Average (13):</p>
+<ul>
+<li><strong>Success:</strong> Remain at 1 Corpus.</li>
+<li><strong>Failure:</strong> Die.</li>
+</ul>
+<p>Make this save only once, when you first reach 1 Corpus.</p>
+<div class="example-box"><strong>Example:</strong> A character with Corpus 14 has a +2
+modifier and a Fatigue Ceiling of 4. The fourth Fatigue marker causes no
+extra effect. When the character would gain a fifth marker, they become
+Immobilised and make a Corpus save. On a failure, they lose 1 Corpus.
+They repeat the save every hour until they eat, drink, and rest.</div>
+</div>
+<h4 id="poisoned-cond" class="make-underline">Poisoned</h4>
+Minor Disadvantage on Corpus checks and saves, plus any effect the
+poison lists, until it runs its course or is purged.
+<h4 id="restrained-or-held-cond" class="make-underline">Restrained or Held</h4>
+You cannot move or take physical actions, and attacks against you
+have Moderate Advantage. Repeat the save at the end of each round unless
+the source says otherwise.
+<h4 id="bleeding-cond" class="make-underline">Bleeding</h4>
+Lose 1 Vitality at the end of each round (each Tick outside combat)
+until stopped by a Healing power, a herb that stops Bleeding, or 1 Tick
+of first aid (Wits check, Average 13).
+<h4 id="bound-cond" class="make-underline">Bound</h4>
+You cannot move beyond Close range (3 m) of the point or creature
+that binds you, but you may still attack and cast.
+<h4 id="charmed-cond" class="make-underline">Charmed</h4>
+You treat the charmer as Friendly (or better, if the effect says so)
+and will not knowingly harm them. The effect ends if the charmer or
+their allies harm you.
+<h4 id="cursed-cond" class="make-underline">Cursed</h4>
+A lasting magical affliction with the effect its source describes. It
+ends only by the remedy the source names.
+<h4 id="diseased-cond" class="make-underline">Diseased</h4>
+Suffer the disease’s listed effect at the end of each day until
+cured. The disease’s rank sets the cure required.
+<h4 id="distracted-cond" class="make-underline">Distracted</h4>
+Moderate Disadvantage on Anima checks.
+<h4 id="dominated-cond" class="make-underline">Dominated</h4>
+You follow the controller’s verbal commands as though they were your
+own intentions. You cannot be made to kill yourself, and you repeat the
+save each time you are ordered to act against a core belief or an oath, or
+to harm an ally.
+<h4 id="exhausted-cond" class="make-underline">Exhausted</h4>
+Minor Disadvantage on all checks and saves, and you cannot run. A
+Full Rest clears it.
+<h4 id="frightened-cond" class="make-underline">Frightened</h4>
+You must move away from the source at full speed each round and
+cannot take offensive actions. Repeat the save at the end of each of
+your turns. Fear effects use this condition.
+<h4 id="immobilised-cond" class="make-underline">Immobilised</h4>
+You cannot move, and you cannot act except to speak, make saves, and
+drop or hand over items you carry. You cannot cast spells, powers or
+sigils. Attacks against you have Moderate Advantage.<br>
+Immobilised is harsher than <a href="#restrained-or-held-cond">Restrained or Held</a>,
+which still lets you speak and cast. How it ends depends on its cause:
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Cause</th>
+<th>Ends</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#encumbered-cond">Over capacity</a>: you hold more items or Fatigue markers than you have inventory slots</td>
+<td>As soon as you drop or hand over enough items to fit your slots. Fatigue markers cannot be dropped.</td>
+</tr>
+<tr>
+<td><a href="#fatigue-ceiling">Over your Fatigue Ceiling</a></td>
+<td>When you eat, drink and complete a 4-hour Short Rest. Until then, make a Corpus save against Average (13) every hour; each failure costs 1 Corpus.</td>
+</tr>
+<tr>
+<td>Anything else, such as a spell, venom or trap</td>
+<td>As the source says. If it says nothing, repeat the save that caused it at the end of each round.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="knocked-prone-cond" class="make-underline">Knocked Prone</h4>
+You are on the ground. Standing costs your Move action. Melee attacks
+against you have Moderate Advantage; ranged attacks against you have
+Moderate Disadvantage.
+<h4 id="locked-cond" class="make-underline">Locked</h4>
+You cannot cast spells, powers or sigils for 1 full round.
+<h4 id="petrified-cond" class="make-underline">Petrified</h4>
+You are fully immobile and cannot act. Your Armour Rating is 6 while
+it lasts.
+<h4 id="sickened-cond" class="make-underline">Sickened</h4>
+Minor Disadvantage on all checks and saves, and you cannot eat or
+drink.
+<h4 id="slowed-cond" class="make-underline">Slowed</h4>
+Your movement is halved, you take only one action per round, and your
+attacks are at Moderate Disadvantage.
+<h4 id="stunned-cond" class="make-underline">Stunned</h4>
+You cannot act, and attacks against you have Moderate Advantage.
+</section>
+
+<section id="full-recursion-death">
+<h2>Full Recursion: Death</h2>
+<p>Death is not always the end. The Fates have selected you to fulfil a purpose. This is not a kindness, you are a tool to be utilized at the discretion of the Fates. The Bleak Forest Engine Core rules follow the Recusion rules listed below. However, other implementations (including your own may differ (or may not use Recursion at all). When a character dies, make a final
+<a href="doom-and-boon.html#doom-save">Doom save</a> against a BAM! of <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>.</p>
+<h3 id="success">Success</h3>
+<p>The Sisters return you to the road with:</p>
+<ul>
+<li>1 Vitality</li>
+<li>1 fewer Doom</li>
+<li>The clothes on your back</li>
+<li>One chosen possession</li>
+<li>All Skills, Fragments, and Road Degree</li>
+</ul>
+All other physical inventory is lost.
+<h3 id="failure">Failure</h3>
+<p>The character is permanently lost and becomes a Fragment that may
+provide information to other characters. The player creates a new
+character one Degree below the highest in the party, with the appropriate Skills (see <a href="Advancement.html#new-characters">New and Replacement Characters</a>).</p>
+</section>
+
+<section id="echoes">
+<h2>Echoes</h2>
+<p>Death leaves traces. Each time a Player Character dies and Recurses,
+they gain 1 Echo. When death occurs mid-session, all Echoes are banked
+and resolved at the start of the next session — see Echo Bank below.
+<strong>You may hold a maximum of 3 Echoes at any one time.</strong>
+Echoes persist through Recursion. Echoes you held before dying are
+retained and count toward the cap of 3 — you then gain 1 new Echo from
+the death, provided you are below the maximum. However, Echoes may only
+be spent during your current life or in the first Watch of a new life
+after Recursion. Any Echo that has survived two consecutive Recursions
+without being spent is lost — the Forest does not allow grief to
+accumulate indefinitely.</p>
+<p>Echoes ensure that even failure builds meaning — but only if you act
+on what you have learned.</p>
+<h3 id="echo-bank">Echo Bank</h3>
+<h4 id="echoes-1">Echoes</h4>
+<p>Each death before Recursion grants 1 Echo. Echoes are banked; up to 3
+at a time; and may be spent in the first Watch after returning. Spend them as
+follows:</p>
+<ul>
+<li>Spend 1 Echo: Retain one specific item that was lost on
+death.</li>
+<li>Spend 1 Echo: Restore 1d6 Vitality beyond the 1 Vitality received
+on return.</li>
+<li>Spend 1 Echo: Carry forward knowledge of one thing the character
+witnessed at the moment of death; a Fragment, a Herald's location, a
+Seal Condition. Counts as a discovered Fragment.</li>
+</ul>
+<p>When a character dies mid-session, the mechanical consequences of
+Recursion are resolved at the <strong>start of the next
+session</strong>, not immediately. Death is narrated at the table —
+describe how the character falls, what the Forest takes, what the last
+sensation is — but the dice are set aside. The return of attributes to their maximum (nothing is rerolled), the
+spending of Echoes, and the declaration of starting equipment all happen
+as the opening act of the next session.</p>
+<p>All Echoes held at death are banked and available at the start of
+that next session. They may be spent freely during the first Watch of
+the new life. This ensures that Recursion never collapses a session into
+a reroll sequence — every session ends with meaningful play, and every
+session begins with a clean, intentional opening.</p>
+<div class="callout"><strong>Exception —</strong> If death occurs in the final minutes of
+a session and both player and Narrator prefer to resolve it immediately,
+they may. The Echo Bank is a pacing tool, not a requirement.</div>
+</section>
+</main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+</script>
+ <script src="js/back-to-top.js"></script>
+
+</body>
+    </html>

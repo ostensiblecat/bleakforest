@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Danger Die &amp; Encounter Tables</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+     <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+<style>
+        .dd-diagram { margin: 1.5em 0; overflow-x: auto; }
+        .dd-svg { display: block; width: 100%; max-width: 760px; min-width: 600px; height: auto; color: inherit; }
+        .dd-diagram figcaption { font-size: 0.9em; opacity: 0.8; margin-top: 0.4em; }
+    </style>
+</head>
+<body>
+<!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Danger Die &amp; Encounter Tables</h3>
+        <ul>
+            <li><a href="#Danger-Die">Danger Die</a></li>
+            <li><a href="#where-to-roll">Where and When to Roll</a></li>
+            <li><a href="#when-danger-finds-you">When It Finds Something</a></li>
+            <li><a href="#building-the-pool">Building the Pool</a></li>
+            <li><a href="#encounter-tables">Encounter Tables</a></li>
+            <li><a href="#rare-encounter-table">Rare Encounters</a></li>
+            <li><a href="#rare-encounter-offers">Quest, Test and Lore</a></li>
+            <li><a href="#Special-Events">Special Events</a></li>
+            <li><a href="#still-watch">Still Watch</a></li>
+            <li><a href="#Alchemist">The Alchemist</a></li>
+			<li><a href="#Bandit">Bandits and Brigands</a></li>
+			<li><a href="#Smith">The Smith</a></li>
+			<li><a href="#Trader">The Trader</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html" aria-current="page">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+        <!-- MAIN BOOK PAGE -->
+    <main>
+        <section id="introduction">
+         <div class="top-title">
+            <div class="crest">
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            <h1>Bleak Forest</h1>
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+        </div>
+             <h2>Playing the Game: Danger Die &amp; Encounter Tables</h2>
+        <h2>© Johnathan L. Bingham & Ostensible Cat Design</h2>
+        
+</div>
+            <img src="images/Sheyla Wolfblooded and the Lunar Sphynx.png" alt="Lunar Sphynx Encounter" class="coming-soon">
+
+
+ <div>
+<!-- Quickstart SECTION -->
+<section id="Danger-Die">
+   <h2>Danger Die</h2>
+<p>The Danger Die is the main determinant of how trouble find you as you move through the Forest. The Danger Die is always rolled in an <strong>Exploration hex</strong> (500 m), the smallest map tier you cross while travelling through the Bleak Forest, and its terrain modifier comes from the local terrain of the <strong>Operational hex</strong> (2 km) that Exploration hex sits in. The Danger Die pool is always at least 1d6 but never more than 4d6.</p>
+
+<h3 id="where-to-roll">Where and when to roll</h3>
+<div class="table-scroll"><table>
+<thead><tr><th>What the characters are doing</th><th>Roll the Danger Die</th></tr></thead>
+<tbody>
+<tr><td><strong>Travel (on or off a road)</strong></td><td>Once for each Watch of travel, using the worst local terrain you cross that Watch. Place the roll in an Exploration hex of that terrain on your path: if it finds something, that is where it happens. On a road for the whole Watch, use the Road’s Danger modifier.</td></tr>
+<tr><td><strong>Explore</strong></td><td>Once for each Exploration hex you search. A thorough search of one takes about an hour, so a Watch of Explore searches about 4.</td></tr>
+<tr><td><strong>Staying in one place:</strong> Forage, Stand guard, Repair, Craft, a Ritual</td><td>Once for the Watch, in the Exploration hex you are in.</td></tr>
+<tr><td><strong>Resting with a guard</strong></td><td>Once for the whole rest, however many Watches it lasts. You do not make a Danger Die check at all if you rest in a sheltered spot: a cave, a roofed ruin, a hollow or thicket you can hide a small fire in, or a place a Survival check (Average 13) finds for you. Night still adds its die.</td></tr>
+<tr><td><strong>Resting without a guard</strong></td><td>Once each Mark (hour) of the rest, with +1 die (see <a href="rest-and-recovery.html#setting-a-guard">Setting a Guard</a>). Shelter does not help. Not possible on Bleak or Dead ground.</td></tr>
+<tr><td><strong>An Ordeal task</strong></td><td>As travel on the way to and around its site; the task’s own encounters come from the task (see <a href="ordeals.html#ordeal-structure">Ordeal Structure</a>).</td></tr>
+<tr><td><strong>A chase</strong> that runs into a new Exploration hex</td><td>Once there, with +1 die (see <a href="Pursuit-and-Evade.html#quick-chase">Quick Chase</a>).</td></tr>
+<tr><td><strong>In a safe settlement</strong></td><td>No Danger Die Check: roll the <a href="settlements.html#settlement-encounters">Settlement Die</a> instead.</td></tr>
+</tbody></table></div>
+<p>The Overland hex sets the weather and the Operational hex sets the terrain modifier, while the Exploration hex where a roll lands is where you find whatever it finds. One roll covers a Watch of travel, about 16 Exploration hexes: the Forest is dangerous, but not in every 500 metres.</p>
+<figure class="dd-diagram" aria-label="Where the Danger Die is rolled">
+<svg class="dd-svg" viewBox="0 0 760 452" role="img" aria-label="Crossing an Overland hex passes through 4 Operational hexes and 16 Exploration hexes; the Danger Die is rolled in each Exploration hex, and an encounter drops play to Encounter and then Combat hexes" font-family="var(--font-sans)">
+<defs><marker id="dd-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<text x="12" y="46" font-size="14" text-anchor="start" font-weight="bold" fill="currentColor" opacity="1.0">Overland hex · 8 km</text>
+<text x="12" y="63" font-size="11.5" text-anchor="start" font-weight="normal" fill="currentColor" opacity="0.8">type · weather · navigation</text>
+<rect x="196" y="26" width="544" height="44" rx="10" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<text x="468.0" y="53" font-size="13" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="1.0">Forest hex: the dominant terrain and the weather for the Watch</text>
+<line x1="210" y1="82" x2="726" y2="82" stroke="currentColor" stroke-width="1.4" opacity="0.6" marker-end="url(#dd-arrow)"/>
+<text x="726" y="98" font-size="11" text-anchor="end" font-weight="normal" fill="currentColor" opacity="0.7">your path across it</text>
+<text x="12" y="146" font-size="14" text-anchor="start" font-weight="bold" fill="currentColor" opacity="1.0">Operational hexes · 2 km</text>
+<text x="12" y="163" font-size="11.5" text-anchor="start" font-weight="normal" fill="currentColor" opacity="0.8">local terrain · speed · Danger</text>
+<polygon points="306.0,152.0 285.0,188.4 243.0,188.4 222.0,152.0 243.0,115.6 285.0,115.6" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<text x="264.0" y="150" font-size="11.5" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="1.0">Light Forest</text>
+<text x="264.0" y="166" font-size="11" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="0.8">Danger +0</text>
+<polygon points="442.0,152.0 421.0,188.4 379.0,188.4 358.0,152.0 379.0,115.6 421.0,115.6" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<text x="400.0" y="150" font-size="11.5" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="1.0">Forest</text>
+<text x="400.0" y="166" font-size="11" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="0.8">Danger +1</text>
+<polygon points="578.0,152.0 557.0,188.4 515.0,188.4 494.0,152.0 515.0,115.6 557.0,115.6" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<text x="536.0" y="150" font-size="11.5" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="1.0">Forest</text>
+<text x="536.0" y="166" font-size="11" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="0.8">Danger +1</text>
+<polygon points="714.0,152.0 693.0,188.4 651.0,188.4 630.0,152.0 651.0,115.6 693.0,115.6" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<text x="672.0" y="150" font-size="11.5" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="1.0">Dense Forest</text>
+<text x="672.0" y="166" font-size="11" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="0.8">Danger +2</text>
+<text x="12" y="236" font-size="14" text-anchor="start" font-weight="bold" fill="currentColor" opacity="1.0">Exploration hexes · 500 m</text>
+<text x="12" y="253" font-size="11.5" text-anchor="start" font-weight="normal" fill="currentColor" opacity="0.8">one roll a Watch, on the worst</text>
+<polygon points="227.0,242.0 220.0,254.1 206.0,254.1 199.0,242.0 206.0,229.9 220.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="209.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="261.0,242.0 254.0,254.1 240.0,254.1 233.0,242.0 240.0,229.9 254.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="243.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="295.0,242.0 288.0,254.1 274.0,254.1 267.0,242.0 274.0,229.9 288.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="277.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="329.0,242.0 322.0,254.1 308.0,254.1 301.0,242.0 308.0,229.9 322.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="311.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="363.0,242.0 356.0,254.1 342.0,254.1 335.0,242.0 342.0,229.9 356.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="345.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="397.0,242.0 390.0,254.1 376.0,254.1 369.0,242.0 376.0,229.9 390.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="379.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="431.0,242.0 424.0,254.1 410.0,254.1 403.0,242.0 410.0,229.9 424.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="413.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="465.0,242.0 458.0,254.1 444.0,254.1 437.0,242.0 444.0,229.9 458.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="447.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="499.0,242.0 492.0,254.1 478.0,254.1 471.0,242.0 478.0,229.9 492.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="481.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="533.0,242.0 526.0,254.1 512.0,254.1 505.0,242.0 512.0,229.9 526.0,229.9" fill="#B3121F" stroke="#B3121F" stroke-width="1.6" opacity="1.0" />
+<rect x="515.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="#F2E9D8" stroke-width="1" opacity="1"/>
+<polygon points="567.0,242.0 560.0,254.1 546.0,254.1 539.0,242.0 546.0,229.9 560.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="549.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="601.0,242.0 594.0,254.1 580.0,254.1 573.0,242.0 580.0,229.9 594.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="583.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="635.0,242.0 628.0,254.1 614.0,254.1 607.0,242.0 614.0,229.9 628.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="617.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="669.0,242.0 662.0,254.1 648.0,254.1 641.0,242.0 648.0,229.9 662.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="651.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="703.0,242.0 696.0,254.1 682.0,254.1 675.0,242.0 682.0,229.9 696.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="685.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<polygon points="737.0,242.0 730.0,254.1 716.0,254.1 709.0,242.0 716.0,229.9 730.0,229.9" fill="none" stroke="currentColor" stroke-width="1.1" opacity="1.0" />
+<rect x="719.0" y="238" width="8" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+<path d="M202.0,216 L202.0,212 L326.0,212 L326.0,216" fill="none" stroke="currentColor" stroke-width="1" opacity="0.45"/>
+<path d="M338.0,216 L338.0,212 L462.0,212 L462.0,216" fill="none" stroke="currentColor" stroke-width="1" opacity="0.45"/>
+<path d="M474.0,216 L474.0,212 L598.0,212 L598.0,216" fill="none" stroke="currentColor" stroke-width="1" opacity="0.45"/>
+<path d="M610.0,216 L610.0,212 L734.0,212 L734.0,216" fill="none" stroke="currentColor" stroke-width="1" opacity="0.45"/>
+<text x="519.0" y="276" font-size="12" text-anchor="middle" font-weight="bold" fill="#B3121F" opacity="1.0">encounter</text>
+<text x="196" y="276" font-size="11" text-anchor="start" font-weight="normal" fill="currentColor" opacity="0.75">quiet : no encounter, keep going</text>
+<text x="12" y="328" font-size="14" text-anchor="start" font-weight="bold" fill="currentColor" opacity="1.0">Encounter hexes · 125 m</text>
+<text x="12" y="345" font-size="11.5" text-anchor="start" font-weight="normal" fill="currentColor" opacity="0.8">approach · surprise · Parley · Flee</text>
+<line x1="519.0" y1="284" x2="364" y2="304" stroke="#B3121F" stroke-width="1.6" opacity="1" marker-end="url(#dd-arrow)"/>
+<polygon points="294.0,334.0 281.0,356.5 255.0,356.5 242.0,334.0 255.0,311.5 281.0,311.5" fill="none" stroke="#B3121F" stroke-width="1.4" opacity="1.0" />
+<polygon points="358.0,334.0 345.0,356.5 319.0,356.5 306.0,334.0 319.0,311.5 345.0,311.5" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<polygon points="422.0,334.0 409.0,356.5 383.0,356.5 370.0,334.0 383.0,311.5 409.0,311.5" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<polygon points="486.0,334.0 473.0,356.5 447.0,356.5 434.0,334.0 447.0,311.5 473.0,311.5" fill="none" stroke="#B3121F" stroke-width="1.4" opacity="1.0" />
+<text x="268.0" y="338" font-size="11" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="1.0">you</text>
+<text x="460.0" y="338" font-size="11" text-anchor="middle" font-weight="normal" fill="currentColor" opacity="1.0">them</text>
+<text x="508" y="330" font-size="11.5" text-anchor="start" font-weight="normal" fill="currentColor" opacity="1.0">Set the distance (1–4 hexes) from the</text>
+<text x="508" y="346" font-size="11.5" text-anchor="start" font-weight="normal" fill="currentColor" opacity="1.0">terrain, then surprise and disposition.</text>
+<text x="12" y="408" font-size="14" text-anchor="start" font-weight="bold" fill="currentColor" opacity="1.0">Combat hexes · 31.25 m</text>
+<text x="12" y="425" font-size="11.5" text-anchor="start" font-weight="normal" fill="currentColor" opacity="0.8">melee · positions · range</text>
+<line x1="364" y1="364" x2="316" y2="392" stroke="currentColor" stroke-width="1.4" opacity="0.7" marker-end="url(#dd-arrow)"/>
+<text x="372" y="384" font-size="11" text-anchor="start" font-weight="normal" fill="currentColor" opacity="0.75">within 125 m, or blows are traded</text>
+<polygon points="273.0,414.0 264.5,428.7 247.5,428.7 239.0,414.0 247.5,399.3 264.5,399.3" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<polygon points="313.0,414.0 304.5,428.7 287.5,428.7 279.0,414.0 287.5,399.3 304.5,399.3" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<polygon points="353.0,414.0 344.5,428.7 327.5,428.7 319.0,414.0 327.5,399.3 344.5,399.3" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<polygon points="393.0,414.0 384.5,428.7 367.5,428.7 359.0,414.0 367.5,399.3 384.5,399.3" fill="none" stroke="currentColor" stroke-width="1.4" opacity="1.0" />
+<text x="412" y="410" font-size="11.5" text-anchor="start" font-weight="normal" fill="currentColor" opacity="1.0">Fight round by round. Afterwards, resume</text>
+<text x="412" y="426" font-size="11.5" text-anchor="start" font-weight="normal" fill="currentColor" opacity="1.0">from the Exploration hex where it began.</text>
+</svg>
+<figcaption>A Watch crossing an Overland Forest hex: 4 Operational hexes, 16 Exploration hexes, and one Danger Die roll for the Watch, made on the worst terrain crossed (Dense Forest, +2). Illustrated here: the roll finds an encounter, placed in an Exploration hex of that terrain, and play drops down a tier to Encounter hexes.</figcaption>
+</figure>
+
+
+<h3 id="when-danger-finds-you">When the Danger Die indicates and Encounter or Event</h3>
+<ol class="indent">
+<li><strong>Read the roll.</strong> If the Wyrd die shows 1, a <a href="#Special-Events">Special Event</a> happens in this Exploration hex. Otherwise add the dice and read the total against your pool size in <a href="#reading-the-result">the results table</a>: a quiet result means keep going; anything else is an encounter of the tier shown. Inside an Ordeal’s footprint, roll 1d6 first: on 4–6 the encounter belongs to the Ordeal (see <a href="ordeals.html#travel-terrain-and-the-danger-die">The Danger Die inside the footprint</a>).</li>
+<li><strong>Stop where you are.</strong> The party halts in this Exploration hex. Its travel, or whatever action it was taking, pauses; note how much of the Watch has passed.</li>
+<li><strong>Roll the encounter</strong> on the <a href="#encounter-tables">Encounter Tables</a> for the tier, unless the Ordeal’s table gives it.</li>
+<li><strong>Drop to Encounter hexes (125 m)</strong> and set how far apart the two sides start, from the local terrain:
+<ul>
+<li><strong>Open ground</strong> (a road, Grassland, Farmland, a Clearing, Desert, Tundra or Coast): 1d3 + 1 Encounter hexes, 250–500 m.</li>
+<li><strong>Broken or wooded ground</strong> (Light Forest, Forest, Rolling or Steep Hills, Scrub or Heath, Mountains, Open Water’s shore): 1d3 Encounter hexes, 125–375 m.</li>
+<li><strong>Close ground</strong> (Dense Forest, Swamp, Ruins, or Bleak or Dead ground), or fog, a downpour or darkness without light: the sides are already within 125 m. Start in Combat hexes, 1d6 hexes apart.</li>
+</ul></li>
+<li><strong>Surprise, disposition and an approach:</strong> play out the encounter with the steps in <a href="action&amp;encounters.html#encounter-procedure-reference">Tactical Turn Actions</a>: Parley, Ruse, Hide, Flee, fight or Submit.</li>
+<li><strong>Drop to Combat hexes (31.25 m)</strong> once the sides are within one Encounter hex (125 m) of each other and positions matter: a charge, melee, cover. Shooting across a longer gap stays in Encounter hexes. Once blows are exchanged, 8 m <a href="DistanceMovementTime.html#map-melee">Melee hexes</a> inside a Combat hex settle reach and who is engaged.</li>
+<li><strong>Climb back up.</strong> Resolve the <a href="action&amp;encounters.html#encounter-aftermath-and-return">aftermath</a>, take the time it used out of the Watch, and carry on with the interrupted action from this Exploration hex (see <a href="action&amp;encounters.html#interruptions">Interruptions</a>). The next Danger Die roll comes with the next Watch. If a chase carried you into a new Exploration hex, roll there now.</li>
+</ol>
+<div class="callout"><strong>A quiet Watch is a Still Watch.</strong> A quiet Danger Die roll only means you keep going. If the whole Watch passes without an encounter or a Special Event, it is a <a href="#still-watch">Still Watch</a>: roll once on the Still Watch table at the end of it.</div>
+
+<h3 id="building-the-pool">Building the pool</h3>
+<p>Start with 1d6 and add the Danger modifier of the <a href="Terrain.html#local-terrain">local terrain</a> of the Operational hex you are in, or of the <a href="Terrain.html#terrain-road">Road</a> if you are on one (see <a href="Terrain.html#which-terrain-row">How the tiers work together</a>). Then apply:</p>
+
+<strong>+1 die each for the following:</strong>
+    <ul>
+        <li>night, </li>
+        <li>Fog,</li>
+        <li>At Risk,</li> 
+        <li>entering a new Exploration hex during an active pursuit,</li>
+        <li>and resting without a guard.</li>
+        </ul>
+
+<strong>−1 die each for the following:</strong>
+    <ul>
+        <li>Downpour,</li>
+        <li>High Winds,</li>
+        <li><a href="skills.html#focus-evasion">Evasion Focus</a> rank (the lowest in a party moving together).</li>
+    </ul>
+<div class="callout">The pool is never fewer than 1d6 or more than 4d6. <a href="Terrain.html#terrain-bleak-forest">Bleak</a> ground starts at 4d6, so nothing raises it further.</div>
+
+<h3>The Wyrd die:</h3> <p>One die in the Danger Die pool is a different colour (or rolled separately). If it shows
+1, a Special Event occurs instead of any other result. The pool's size
+sets its tier: 1d6 Minor, 2d6 Moderate, 3d6 or 4d6 Major. The chance is
+1 in 6 at every pool size.</p>
+<h3 id="reading-the-result">Reading the result</h3>
+<p>If the Wyrd die does not show 1, add all the dice and read the total in your pool’s column. A bigger pool means trouble is likelier and worse, but the bands move with it, so Rare beings stay rare.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr><th>Result</th><th>1d6</th><th>2d6</th><th>3d6</th><th>4d6</th></tr>
+</thead>
+<tbody>
+<tr><td>Special Event (Wyrd die 1; tier by pool)</td><td>16.7%</td><td>16.7%</td><td>16.7%</td><td>16.7%</td></tr>
+<tr><td>Quiet: no encounter, keep going. A Watch with no encounter and no Special Event is a <a href="#still-watch">Still Watch</a>.</td><td>2–5<br>66.7%</td><td>2–5<br>16.7%</td><td>3–7<br>9.3%</td><td>4–9<br>5.4%</td></tr>
+<tr><td>Common Encounter</td><td>6<br>16.7%</td><td>6–9<br>50.0%</td><td>8–11<br>38.0%</td><td>10–13<br>26.6%</td></tr>
+<tr><td>Uncommon Encounter</td><td>—</td><td>10–12<br>16.7%</td><td>12–14<br>26.9%</td><td>14–17<br>35.7%</td></tr>
+<tr><td>Rare Encounter</td><td>—</td><td>—</td><td>15+<br>9.3%</td><td>18+<br>15.6%</td></tr>
+</tbody>
+</table></div>
+<h2 id="at-risk">At Risk</h2>
+At Risk adds 1 die to the pool for as long as its trigger
+lasts. Several triggers at once still add only 1 die. Triggers:
+<ul>
+<li>Travelling without light in the Bleak Forest or other
+darkness.</li>
+<li>Being <a href="conditions-death.html#immobilised-cond">Immobilised</a>, by carrying more than your inventory slots or by exceeding your Fatigue
+Ceiling.</li>
+<li>Suffering a Severe or Extreme Condition.</li>
+<li>Resting without a guard.</li>
+</ul>
+<div class="callout">Except on Bleak or Dead ground, you may rest without setting a guard. If you do, add 1 die and roll the pool each Mark instead of once. On <a href="Terrain.html#terrain-conditions">Bleak or Dead</a> ground you cannot rest without a guard -these areas are simply too taxing and no benefits are accrued from attempts at resting here.</div>
+</section>
+
+<section id="encounter-tables">
+<h2>Encounter Tables</h2>
+<p>The tables here offer possible encounters when travelling between Fated Road sites. Use the following guidance when rolling on the tables:</p>
+    <ul>
+        <li>When the Danger Die shows a <strong>Common</strong> result,
+roll 1d6 to pick the column: on 1–3 use <strong>Common Encounter
+I</strong>, on 4–6 use <strong>Common Encounter II</strong>. Then roll
+1d20 on that column to see which creature you meet.</li>
+        <li>When the Danger Die shows an <strong>Uncommon</strong> result, roll 1d20 on the <strong>Uncommon Encounter</strong>
+column.</li>
+      <li>Rare results and Special Events (a 1 on the Wyrd die) use their
+own tables.</li>  
+    </ul>
+
+
+<div class="example-box"><strong>Example:</strong> your pool of 2d6 totals 8, a Common
+encounter. You roll a 5 on the d6, so you use Common Encounter II. A 12
+on the d20 gives you a Ghoul.</div>
+<h3>Common and Uncommon Encounters (roll d20)</h3>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Die Roll (1d20)</th>
+<th><p>Common Encounter</p>
+<p>(d6: 1–3)</p></th>
+<th><p>Common Encounter II</p>
+<p>(d6: 4–6)</p></th>
+<th>Uncommon Encounter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="creature-compendium.html#animal-small-cat">Animal, Small (Cat)</a></td>
+<td><a href="creature-compendium.html#fae-brownie">Fae (Brownie)</a></td>
+<td><a href="creature-compendium.html#animal-large-dire-wolf">Animal, Large (Dire Wolf)</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="creature-compendium.html#animal-small-fox">Animal, Small (Fox)</a></td>
+<td><a href="creature-compendium.html#fae-changeling">Fae (Changeling)</a></td>
+<td><a href="creature-compendium.html#animal-large-giant-boar">Animal, Large (Giant Boar)</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="creature-compendium.html#animal-small-owl">Animal, Small (Owl)</a></td>
+<td><a href="creature-compendium.html#fae-dwarf">Fae (Dwarf)</a></td>
+<td><a href="creature-compendium.html#animal-large-sabretooth-cat">Animal, Large (Sabretooth Cat)</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="creature-compendium.html#animal-small-raven">Animal, Small (Raven)</a></td>
+<td><a href="creature-compendium.html#fae-elf">Fae (Elf)</a></td>
+<td><a href="creature-compendium.html#animal-huge-cave-bear">Animal, Huge (Cave Bear)</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="creature-compendium.html#animal-small-serpent">Animal, Small (Serpent)</a></td>
+<td><a href="creature-compendium.html#fae-fairy">Fae (Fairy)</a></td>
+<td><a href="creature-compendium.html#demon-cambion">Demon (Cambion)</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="creature-compendium.html#animal-small-toad">Animal, Small (Toad)</a></td>
+<td><a href="creature-compendium.html#fae-goblin">Fae (Goblin)</a></td>
+<td><a href="creature-compendium.html#demon-hellhound">Demon (Hellhound)</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="creature-compendium.html#animal-medium-boar">Animal, Medium (Boar)</a></td>
+<td><a href="creature-compendium.html#harpy">Harpy</a></td>
+<td><a href="creature-compendium.html#elemental-gnome">Elemental (Gnome)</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="creature-compendium.html#animal-medium-large-bat">Animal, Medium (Large Bat)</a></td>
+<td><a href="creature-compendium.html#lambent-moth">Lambent Moth</a></td>
+<td><a href="creature-compendium.html#elemental-salamander">Elemental (Salamander)</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="creature-compendium.html#animal-medium-large-cat">Animal, Medium (Large Cat)</a></td>
+<td><a href="creature-compendium.html#wildings">Wildings</a></td>
+<td><a href="creature-compendium.html#elemental-sylph">Elemental (Sylph)</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="creature-compendium.html#animal-medium-large-centipede">Animal, Medium (Large Centipede)</a></td>
+<td><a href="creature-compendium.html#apparition">Apparition</a></td>
+<td><a href="creature-compendium.html#elemental-undine">Elemental (Undine)</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="creature-compendium.html#animal-medium-giant-rat">Animal, Medium (Giant Rat)</a></td>
+<td><a href="creature-compendium.html#draugr">Draugr</a></td>
+<td><a href="creature-compendium.html#fae-barghest">Fae (Barghest)</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="creature-compendium.html#animal-medium-giant-spider">Animal, Medium (Giant Spider)</a></td>
+<td><a href="creature-compendium.html#ghoul">Ghoul</a></td>
+<td><a href="creature-compendium.html#fae-sidhe-cat">Fae (Sidhe Cat)</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="creature-compendium.html#animal-medium-wolf">Animal, Medium (Wolf)</a></td>
+<td><a href="creature-compendium.html#skeleton">Skeleton</a></td>
+<td><a href="creature-compendium.html#abomination-ape">Abomination Ape</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="creature-compendium.html#animal-large-black-bear">Animal, Large (Black Bear)</a></td>
+<td><a href="creature-compendium.html#zombie">Zombie</a></td>
+<td><a href="creature-compendium.html#bleak-hound">Bleak hound</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a href="creature-compendium.html#animal-large-brown-bear">Animal, Large (Brown Bear)</a></td>
+<td><a href="creature-compendium.html#fae-boggart">Boggart</a></td>
+<td><a href="creature-compendium.html#hag">Hag</a></td>
+</tr>
+<tr>
+<td>16</td>
+<td><a href="creature-compendium.html#animal-large-insect-swarm">Animal, Large (Insect Swarm)</a></td>
+<td><a href="creature-compendium.html#ratling">Ratling</a></td>
+<td><a href="creature-compendium.html#moth-folk">Moth Folk</a></td>
+</tr>
+<tr>
+<td>17</td>
+<td><a href="creature-compendium.html#animal-large-giant-frog">Animal, Large (Giant Frog)</a></td>
+<td><a href="creature-compendium.html#berserker">Berserker</a></td>
+<td><a href="creature-compendium.html#troll">Troll</a></td>
+</tr>
+<tr>
+<td>18</td>
+<td><a href="creature-compendium.html#animal-large-giant-snake">Animal, Large (Giant Snake)</a></td>
+<td><a href="creature-compendium.html#carrion-crowe">Carrion Crowe</a></td>
+<td><a href="creature-compendium.html#warg">Warg</a></td>
+</tr>
+<tr>
+<td>19</td>
+<td><a href="creature-compendium.html#animal-huge-giant-beetle">Animal, Huge (Giant Beetle)</a></td>
+<td><a href="creature-compendium.html#dark-walker">Dark Walker</a></td>
+<td><a href="creature-compendium.html#shade">Shade</a></td>
+</tr>
+<tr>
+<td>20</td>
+<td><a href="creature-compendium.html#demon-imp">Demon (Imp)</a></td>
+<td><a href="creature-compendium.html#fungal-folk">Fungal Folk</a></td>
+<td><a href="creature-compendium.html#wight">Wight</a></td>
+</tr>
+</tbody>
+</table></div>
+  <section id="rare-encounter-table">
+<h3>Rare Encounters (roll d20)</h3>
+<p>Rare encounters are not simply combat threats — they are events, each
+one significant enough to shape the arc of a session. Roll 1d20 on the table below. These
+beings do not exist merely to be fought; approaching them with steel
+drawn is almost always the wrong choice. Each entry names the Quest, Test or Lore it poses (see <a href="#rare-encounter-offers">What a Rare Encounter offers</a>), how it is settled, what it pays and what it costs.
+</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Die Roll (1d20)</th>
+<th>Encounter</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="creature-compendium.html#dragon-young"><strong>Dragon (Young)</strong></a></td>
+<td><strong>Quest/Lore:</strong> It has taken something from a dead traveller: a letter, a name, a sealed vial. It does not understand what it has. The thing can stand in for one Relic Fragment of a Major Ordeal on the road, but never for a Thread.<br><strong>How:</strong> <em>Lore:</em> offer a Fragment, a secret or a True Name and make the <a href="#rare-lore">Lore trade</a> check, with its Anima score (14) as the BAM!. <em>Quest:</em> it names a curiosity for its hoard, something it has heard of but never seen: a crown, a reliquary, a clockwork, a star-chart or the like, worth 10gp or more. It lies within a day’s travel, in a ruin, a lord’s strongroom or another creature’s lair (the Narrator chooses, or roll 1d6: 1–2 a ruin, 3–4 a lord's strongroom, 5–6 another creature's lair). Getting it is 1 to 3 steps, each a check or a scene; bring it within 1d6 days. Coin will not do: it hoards what it does not understand.<br><strong>Reward:</strong> The traveller’s thing, given freely. If no Ordeal on the road needs a Relic Fragment, it holds one true answer instead (as reward 4). A completed Quest pleases it more: also a roll on the Rewards table.<br><strong>Cost:</strong> A failed trade loses what you offered. A missed Quest, or any try at taking the thing, and it attacks; after that, the next Rare result in this Overland hex is the dragon again, and it is Hostile.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="creature-compendium.html#demon-greater"><strong>Demon (Greater)</strong></a></td>
+<td><strong>Test:</strong> It is not hunting you, but it has noticed you. It makes one offer: the Resonant True Name of a Tier I entity (never its own). The offer sounds reasonable. There is no walking away once it has spoken: the Test is the choice, made on the spot.<br><strong>How:</strong> <em>Refuse:</em> the players choose who speaks the refusal; that character makes a Doom save, and it leaves. <em>Accept:</em> it is a <a href="doom-and-boon.html#earning-boon">Temptation</a>: whoever accepts makes a Doom save, and earns a Boon Point as any Temptation does.<br><strong>Reward:</strong> If you accept, the True Name, at once.<br><strong>Cost:</strong> Accepting costs more: the demon wants an errand run, a <a href="#rare-quest">Quest</a> of 1 to 3 steps within 1d6 days that you would not do for anyone else: carry a sealed thing, open a door, bring someone to a crossroads. Until it is done, its attention makes the party <a href="#at-risk">At Risk</a>. Done, it leaves you be. Fail or abandon it and the demon collects: every character makes a Doom save, and the True Name is taken back from memory.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="creature-compendium.html#lych"><strong>Lych</strong></a></td>
+<td><strong>Lore:</strong> It is occupied with a ritual and will not trade. It will not notice you if you do not disturb the circle. Its ritual has to be read instead.<br><strong>How:</strong> One character studies the circle from outside: an Occultism check (Spiritus modifier + Occultism rank) at Challenging (19).<br><strong>Reward:</strong> What the ritual reveals: a sealed location, a forgotten history or a Fragment (as reward 4 in the table below). Succeed with style and you also learn a True Name the ritual speaks.<br><strong>Cost:</strong> With a failure, you learn nothing. A natural 1, or a failure by 5 or more, disturbs the circle, and so does stepping inside it or attacking: the Lych turns on you at once. Fight or flee (see <a href="Pursuit-and-Evade.html#quick-chase">Quick Chase</a>).</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="creature-compendium.html#hag"><strong>Hag Coven (Three)</strong></a></td>
+<td><strong>Quest:</strong> They have a task only the living can complete. It will involve a place you should not go, a person you should not disturb, or a thing you should not touch. They do not cheat, but they interpret narrowly.<br><strong>How:</strong> The task: 1 to 3 steps, each a check or a scene, within 1d6 days.<br><strong>Reward:</strong> One genuine, unambiguous favour (as reward 5 in the table below).<br><strong>Cost:</strong> Fail or abandon the task and they take their due: whoever agreed to it loses 1 Doom, and the Coven is Hostile from then on.</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Elemental (Elder)</strong></td>
+<td><strong>Test:</strong> The elder elemental has a grievance: something was taken from it, or its domain was violated. It does not speak in words.<br><strong>How:</strong> Understand what it wants: a Wits check at Challenging (19), or an Occultism check at Difficult (16). On a success you see what must be done, and can put it right here in one Watch: return what was taken, clear what was fouled, or make the rite it asks for.<br><strong>Reward:</strong> Safe passage, and a roll on the Rewards table.<br><strong>Cost:</strong> Fail, or ignore it, and the terrain itself turns hostile for 1d3 Watches in this Overland hex: +1 die to the Danger Die pool, and navigation checks one step harder.</td>
+</tr>
+<tr>
+<td>6–7</td>
+<td><a href="creature-compendium.html#wild-hunt-rider"><strong>The Wild Hunt</strong></a></td>
+<td><strong>Test:</strong> Roll 1d6. On 1–4 the Hunt passes: its quarry is elsewhere, and you may watch it go, with nothing gained or lost. On 5–6 the quarry is near you, and the Hunt will reach it in 1d3 rounds. Choose one, then make the check.<br><strong>How:</strong> <em>Assist:</em> a Combat or Wiles check at Difficult (16) to turn the quarry towards the riders. <em>Impede:</em> you become the new quarry; run a <a href="Pursuit-and-Evade.html#quick-chase">Quick Chase</a> at Challenging (19). <em>Flee:</em> see <a href="Pursuit-and-Evade.html#pursuit-and-evasion">Pursuit &amp; Evasion</a>; no reward and no cost if you get away.<br><strong>Reward:</strong> <em>Assist:</em> a roll on the Rewards table, but you are bound to the Hunt’s debt: once, later, the Narrator may call on you to ride with it. <em>Impede and escape:</em> the quarry’s thanks, a roll on the Rewards table.<br><strong>Cost:</strong> <em>Assist and fail:</em> the Hunt counts you as part of the quarry: run the chase as if you had impeded it. <em>Caught:</em> each character takes 1d6+1 damage, and the Hunt rides on.</td>
+</tr>
+<tr>
+<td>8–9</td>
+<td><a href="creature-compendium.html#fae-lord-sidhe-noble"><strong>Fae Lord (Sidhe Noble)</strong></a></td>
+<td><strong>Quest/Test/Lore:</strong> The Fae Lord has noticed you and will not be unnoticed in return. It demands a service, a wager or a secret: your choice. It will accept your terms if they are interesting enough, and you must name your stake before it agrees.<br><strong>How:</strong> <em>A service</em> is a Quest: 1 to 3 steps within 1d6 days. <em>A wager</em> is a Test: a contest of the Lord’s choosing, settled with one Guile check with its Anima score as the BAM!. <em>A secret</em> is Lore: the trade check, with a secret of your own as the offer.<br><strong>Reward:</strong> A service or a won wager earns a specific, binding favour (as reward 5). A secret buys a secret: one true answer (as reward 4).<br><strong>Cost:</strong> A failed trade loses the secret you offered. A lost wager costs the stake you named. Breaking your word, or abandoning the service, brings a permanent consequence of the Lord’s choosing: a True Name forgotten, a voice lost at midnight, Minor Disadvantage for ever on one kind of roll.</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Bleak Leviathan</strong></td>
+<td><strong>Test:</strong> Too vast to fight. It passes through the hex like weather. In its wake something has changed (roll 1d6: 1–3 a way opens, and crossing this Overland hex needs no navigation check and takes half the time for the rest of the session; 4–6 a way closes, and you must go round). Something is left behind.<br><strong>How:</strong> A Wits check at Difficult (16) to find it before the Forest reclaims it. The search takes the rest of the Watch.<br><strong>Reward:</strong> What it left: a roll on the Rewards table.<br><strong>Cost:</strong> The Watch is spent, and something that follows in its wake finds you instead: your next Danger Die roll adds 1 die.</td>
+</tr>
+<tr>
+<td>11–12</td>
+<td><a href="creature-compendium.html#revenant-named-dead"><strong>Revenant (Named Dead)</strong></a></td>
+<td><strong>Quest:</strong> Roll 1d6. On 1–3 it is hunting you, for something you did or someone you are. On 4–6 it is someone from your past. Either way, it will tell you why if you ask before it moves. It remembers everything.<br><strong>How:</strong> Ask, and it names what would let it rest: amends made, a debt paid, its unfinished business done, its name carried home. 1 to 3 steps, within 1d6 days. It follows at a distance while you work.<br><strong>Reward:</strong> It rests, and leaves a roll on the Rewards table.<br><strong>Cost:</strong> If you refuse, fail or abandon it, or attack before asking, it fights. Driven off, it comes back: the next Rare result anywhere is the Revenant again, until it is laid to rest.</td>
+</tr>
+<tr>
+<td>13–14</td>
+<td><a href="creature-compendium.html#wyvern"><strong>Wyvern</strong></a></td>
+<td><strong>Test:</strong> Territorial but not mindless. It circles before it commits.<br><strong>How:</strong> A Wits or Guile check at Difficult (16) to turn its attention before it dives.<br><strong>Reward:</strong> It breaks off, marks this hex as claimed and leaves. This location is safe from Wyverns once, and you see where it roosts: a Watch’s climb to the roost (a Corpus check at Average (13)) finds the remains of its other visitors, a roll on the Rewards table.<br><strong>Cost:</strong> It attacks from altitude, with Moderate Advantage on its first strike.</td>
+</tr>
+<tr>
+<td>15–16</td>
+<td><a href="creature-compendium.html#giant-forest"><strong>Forest Giant</strong></a></td>
+<td><strong>Quest/Lore:</strong> It has something: a body it found, a carved object, a trapped creature it does not know what to do with. It does not lie. It is not subtle.<br><strong>How:</strong> <em>Quest:</em> it wants food or something impressive in trade for what it has; it names the thing, to be brought within 1d6 days. <em>Lore:</em> it answers one direct question about the terrain it patrols. In place of a Fragment, secret or True Name it will take tribute of at least 1sp in food or valuables, with no check.<br><strong>Reward:</strong> <em>Quest:</em> the thing it has: a roll on the Rewards table, which is what the body carried, what the carving holds or what the freed creature owes you. <em>Lore:</em> the true answer (as reward 4).<br><strong>Cost:</strong> Cheat it, mock it or try to take what it has, and it is Hostile: it throws rocks first and talks never.</td>
+</tr>
+<tr>
+<td>17–18</td>
+<td><a href="creature-compendium.html#draconic-worm"><strong>Draconic Worm</strong></a></td>
+<td><strong>Test:</strong> Subterranean tremors come before it.<br><strong>How:</strong> A Wits check at Average (13) to feel it coming. If you do, choose: flee (see <a href="Pursuit-and-Evade.html#pursuit-and-evasion">Pursuit &amp; Evasion</a>); lure it away from the path (a Wits check at Difficult (16), with Survival Focus Advantage, costs 1 Watch); or collapse its tunnel (1 Uncommon component and a Wits check at Difficult (16): it seals the path behind you for good).<br><strong>Reward:</strong> <em>Lure:</em> it sheds as it turns, leaving one Rare component. <em>Collapse:</em> the fall opens a roll on the Rewards table.<br><strong>Cost:</strong> Miss the tremors, or fail to lure or collapse, and it erupts beneath you: it has surprise, and each character makes a Corpus save at Average (13) or takes 1d6 damage and falls prone.</td>
+</tr>
+<tr>
+<td>19</td>
+<td><strong>Fen Wytch</strong></td>
+<td><strong>Lore:</strong> She carries a thread. It connects to something in your past that you have not thought about in a long time. She will not speak first.<br><strong>How:</strong> No check. Speak to her and she answers one question with absolute truth, then asks one in return. Your answer is your offer: a secret, which the Narrator may use against you later.<br><strong>Reward:</strong> The true answer (as reward 4). Your answer becomes part of the pattern; she will not tell you what it means.<br><strong>Cost:</strong> Refuse her question, or lie, and the thread snaps: the asker loses 1 Doom, and her answer turns to nothing in your memory.</td>
+</tr>
+<tr>
+<td>20</td>
+<td><strong>The Forest Itself</strong></td>
+<td><strong>Test:</strong> The Forest exercises its will. Trees shift, paths close, and the hex reshapes over 1d3 Watches.<br><strong>How:</strong> A Wits check at Difficult (16) each Watch to hold your bearings, with Survival Focus Advantage.<br><strong>Reward:</strong> If your successes match or beat your failures, you find a landmark not on any map: something the Forest wants you to see, and a roll on the Rewards table.<br><strong>Cost:</strong> If failures outnumber successes, you are displaced to a random adjacent Overland hex and are lost (see <a href="Terrain.html#getting-lost">Getting Lost</a>).</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="rare-encounter-offers">What a Rare Encounter offers</h4>
+<p>Every Rare Encounter poses one of three things, named at the start of its entry: a <strong>Quest</strong>, a <strong>Test</strong> or <strong>Lore</strong>. An entry marked with more than one can go any of those ways; the party’s approach decides which. Each entry gives how it is settled, what it pays and what it costs. Each offers a reward if it goes well and a cost if it goes badly. A Rare Encounter is not an Ordeal: it does not count towards Degrees, has no Ruin die, and gives the Adversary no Hold.</p>
+<ul>
+<li id="rare-quest"><strong>Quest.</strong> The being sets a task that must be done somewhere else: carry something, find someone, end something. The Narrator gives it one to three steps, each a check or a scene, and a time limit (roll 1d6 for the number of days, or set one that fits). Come back when it is done, or let the being find you, and the reward is paid. Fail it or abandon it, and the entry says what the being does about it.</li>
+<li id="rare-test"><strong>Test.</strong> The being tries you here and now: a riddle, a contest, a feat or a choice. It is settled on the spot, usually with one decisive check at the BAM! the entry gives (Difficult (16) if it gives none). Pass and take the reward; fail and take the entry’s cost.</li>
+<li id="rare-lore"><strong>Lore.</strong> An exchange of knowledge. The being knows something, and it wants something known in return. Offer it one of these:
+<ul>
+<li>a <a href="ordeals.html#fragments-preparation-and-omens">Fragment</a> you hold. It is gone from you and no longer counts towards its Ordeal (a Thread’s Fragment can never be traded);</li>
+<li>a secret of your own, such as the truth behind your Drive or Complication. The Narrator may use it against you later;</li>
+<li>a True Name you know.</li>
+</ul>
+Make a Guile check using the being’s Anima score as the BAM! (15 for an Anima of 15), or <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a> if it has none listed, at Minor Advantage if you offer a Fragment or a True Name. On a success it judges the trade fair and answers in kind. On a failure it takes what you offered and gives nothing. A being that will not trade, such as the Lych at its ritual, has to be read instead, with the check its entry gives. Where an entry changes the offer or the check, as the Forest Giant’s tribute and the Fen Wytch’s question do, follow the entry.</li>
+</ul>
+<h4 id="rare-encounter-rewards">Rewards</h4>
+<p>Some entries name their reward. If an entry does not, roll 1d6 when a Quest is completed or a Test is passed. A Lore trade rolls too, but reads a 5 or 6 as 4: knowledge buys knowledge.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr><th>1d6</th><th>Reward</th></tr>
+</thead>
+<tbody>
+<tr><td>1–2</td><td>A <a href="Advancement.html#knacks">Knack</a> of a kind that fits the being: a Lore Knack from the Fen Wytch, a Ground Knack from the Forest Giant.</td></tr>
+<tr><td>3</td><td>An arcane working: one working of 1st Order (on 1d6: 1–4), or 2nd Order (5–6), of a Focus the character has. The being teaches it, or gives it as a page. Learn it as <a href="paths-arcane.html#learning-workings">Copying</a>, at Minor Advantage; a psionic power or healing mending can be learned this way too, without a Training Ordeal.</td></tr>
+<tr><td>4</td><td>A Fragment for an Ordeal on the road, or one true answer to one question.</td></tr>
+<tr><td>5</td><td>A favour. Once, the being acts for you when you call on it, or grants Major Advantage on one roll it could help with.</td></tr>
+<tr><td>6</td><td>A gift of the Wyrd: a <a href="Equipment.html#magic-items">magic item</a>, but only if no one in the party has gained one in this band. Otherwise, a Knack.</td></tr>
+</tbody>
+</table></div>
+
+  </section>
+ <section id="Special-Events">   
+<h3 class="optional-rule" title="Not essential in Narrator-led play: see Ways to Play">Special Events</h3>
+<div class="callout" id="wanderer-tier"><strong>Wanderers step down.</strong> When a Special Event brings a <a href="#Smith">Smith</a>, a <a href="#Trader">Trader</a>, an <a href="#Alchemist">Alchemist</a> or <a href="#Bandit">Bandits or Brigands</a>, roll 1d6. On 1–3 they come from one tier lower than the event: a Moderate event brings a Tinker, a Pedlar, a Wandering Alchemist or Bandits, and a Major event brings a Journeyworker Smith, a Carter or a Wandering Alchemist. On 4–6, and always for a Minor event, they come from the event’s own tier. Most Watches off the roads roll two dice or more, so without this the smaller folk of the road would hardly ever be met.</div>
+<h4>Minor Special Event</h4>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Die Roll</th>
+<th>Event</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Wanderer (Smith/Trader)</td>
+<td>Roll 1d6: <strong>1–3:</strong> a <a href="#Smith">Smith</a>; <strong>4–6:</strong> a <a href="#Trader">Trader</a>. Up to Common items (a Tinker or a Pedlar).</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Magic Spring</td>
+<td>All saves are at Moderate (roll d6) Advantage (1-3) disadvantage
+(4-6) for the next hour</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Loot Cache 1</td>
+<td>Roll 1d3 times on the Loot I table</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Alchemist/Bandits</td>
+<td>Roll 1d6: <strong>1–3:</strong> Wandering Alchemist (see The
+Alchemist below); <strong>4–6:</strong> <a href="#Bandit">Bandits</a>.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Glimpse</td>
+<td>See into the next Sub Hex</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Sisters’ Omen</td>
+<td>If an Ordeal is Prepared, the nearest Prepared Ordeal begins (timing per its
+Omen). If you are outside its footprint, you hear of it as a Rumour, and its Ruin die is not set until you enter the footprint (see <a href="ordeals.html#fragments-preparation-and-omens">Omens</a>). Otherwise, reveal the type of the nearest Ordeal’s next missing Fragment.</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Moderate Special Event</h4>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Die Roll</th>
+<th>Event</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Wanderer (Smith/Trader)</td>
+<td>Roll 1d6: <strong>1–3:</strong> a <a href="#Smith">Smith</a>; <strong>4–6:</strong> a <a href="#Trader">Trader</a>. Up to Uncommon items (a Journeyworker Smith or a Carter).</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Magic Fountain</td>
+<td>All saves are at Major (roll d6) Advantage (1-3) disadvantage (4-6)
+for the next hour. This hex remain on the map during a recursion</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Loot Cache 2</td>
+<td>Roll 1d3 on Loot I and 1d2 II tables</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Alchemist/Brigands</td>
+<td>Roll 1d6: <strong>1–3:</strong> Wandering Alchemist (see the
+Alchemist below); <strong>4–6:</strong> <a href="#Bandit">Brigands</a>.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Oracle</td>
+<td>See into the surrounding 6 hexes</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Sisters’ Omen (Strong)</td>
+<td>If an Ordeal is Prepared, the nearest Prepared Ordeal begins (timing per its
+Omen). If you are outside its footprint, you hear of it as a Rumour, and its Ruin die is not set until you enter the footprint (see <a href="ordeals.html#fragments-preparation-and-omens">Omens</a>). Otherwise, reveal the type of the nearest Ordeal’s next missing Fragment.</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Major Special Event</h4>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Die Roll</th>
+<th>Event</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Wanderer (Smith/Trader)</td>
+<td>Roll 1d6: <strong>1–3:</strong> a <a href="#Smith">Smith</a>; <strong>4–6:</strong> a <a href="#Trader">Trader</a>. Up to Rare items (a Master Smith or a Caravan Master).</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Obelisk</td>
+<td>All saves are at Extreme (roll d6) Advantage (1-3) disadvantage
+(4-6) for the next hour. This hex and surrounding six hexes remain on
+the map during a recursion.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Loot Cache 3</td>
+<td>Roll 1d3 on Loot I, 1d2 on Loot II, and once on Loot III tables</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Alchemist/Wild Hunt</td>
+<td>Roll 1d6: <strong>1–3:</strong> Master Alchemist (see The Alchemist
+below); <strong>4–6:</strong> Wild Hunt.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Portal</td>
+<td>You can traverse the portal to any hex that is revealed.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Sisters’ Warning</td>
+<td>If an Ordeal is Prepared, the nearest Prepared Ordeal begins (timing per its
+Omen). If you are outside its footprint, you hear of it as a Rumour, and its Ruin die is not set until you enter the footprint (see <a href="ordeals.html#fragments-preparation-and-omens">Omens</a>). Otherwise, reveal the type of the nearest Ordeal’s next missing Fragment.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="still-watch">Still Watch</h3>
+<p>A <strong>Still Watch</strong> is a Watch in which the characters roll the Danger Die at least once and none of those rolls gives an encounter or a Special Event. The Forest has held its breath for four hours, and that silence is a sign in itself.</p>
+<ul>
+<li><strong>What counts.</strong> A Watch is still only if it had at least one Danger Die roll and every roll came up quiet, with no Wyrd die showing 1. A Watch spent in a safe settlement, where you roll the Settlement Die instead, is not a Still Watch and does not change the count.</li>
+<li><strong>When to roll.</strong> At the end of a Still Watch, roll 1d6 on the table below, for the Exploration hex where the party ends the Watch. Never roll it for a single quiet Danger Die roll.</li>
+<li><strong>The count.</strong> Keep a count of Still Watches in a row. Add the count of Still Watches before this one to the d6: the longer the quiet lasts, the worse it gets. The count goes back to 0 after any encounter or Special Event, including the encounter on a result of 8 or more. Note the count at the end of each session.</li>
+</ul>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>d6 + count</th>
+<th>Still Watch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>True quiet.</strong> Nothing stirs. Your next Recovery or
+rest in this Exploration hex restores 1 extra Vitality.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Old passage.</strong> Tracks, a cold firepit or a dropped
+tool. Gain <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a> on your next Explore or tracking check in
+this Exploration hex.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Shifting sky.</strong> The weather turns early. Reroll
+weather now; the result lasts for the rest of this Watch and the
+next.</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Distant sound.</strong> Bells, voices or something large
+moving away. Note it; nothing comes of it yet.</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Watched.</strong> You feel eyes on you, but find nothing.
+Your next Danger Die roll adds 1 die.</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Sign of the pattern.</strong> A shape in the bark, a thread
+caught on a thorn. If any Ordeal is not yet Prepared, learn
+the type of its next missing Fragment.</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Too still.</strong> Birds fall silent and the wind drops.
+Your next Danger Die roll adds 1 die, and a Common result is treated as
+Uncommon.</td>
+</tr>
+<tr>
+<td>8+</td>
+<td><strong>The silence breaks.</strong> Something has been waiting.
+Roll on the Uncommon Encounter table; it has surprise unless you win an
+opposed Anima check. Reset the count.</td>
+</tr>
+</tbody>
+</table></div>
+ </section>
+      <section id="Alchemist">  
+<h3>The Alchemist (Wanderer)</h3>
+<p>A travelling dealer in reagents and brews who walks the forest roads
+with a laden pack or a small cart. Roll disposition normally, but treat
+Hostile as Wary: the Alchemist avoids fights and leaves rather than
+attacks.</p>
+<p><strong>Stock</strong> is determined by the Alchemist’s tier (the Special Event’s, unless it <a href="#wanderer-tier">stepped down</a>):</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Tier</th>
+<th>Title</th>
+<th>Components for sale</th>
+<th>Alchemical items</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minor</td>
+<td>Wandering Alchemist</td>
+<td>Common, 1d6 types</td>
+<td>1-in-6 chance of one 1st Order item</td>
+</tr>
+<tr>
+<td>Moderate</td>
+<td>Wandering Alchemist</td>
+<td>Common and Uncommon, 2d6 types</td>
+<td>1d2 1st Order items</td>
+</tr>
+<tr>
+<td>Major</td>
+<td>Master Alchemist</td>
+<td>Common, Uncommon and Rare, 3d6 types</td>
+<td>1d2 items of up to 2nd Order</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Prices:</strong> </p>
+<ul>
+<li>Components sell at their Paths Arcane price: Common 1cp, Uncommon
+1sp, Rare 1gp.</li>
+<li>Alchemical items cost 1sp (1st Order) or 1gp (2nd
+Order).</li>
+<li>The Alchemist buys foraged herbs and components at half
+value.</li>
+</ul>
+<p><strong>Services:</strong></p>
+<ul>
+<li><strong>Identify</strong> an unknown alchemical item or component
+for 1cp.</li>
+<li><strong>Brew to order:</strong> supply the components and pay the
+item’s price. The Alchemist brews it in the item’s normal crafting time,
+so you must wait or meet them later.</li>
+<li><strong>Warn:</strong> a Friendly or Helpful Alchemist shares the
+stacking rule: drinking a second brew before the first expires risks a
+Magical Misfire.</li>
+</ul>
+<p><strong>Parley:</strong> a successful Guile check (Average 13) lowers
+prices by one step for this meeting, for example from 1sp to 5cp. On a
+<a href="Bleak-Forest-Core.html#checks-and-saves">natural 1</a>, the Alchemist leaves.</p>
+</section>
+<section id="Bandit">
+<h3>Bandits and Brigands (Wanderer)</h3>
+<p>Not every danger on the forest roads is a monster. <strong>Bandits</strong> (a Minor Special Event) are hungry folk turned to robbery: farmhands, deserters and runaways who prey on whoever looks weaker than they are. <strong>Brigands</strong> (a Moderate Special Event) are an outlaw company under a captain, well armed and used to blood; some take the Adversary’s coin.</p>
+<p><strong>Who comes.</strong> Bandits: 1d6+2, no leader. Brigands: 2d6+1 and a Brigand Captain. For a party of 1–2 or 5–6, scale the number as in <a href="ordeals.html#roles-in-a-task">Party Size</a>.</p>
+<p><strong>Disposition.</strong> Roll 1d6: 1–3 Wary, 4–6 Hostile.</p>
+<ul>
+<li><strong>Wary:</strong> they step out onto the path ahead, weapons showing, and name a toll. There is time to talk.</li>
+<li><strong>Hostile:</strong> an ambush. They have <a href="action&amp;encounters.html#surprise">surprise</a> unless the character leading the way wins an opposed Anima check against them (Average (13) for Bandits, Difficult (16) for Brigands). They open with arrows and stones, then demand the toll from whoever is still standing.</li>
+</ul>
+<p><strong>The toll.</strong> Bandits want 1sp a head, or one item of value. Brigands want a third of the party’s coin and one item of value each, and they choose the items.</p>
+<p><strong>Dealing with them.</strong> Every approach in <a href="action&amp;encounters.html#encounter-actions">Encounter Actions</a> works. These matter most:</p>
+<ul>
+<li><strong>Pay.</strong> They take the toll and let you pass. A party that pays Brigands is marked as easy: the next Danger Die encounter on this road is these Brigands again. They come back only once: after a second toll they have what they want and leave the party alone.</li>
+<li><a href="action&amp;encounters.html#parley"><strong>Parley.</strong></a> A Guile check against their BAM! halves the toll. Succeed with style and they waive it; a Friendly or Helpful band then offers a Rumour of the road ahead (see below).</li>
+<li><strong>Stand them down.</strong> An Anima check (Guile) against Difficult (16) by a character who shows real force: a drawn weapon of quality, a working cast in plain sight, or a fallen enemy already behind you. On a success the band makes a <a href="action&amp;encounters.html#morale">morale</a> save at once.</li>
+<li><a href="action&amp;encounters.html#ruse"><strong>Ruse</strong></a> or <a href="action&amp;encounters.html#flee"><strong>Flee.</strong></a> They know the ground: your chase rolls are at Minor Disadvantage in their own Overland hex.</li>
+<li><strong>Fight.</strong> Bandits make their morale save at the first casualty and break on a failure. Brigands save at Minor Advantage while their captain stands, and break at once when the captain falls.</li>
+<li><strong>Hire them.</strong> A Friendly or Helpful bandit will sign on as a sword-for-hire at the usual wage (see <a href="settlements.html#hirelings">Hirelings</a>), but not inside a footprint whose Cause they fear.</li>
+</ul>
+<p><strong>What they know.</strong> Outlaws know every track in their hex. A band that is Friendly, Helpful, or paid an extra 1sp gives a Rumour about the next Overland hex. If an Ordeal on the road has an unfound Rumour Fragment whose footprint covers this hex, the Rumour is that Fragment.</p>
+<p><strong>Bounties.</strong> A captain taken alive or dead to a market town or city fetches a bounty of 5gp, and their band’s Standing there rises by 1, unless the town’s guilds are the ones paying the brigands.</p>
+<h4>Bandit</h4>
+<p><em>Hungry, frightened and dangerous for both reasons.</em></p>
+<table class="stat-block">
+<tbody>
+<tr><td><strong><a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a></strong></td><td><a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></td><td><strong><a href="Danger-dice-and-encounter-tables.html#encounter-tables">Frequency</a></strong></td><td><a href="Danger-dice-and-encounter-tables.html#encounter-tables">Common</a></td></tr>
+<tr><td><strong><a href="creature-compendium.html#creature-types">Type</a></strong></td><td>Human</td><td><strong><a href="creature-compendium.html#size">Size</a></strong></td><td><a href="creature-compendium.html#size-medium">Medium</a></td></tr>
+<tr><td><strong><a href="creature-compendium.html#reading-a-stat-block">Number</a></strong></td><td>1d6+2</td><td><strong><a href="action&amp;encounters.html#parley">Disposition</a></strong></td><td><a href="action&amp;encounters.html#encounter-behaviour-table-by-demeanour-d20">Wary</a> or <a href="action&amp;encounters.html#encounter-behaviour-table-by-demeanour-d20">Hostile</a> (1d6)</td></tr>
+<tr><td><strong><a href="attributes-might.html#corpus-body">Corpus</a></strong></td><td>2d6+2 (9)</td><td><strong><a href="attributes-might.html#anima-mind">Anima</a></strong></td><td>2d6+1 (8)</td></tr>
+<tr><td><strong><a href="attributes-might.html#spiritus-spirit">Spiritus</a></strong></td><td>2d6 (7)</td><td><strong><a href="attributes-might.html#might">Might</a></strong></td><td>None</td></tr>
+<tr><td><strong><a href="Equipment.html#armour">Armour</a></strong></td><td>1 (padded or leather)</td><td><strong><a href="DistanceMovementTime.html#tactical-move">Move</a></strong></td><td>9</td></tr>
+<tr><td><strong><a href="creature-compendium.html#building-rules">Vitality</a></strong></td><td colspan="3">10 (12 base; Corpus 0; Anima −1; Spiritus −1)</td></tr>
+<tr><td><strong><a href="action&amp;encounters.html#attack">Attacks</a></strong></td><td colspan="3">1 per round (club, spear or short sword 1d6; sling 1d3 at range)</td></tr>
+<tr><td><strong><a href="creature-compendium.html#common-traits">Skills and Abilities</a></strong></td><td colspan="3">Ambush: has surprise in wooded or close ground unless the party wins an opposed Anima check. Breaks at the first casualty on a failed morale save.</td></tr>
+<tr><td><strong><a href="forage-loot-tables.html#loot">Loot</a></strong></td><td colspan="3">1d6cp each; crude arms; one in three carries a day’s rations</td></tr>
+<tr><td><strong>Notes</strong></td><td colspan="3">Most would rather run than die. A captured bandit will trade a Rumour for their freedom.</td></tr>
+</tbody>
+</table>
+<h4>Brigand</h4>
+<p><em>Outlaws by trade, armed with what they took from the last company that fought back.</em></p>
+<table class="stat-block">
+<tbody>
+<tr><td><strong><a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a></strong></td><td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td><td><strong><a href="Danger-dice-and-encounter-tables.html#encounter-tables">Frequency</a></strong></td><td><a href="Danger-dice-and-encounter-tables.html#encounter-tables">Uncommon</a></td></tr>
+<tr><td><strong><a href="creature-compendium.html#creature-types">Type</a></strong></td><td>Human</td><td><strong><a href="creature-compendium.html#size">Size</a></strong></td><td><a href="creature-compendium.html#size-medium">Medium</a></td></tr>
+<tr><td><strong><a href="creature-compendium.html#reading-a-stat-block">Number</a></strong></td><td>2d6+1</td><td><strong><a href="action&amp;encounters.html#parley">Disposition</a></strong></td><td><a href="action&amp;encounters.html#encounter-behaviour-table-by-demeanour-d20">Wary</a> or <a href="action&amp;encounters.html#encounter-behaviour-table-by-demeanour-d20">Hostile</a> (1d6)</td></tr>
+<tr><td><strong><a href="attributes-might.html#corpus-body">Corpus</a></strong></td><td>3d6 (12)</td><td><strong><a href="attributes-might.html#anima-mind">Anima</a></strong></td><td>2d6+2 (9)</td></tr>
+<tr><td><strong><a href="attributes-might.html#spiritus-spirit">Spiritus</a></strong></td><td>2d6 (7)</td><td><strong><a href="attributes-might.html#might">Might</a></strong></td><td>None</td></tr>
+<tr><td><strong><a href="Equipment.html#armour">Armour</a></strong></td><td>2 (brigandine, or a leather coat and helm)</td><td><strong><a href="DistanceMovementTime.html#tactical-move">Move</a></strong></td><td>9</td></tr>
+<tr><td><strong><a href="creature-compendium.html#building-rules">Vitality</a></strong></td><td colspan="3">12 (12 base; Corpus +1; Anima 0; Spiritus −1)</td></tr>
+<tr><td><strong><a href="action&amp;encounters.html#attack">Attacks</a></strong></td><td colspan="3">1 per round (sword or axe 1d6+1; bow 1d6 at range)</td></tr>
+<tr><td><strong><a href="creature-compendium.html#common-traits">Skills and Abilities</a></strong></td><td colspan="3">Ambush, as Bandit. Morale saves at Minor Advantage while their captain stands; break at once when the captain falls.</td></tr>
+<tr><td><strong><a href="forage-loot-tables.html#loot">Loot</a></strong></td><td colspan="3">1d6sp each; serviceable arms and armour (sell as used)</td></tr>
+<tr><td><strong>Notes</strong></td><td colspan="3">Some companies serve the Adversary: on the Fated Road, one band in three carries its signature Taint.</td></tr>
+</tbody>
+</table>
+<h4>Brigand Captain</h4>
+<p><em>Quicker than the rest, crueller than the rest, and the reason the rest are still alive.</em></p>
+<table class="stat-block">
+<tbody>
+<tr><td><strong><a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a></strong></td><td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td><td><strong><a href="Danger-dice-and-encounter-tables.html#encounter-tables">Frequency</a></strong></td><td><a href="Danger-dice-and-encounter-tables.html#encounter-tables">Uncommon</a></td></tr>
+<tr><td><strong><a href="creature-compendium.html#creature-types">Type</a></strong></td><td>Human</td><td><strong><a href="creature-compendium.html#size">Size</a></strong></td><td><a href="creature-compendium.html#size-medium">Medium</a></td></tr>
+<tr><td><strong><a href="creature-compendium.html#reading-a-stat-block">Number</a></strong></td><td>1 (with Brigands)</td><td><strong><a href="action&amp;encounters.html#parley">Disposition</a></strong></td><td>As the band</td></tr>
+<tr><td><strong><a href="attributes-might.html#corpus-body">Corpus</a></strong></td><td>3d6+2 (14)</td><td><strong><a href="attributes-might.html#anima-mind">Anima</a></strong></td><td>3d6 (12)</td></tr>
+<tr><td><strong><a href="attributes-might.html#spiritus-spirit">Spiritus</a></strong></td><td>2d6+1 (8)</td><td><strong><a href="attributes-might.html#might">Might</a></strong></td><td>None</td></tr>
+<tr><td><strong><a href="Equipment.html#armour">Armour</a></strong></td><td>2 (brigandine and helm)</td><td><strong><a href="DistanceMovementTime.html#tactical-move">Move</a></strong></td><td>9</td></tr>
+<tr><td><strong><a href="creature-compendium.html#building-rules">Vitality</a></strong></td><td colspan="3">14 (12 base; Corpus +2; Anima +1; Spiritus −1)</td></tr>
+<tr><td><strong><a href="action&amp;encounters.html#attack">Attacks</a></strong></td><td colspan="3">2 per round (sword 1d6+1, or bow 1d6)</td></tr>
+<tr><td><strong><a href="creature-compendium.html#common-traits">Skills and Abilities</a></strong></td><td colspan="3"><a href="creature-compendium.html#trait-multiple-attacks">Multiple Attacks</a> I. Rally: once per fight, a Brigand that fails morale while the captain can see it rerolls the save.</td></tr>
+<tr><td><strong><a href="forage-loot-tables.html#loot">Loot</a></strong></td><td colspan="3">1d6gp; roll once on <a href="forage-loot-tables.html#loot-i">Loot I</a>; a weapon of quality on 1–2 on 1d6</td></tr>
+<tr><td><strong>Notes</strong></td><td colspan="3">Worth a 5gp bounty in a market town or city. Will parley before it fights a party that looks dangerous.</td></tr>
+</tbody>
+</table>
+</section>
+<section id="Smith">
+<h3>The Smith (Wanderer)</h3>
+<p>A travelling smith or tinker with a portable anvil, a bellows and a mule to carry them, walking from holdfast to hamlet mending what the road breaks. Roll disposition normally, but treat Hostile as Wary: a smith on the road has learned to leave before trouble starts. Roll once on the <a href="settlements.html#merchants">Merchant</a> table to see how they deal.</p>
+<p><strong>Stock</strong> comes from the Wanderer’s tier (the Special Event’s, unless it <a href="#wanderer-tier">stepped down</a>):</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Tier</th><th>Title</th><th>Arms and armour for sale</th><th>Can mend</th></tr></thead>
+<tbody>
+<tr><td>Minor</td><td>Tinker</td><td>1d3 Common weapons or armour</td><td>Lost Durability, but not a Broken item</td></tr>
+<tr><td>Moderate</td><td>Journeyworker Smith</td><td>1d6 Common or Uncommon weapons or armour</td><td>Anything, Broken items included</td></tr>
+<tr><td>Major</td><td>Master Smith</td><td>1d6 weapons or armour of any availability, one of them a weapon of quality on 1–3 on 1d6</td><td>Anything, and can improve a weapon to a weapon of quality</td></tr>
+</tbody></table></div>
+<p>Choose the items from the <a href="Equipment.html#weapons">Weapons</a> and <a href="Equipment.html#armour">Armour</a> tables, or roll for them. Prices are the tables’ costs, adjusted by the smith’s Merchant roll.</p>
+<p><strong>Services:</strong></p>
+<ul>
+<li><strong>Mend:</strong> restore 1 <a href="Equipment.html#durability">Durability</a> to an item for one tenth of its cost (at least 5c), as a settlement smith does. Each point takes 1 Mark (hour). Mending a Broken item takes a Watch and costs a quarter of its cost.</li>
+<li><strong>Maintain:</strong> for 1sp, the whole party’s gear is seen to while you rest. Reset everyone’s Wear Threshold to 20 (see <a href="Equipment.html#wear-and-tear-after-combat">Wear and Tear</a>).</li>
+<li><strong>Improve</strong> (Master Smith only): turn a weapon into a weapon of quality (+1 damage and +1 Durability) for half its cost again. It takes a day, so you must wait or meet them later.</li>
+<li><strong>Buy:</strong> the smith buys metal arms, armour and scrap at a settlement’s selling price (see <a href="settlements.html#buying-and-selling">Buying and Selling</a>), but nothing else.</li>
+<li><strong>Teach:</strong> a Friendly or Helpful smith lets one character work the forge with them for a day. With a Wits check at Difficult (16) (Repair Focus Advantage applies), that character gains a <a href="Advancement.html#knack-craft">Craft Knack</a> for one item type the smith works. Once per character, per smith.</li>
+</ul>
+<p><strong>Parley:</strong> a successful Guile check (Average 13) moves prices a quarter in your favour for this meeting, as <a href="settlements.html#buying-and-selling">haggling</a> does. On a natural 1, the smith packs up and leaves.</p>
+<p><strong>The road’s news.</strong> Smiths mend for everyone, and hear everything. A Friendly or Helpful smith tells you who has been through lately and what they were carrying: one Rumour about a place within 2 Overland hexes.</p>
+</section>
+<section id="Trader">
+<h3>The Trader (Wanderer)</h3>
+<p>A pedlar with a pack, a cart or, at the Major tier, a small caravan with guards. Traders go where settlements cannot, and charge for it. Roll disposition normally, but treat Hostile as Wary: they want your coin, not your blood. Roll once on the <a href="settlements.html#merchants">Merchant</a> table.</p>
+<p><strong>Stock</strong> comes from the Wanderer’s tier (the Special Event’s, unless it <a href="#wanderer-tier">stepped down</a>):</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Tier</th><th>Title</th><th>Goods for sale</th><th>With them</th></tr></thead>
+<tbody>
+<tr><td>Minor</td><td>Pedlar</td><td>Common provisions and gear: 2d6 kinds</td><td>Alone</td></tr>
+<tr><td>Moderate</td><td>Carter</td><td>Common and Uncommon provisions and gear: 3d6 kinds; a pack animal for sale on 1–2 on 1d6</td><td>1 Brigand-statted guard, Friendly to the trader</td></tr>
+<tr><td>Major</td><td>Caravan Master</td><td>Goods of any availability: 3d6 kinds, with 1d3 Rare components; an <a href="forage-loot-tables.html#arcane-writings">arcane writing</a> for sale on 1 on 1d6</td><td>1d3+1 guards and a wagon or two</td></tr>
+</tbody></table></div>
+<p>Choose the goods from <a href="settlements.html#prices">Settlements prices</a> for provisions, gear and mounts, and from <a href="settlements.html#prices-magic">Components and magic</a> for components. Out on the road, provisions cost a quarter more than in a village; everything else is at list price, adjusted by the Merchant roll.</p>
+<p><strong>Services:</strong></p>
+<ul>
+<li><strong>Buy and barter:</strong> the trader buys loot at a settlement’s selling price (see <a href="settlements.html#buying-and-selling">Buying and Selling</a>), and takes goods in trade at that value. Only a Caravan Master buys Rare goods.</li>
+<li><strong>Escort</strong> (Carter and Caravan Master): the trader hires the party to see them to the next settlement on their road, at 2sp a head per day, paid on arrival. While you travel with a caravan, the Danger Die pool gains 1 die (a caravan is noisy) but every encounter of the Bandits and Brigands kind is the caravan’s guards’ fight as well as yours.</li>
+<li><strong>Carry word:</strong> for 1sp the trader carries a message or a small parcel to a settlement on their road. It arrives in 1d6 days.</li>
+</ul>
+<p><strong>News for sale.</strong> A trader sells Rumours: 1sp and a Guile check at Average (13) buys one Rumour about any place the trader has passed through in the last week. If the Ordeal the party is working on has an unfound Rumour Fragment, the check is at that Ordeal’s task BAM! instead, and a success gives that Fragment: traders hear everything said on the road. A trader sells no more than one Fragment.</p>
+<p><strong>Parley:</strong> a successful Guile check (Average 13) moves prices a quarter in your favour for this meeting. On a natural 1 the trader refuses to deal with you, and the next trader you meet on this road has heard about you (they start Wary).</p>
+</section>
+            <img src="images/CrownedSkullwhite.png" alt="Skull Icon" class="crown-skull">
+
+        </section>
+ </div>
+        </section>
+    </main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+</script>
+    <script src="js/back-to-top.js"></script>
+</body>
+</html>

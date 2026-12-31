@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Quick Start</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <style>
+        /* Page-specific additions; everything else comes from CSS/styles.css */
+        .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+        .table-scroll table { margin: 0; }
+        .chapter-title { margin-top: 3em; }
+        main ol li, main ul li { margin-bottom: 0.35em; }
+        main ul ul, main li > ol, main li > ul { margin-top: 0.35em; }
+        main h5 { font-size: 1.05em; margin: 1.2em 0 0.4em; }
+        main h6 { font-size: 0.95em; margin: 1em 0 0.3em; }
+        .roll-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1em; margin: 1em 0 2em; }
+        .roll-card h5, .roll-card h6 { margin-top: 0; }
+        .roll-card table { width: 100%; margin: 0; }
+        .core-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.2em; margin: 1em 0 2em; }
+        .core-card { border: 1px solid rgba(255,255,255,0.12); border-left: 4px solid var(--accent-color, #8A0A0A); border-radius: 6px; padding: 0.6em 1em 0.8em; background: rgba(255,255,255,0.025); }
+        .core-card h2 { margin-top: 0.2em; font-size: 1.3em; }
+        .core-card table { width: 100%; font-size: 0.92em; }
+        .core-card p, .core-card li { font-size: 0.97em; }
+        .core-wide { grid-column: 1 / -1; }
+        .core-lean { border-left-color: #6b6b6b; }
+        .core-lean ul { columns: 2 300px; }
+        .core-card table.bam-grid td { text-align: center; padding: 0.35em 0.2em; }
+        main .core-card > p::first-letter { all: unset; }
+        @media print { nav, .hamburger, .sidebar-overlay { display: none !important; } main { margin: 0 !important; } .core-grid { gap: 0.5em; } .core-card { break-inside: avoid; } }
+        .core-more { margin: 0.8em 0 0; padding-top: 0.5em; border-top: 1px solid rgba(255,255,255,0.12); font-size: 0.9em !important; }
+        .qs-step { display: inline-block; min-width: 1.8em; text-align: center; margin-right: 0.35em; border-radius: 4px; background: var(--accent-color, #8A0A0A); color: #fff; }
+        .qs-cards { font-size: 0.9em; color: inherit; opacity: 0.85; }
+    </style>
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+
+</head>
+<body>
+
+    <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html" aria-current="page">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Quick Start</h3>
+        <ul>
+            <li><a href="#qs-gather">1. Gather what you need</a></li>
+            <li><a href="#qs-roll">2. Learn the one roll</a></li>
+            <li><a href="#qs-character">3. Make a character</a></li>
+            <li><a href="#qs-campaign">4. Set up the campaign</a></li>
+            <li><a href="#qs-session">5. Play a session in Watches</a></li>
+            <li><a href="#qs-trouble">6. Meet trouble</a></li>
+            <li><a href="#qs-road">7. Follow the Fated Road</a></li>
+            <li><a href="#qs-grow">8. Grow, and end the age</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+
+    <!-- MAIN BOOK PAGE -->
+    <main>
+        <div class="top-title">
+            <div class="crest">
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+                <h1>Bleak Forest</h1>
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            </div>
+            <h2>Getting Started: Quick Start</h2>
+            <h2>Created by Johnathan L. Bingham</h2>
+        </div>
+        
+<section id="qs-intro">
+<h1>Quick Start</h1>
+<p>Eight steps from an empty table to your first Ordeal. Each card gives you what you need at the table, and its <strong>Read next</strong> line takes you to the full rules. Terms are defined in the <a href="glossary.html">Glossary</a>.</p>
+</section>
+<div class="core-grid">
+<section id="qs-gather" class="core-card">
+<h2><span class="qs-step">1</span>Gather what you need</h2>
+<ul>
+<li>A d20 and four d6, one of them a different colour: it is the Wyrd die in a <a href="Danger-dice-and-encounter-tables.html#Danger-Die">Danger Die</a> pool.</li>
+<li>Pencil, paper or a character sheet, and hex paper or the 18 by 18 hex map.</li>
+<li>Decide how you play: with a Narrator, solo or Co-Op. Solo and Co-Op players use the <a href="oracles.html">Oracles</a> in place of a Narrator.</li>
+<li>For a lighter game, switch off any of Weather, Durability, Mishap dice, Corruption or Red Herrings in Minor Ordeals with <a href="ways-to-play.html#lean-play">Lean Play</a>. Nothing else depends on them.</li>
+<li>Online, the <a href="dice-roller.html">Die Roller</a> and <a href="character-generator.html">Character Generator</a> do the rolling for you.</li>
+</ul>
+<p class="core-more">Read next: <a href="ways-to-play.html">Ways to Play</a> · <a href="character-creation.html#what-you-need">What You Need</a></p>
+</section>
+<section id="qs-roll" class="core-card">
+<h2><span class="qs-step">2</span>Learn the one roll</h2>
+<p><strong>Check:</strong> d20 + attribute modifier + skill rank. Meet or beat the BAM! (Basic Activity Modifier).</p>
+<table class="bam-grid"><tbody>
+<tr><td>Easy <strong>10</strong></td><td>Average <strong>13</strong></td><td>Difficult <strong>16</strong></td></tr>
+<tr><td>Challenging <strong>19</strong></td><td>Formidable <strong>22</strong></td><td>Inconceivable <strong>25</strong></td></tr></tbody></table>
+<ul>
+<li><strong>Save:</strong> d20 + attribute, Easy (10) unless stated.</li>
+<li><strong>Natural 1</strong> always fumbles. <strong>Natural 20</strong> usually succeeds. Beat the BAM! by 6 or more to <a href="Bleak-Forest-Core.html#succeed-with-style">succeed with style</a>.</li>
+<li><strong>Advantage and Disadvantage</strong> come in four steps. The same kind doesn’t stack (only the highest counts); different kinds do.</li>
+</ul>
+<table><thead><tr><th>Step</th><th>Effect</th><th>Usual source</th></tr></thead><tbody>
+<tr><td>Minor</td><td>±1 to the roll</td><td>Drive, one Support</td></tr>
+<tr><td>Moderate</td><td>BAM! 1 step (3)</td><td>Cover, two Supports, Competent Focus</td></tr>
+<tr><td>Major</td><td>BAM! 2 steps (6)</td><td>Accomplished Focus, magic</td></tr>
+<tr><td>Extreme</td><td>BAM! 3 steps (9)</td><td>Adept Focus, magic</td></tr></tbody></table>
+<p class="core-more">Read next: <a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a> · <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></p>
+</section>
+<section id="qs-character" class="core-card">
+<h2><span class="qs-step">3</span>Make a character</h2>
+<ol>
+<li><strong>Attributes:</strong> roll 3d6 for Corpus (body), Anima (mind) and Spiritus (spirit), in order.</li>
+<li><strong>Vitality</strong> is 12 + all three modifiers (a negative modifier lowers it).</li>
+<li><strong>Skills:</strong> roll your skills and Focuses, or spend 9 skill points.</li>
+<li><strong>Gear:</strong> roll your starting gear, and roll or choose your Drive and Complication.</li>
+<li><strong>Start</strong> at 1st Degree with Doom 6.</li>
+</ol>
+<p class="core-more">Read next: <a href="character-creation.html#create-your-character-in-4-steps">Character Creation</a> · <a href="identity-traits.html#complication-and-drive">Drive and Complication</a> · <a href="character-generator.html">Character Generator</a></p>
+</section>
+<section id="qs-campaign" class="core-card">
+<h2><span class="qs-step">4</span>Set up the campaign</h2>
+<ol>
+<li><strong>Choose the map:</strong> a prepared map drawn before play, or a discovered map rolled hex by hex as you travel.</li>
+<li><strong>Terrain works from the top down.</strong> Each 8 km Overland hex has one broad type, such as Forest or Hills, and only its major places are marked. The local terrain of each 2 km hex inside it, such as Light Forest or a clearing, is rolled when you zoom in.</li>
+<li><strong>Roll the starting hex;</strong> the nearest settlement is home.</li>
+<li><strong>Set the Fated Goal:</strong> use The Unfallen King, or a Goal of your own, and read its premise.</li>
+<li><strong>Seed the first Minor Ordeal</strong> within 2 hexes of home, and let a Rumour tell the characters where it is (it is a Fragment only if one of the Ordeal’s Fragments is a Rumour). The Fated Road has begun.</li>
+</ol>
+<p class="core-more">Read next: <a href="order-of-play.html#starting-a-campaign">Starting a Campaign</a> · <a href="Terrain.html#generating-terrain">Generating Terrain</a> · <a href="ordeals.html#the-fated-goal">The Unfallen King</a></p>
+</section>
+<section id="qs-session" class="core-card">
+<h2><span class="qs-step">5</span>Play a session in Watches</h2>
+<ol>
+<li><strong>Start:</strong> each character’s Boon Points equal their Doom.</li>
+<li><strong>Each Watch (4 hours):</strong> look around (terrain, weather, where you are), and each character chooses one Watch action: Travel, Explore, Forage, Rest, Stand guard, Repair, Craft, a Ritual, an Ordeal task, or in a settlement Trade, Seek services, Gather rumours or Hire.</li>
+<li><strong>Roll the Danger Die</strong> if the action calls for it, or the Settlement Die in a safe settlement.</li>
+<li><strong>If something interrupts</strong> the action, deal with it, then carry on if there is time.</li>
+<li><strong>End the Watch:</strong> burn light, eat and drink after rest, roll for Omens, count down Ruin dice; at the day’s end, a Doom save if you are Tested or lower (Doom 8 or less) and spent the day in a begun Ordeal’s footprint.</li>
+<li><strong>End of session:</strong> unspent Boon is lost.</li>
+</ol>
+<p><strong>Time and distance:</strong> a day has 6 Watches, and a travel day is 2 of them. At Base Movement 9 you trek 4 km an hour: 4 Overland hexes a day on open ground, fewer in rough terrain.</p>
+<p class="core-more">Read next: <a href="order-of-play.html#strategic-order-of-play">Each Watch</a> · <a href="order-of-play.html#end-of-watch-checklist">End of Watch</a> · <a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a> · <a href="Terrain.html">Terrain &amp; Weather</a></p>
+</section>
+<section id="qs-trouble" class="core-card">
+<h2><span class="qs-step">6</span>Meet trouble</h2>
+<p><strong>The Danger Die</strong> is 1d6 to 4d6, rolled once a Watch, whether you travel or stay put, and once for a whole guarded rest. Add dice for rough terrain, night and other dangers. On an encounter, stop there and play it out at the 125 m scale (see <a href="Danger-dice-and-encounter-tables.html#when-danger-finds-you">the encounter flow</a>). If the Wyrd die shows 1, a Special Event happens; otherwise add the dice and read them against your pool size: quiet, Common, Uncommon or Rare. Rare beings take 15+ on 3d6 and 18+ on 4d6.</p>
+<ul>
+<li><strong>Encounters:</strong> check surprise and disposition, then Parley, Ruse, Hide, Flee, fight or Submit.</li>
+<li><strong>Damage</strong>, less Armour, comes off Vitality. At 0 Vitality, a failed Critical Damage check sends the rest to an attribute as a Condition.</li>
+<li><strong>Rest heals:</strong> a Short Rest is 1 Watch, a Full Rest is 2. Set a guard on Bleak or Dead ground. A Full Rest in a safe place restores 1 Doom.</li>
+</ul>
+<p class="core-more">Read next: <a href="order-of-play.html#tactical-order-of-play">Encounters</a> · <a href="Danger-dice-and-encounter-tables.html">Danger Die</a> · <a href="conditions-death.html">Conditions &amp; Death</a> · <a href="rest-and-recovery.html">Rest &amp; Recovery</a></p>
+</section>
+<section id="qs-road" class="core-card">
+<h2><span class="qs-step">7</span>Follow the Fated Road</h2>
+<ol>
+<li><strong>Find the Fragments:</strong> one for each task and one for the Cause. Watch for False Fragments.</li>
+<li><strong>Wait for the Omen:</strong> once the Ordeal is Prepared, roll 1d6 at the end of each day you spent a Watch inside its footprint; on a 6 the Omen comes. When it comes, set the Ruin die to 6. From then on the Ordeal cannot be paused.</li>
+<li><strong>Work the tasks:</strong> a Lead makes the check and Seconds support. Every Setback lowers the Ruin die; at 0 a Blight strikes.</li>
+<li><strong>Make the decisive check,</strong> with Advantage for each task done. Success counts towards your next Degree and restores Doom. Failure rolls a Blight, gives the Adversary a Hold, costs 1 Doom and leaves a Taint mark on the land; enough Taint turns the forest Bleak.</li>
+<li><strong>Follow the Trail:</strong> either way, the next Ordeal is seeded, and a Rumour tells you where it is and what its Taint is.</li>
+</ol>
+<p class="core-more">Read next: <a href="order-of-play.html#ordeals-in-the-loop">Ordeals in the Loop</a> · <a href="ordeals.html#ordeal-structure">Ordeal Structure</a> · <a href="ordeals.html#the-fated-road">The Fated Road</a></p>
+</section>
+<section id="qs-grow" class="core-card">
+<h2><span class="qs-step">8</span>Grow, and end the age</h2>
+<ul>
+<li><strong>Doom</strong> (0–12) falls when you fail and rises when Ordeals succeed. Spend Boon to reroll, invoke your Drive, buy off your Complication, cancel a Setback or declare a detail; earn it by accepting trouble, such as your Complication.</li>
+<li><strong>Completed Ordeals raise your Degree.</strong> Requirements stack:</li>
+</ul>
+<table><thead><tr><th>Degree</th><th>Ordeals completed</th></tr></thead><tbody>
+<tr><td>2nd, 3rd</td><td>2, then 5 Minor</td></tr>
+<tr><td>4th (gate)</td><td>+1 Moderate</td></tr>
+<tr><td>5th</td><td>6 Moderate</td></tr>
+<tr><td>6th (gate)</td><td>+1 Major</td></tr>
+<tr><td>7th, 8th, 9th</td><td>4, 7, 10 Major</td></tr></tbody></table>
+<ul>
+<li><strong>The end of the road:</strong> win five Threads from the Goal’s Major Ordeals, reach 9th Degree, find the Heart, and face the Reckoning.</li>
+</ul>
+<p class="core-more">Read next: <a href="doom-and-boon.html">Doom &amp; Boon</a> · <a href="Advancement.html#the-nine-degrees">The Nine Degrees</a> · <a href="ordeals.html#the-reckoning">The Reckoning</a></p>
+</section>
+</div>
+ </main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+
+// Close the menu after jumping to a section on this page (mobile)
+sidebar.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', closeSidebar);
+});
+</script>
+
+
+    <script src="js/back-to-top.js"></script>
+</body>
+</html>

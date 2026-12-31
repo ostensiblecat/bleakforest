@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Advancement</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <style>
+        /* Page-specific additions; everything else comes from CSS/styles.css */
+        .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+        .table-scroll table { margin: 0; }
+        .chapter-title { margin-top: 3em; }
+        main ol li, main ul li { margin-bottom: 0.35em; }
+        main ul ul, main li > ol, main li > ul { margin-top: 0.35em; }
+        main h5 { font-size: 1.05em; margin: 1.2em 0 0.4em; }
+        main h6 { font-size: 0.95em; margin: 1em 0 0.3em; }
+        .roll-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1em; margin: 1em 0 2em; }
+        .roll-card h5, .roll-card h6 { margin-top: 0; }
+        .roll-card table { width: 100%; margin: 0; }
+    </style>
+     <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+</head>
+<body>
+
+   <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Advancement</h3>
+        <ul>
+            <li><a href="#advancement-overview">Overview</a></li>
+            <li><a href="#earning-advancement">Earning Advancement</a></li>
+            <li><a href="#the-nine-degrees">The Nine Degrees</a></li>
+            <li><a href="#bands-and-gates">Bands and Gates</a></li>
+            <li><a href="#new-characters">New and Replacement Characters</a></li>
+            <li><a href="#training-ordeals">Training Ordeals</a></li>
+            <li><a href="#learning-from-a-trainer">Learning from a Trainer</a></li>
+            <li><a href="#knacks">Knacks</a></li>
+            <li><a href="#skill-point-spending">Skill Point Spending</a></li>
+            <li><a href="#what-the-road-taught">What the Road Has Taught You</a></li>
+            <li><a href="#rank-caps">Rank Caps by Band</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html" aria-current="page">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+
+    <!-- MAIN BOOK PAGE -->
+    <main>
+        <div class="top-title">
+            <div class="crest">
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+                <h1>Bleak Forest</h1>
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            </div>
+            <h2>Character Options: Advancement</h2>
+            <h2>Created by Johnathan L. Bingham</h2>
+        </div>
+      
+    <h1>Advancement</h1>
+  
+<section id="advancement-overview">
+<p>The Bleak Forest uses an advancement system called Degrees of the
+Road. There are nine Degrees that you aspire through. Each Degree represents a meaningful
+threshold that you have attained on your journey. Advancement is not just about what you can do,
+but what you have survived on the road and how the world has shaped you.</p>
+<p>Degrees are earned through Ordeals – scenarios that, as an agent of
+Fate, you have been called to face. Ordeals are presented through the
+avatars of Fate (in Escape the Bleak Forest and Bleak Forest- Hail Three
+Wyrd Sisters; the Three Wyrd Sisters act as Fate’s avatars). While not
+random, Ordeals don’t necessarily occur at fixed points. Certain
+criteria have to be met before the avatar of Fate appears and an Ordeal
+arises. Through accumulated Fragments, Omens, and other plot triggers,
+Ordeals will present themselves once the specified conditions have been
+met. You advance when the Ordeal has been satisfied, and the Bleak Forest
+confirms that you have changed.</p>
+</section>
+
+<section id="earning-advancement">
+<h2>Earning Advancement</h2>
+<p>You advance to the next Degree when you have met the conditions
+required. Based upon the particular implementation of the Bleak Forest
+rules, this is done through the completion of a series of successively challenging Ordeals:</p>
+<ul>
+<li>Fulfilled the tasks of the Ordeals you have been presented with by participating as a <a href="ordeals.html#lead">Lead</a> or <a href="ordeals.html#second">Second</a></li>
+<li>Completing the number of Ordeals the Degree requires. Requirements stack:
+each Degree needs every Ordeal required by the Degrees below it, plus its
+own (see <a href="#the-nine-degrees">The Nine Degrees</a>)</li>
+
+
+</ul>
+<p>Degree advancement happens at the end of the session in which all the
+conditions were met. When you advance, some common advantages upon attaining a
+new Degree can include:</p>
+<ul>
+<li>Gaining skill points as listed in the Degree table</li>
+<li><a href="attributes-might.html#vitality">Vitality</a> maximum rises by 2 with each Degree after 1st (+16 at 9th). This rise is not bound by the starting cap of 24.</li>
+<li>Gaining the Degree ability (unique to that Degree and dependent upon
+the version of Bleak Forest being used)</li>
+<li><a href="doom-and-boon.html#restoring-doom">Doom</a> restores to its current maximum (for BF systems that use
+Doom)</li>
+<li><a href="doom-and-boon.html#starting-doom">Doom maximum</a> increases by 1, to a maximum of 12 at 7th Degree (for BF systems that use
+Doom)</li>
+</ul>
+<h3 id="the-nine-degrees">The Nine Degrees</h3>
+<p>The Number of Ordeals required for Degree advancement is a recommendation only and the
+specific Bleak Forest Implementations such as Hail, Three Wyrd Sisters have more defined rules for advancement. Adjust these thresholds to suit your requirements of your
+style and taste.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Degree</th>
+<th>Band</th>
+<th>New Ordeals</th>
+<th>Ordeal Req. (cumulative)</th>
+<th>Skill Pts</th>
+<th>Highest skill rank</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1st</td>
+<td>Seeker</td>
+<td>—</td>
+<td>—</td>
+<td>9 (start)</td>
+<td>Expert</td>
+</tr>
+<tr class="centered-column">
+<td>2nd</td>
+<td>Seeker</td>
+<td>2 Minor</td>
+<td>2 Minor</td>
+<td>+4</td>
+<td>Expert</td>
+</tr>
+<tr class="centered-column">
+<td>3rd</td>
+<td>Seeker</td>
+<td>3 Minor</td>
+<td>5 Minor</td>
+<td>+4</td>
+<td>Expert</td>
+</tr>
+<tr class="centered-column">
+<td>4th</td>
+<td>Shaper</td>
+<td>1 Moderate (gate)</td>
+<td>5 Minor, 1 Moderate</td>
+<td>+5</td>
+<td>Master</td>
+</tr>
+<tr class="centered-column">
+<td>5th</td>
+<td>Shaper</td>
+<td>5 Moderate</td>
+<td>5 Minor, 6 Moderate</td>
+<td>+5</td>
+<td>Master</td>
+</tr>
+<tr class="centered-column">
+<td>6th</td>
+<td>Shaper</td>
+<td>1 Major (gate)</td>
+<td>5 Minor, 6 Moderate, 1 Major</td>
+<td>+6</td>
+<td>Master</td>
+</tr>
+<tr class="centered-column">
+<td>7th</td>
+<td>Sage</td>
+<td>3 Major</td>
+<td>5 Minor, 6 Moderate, 4 Major</td>
+<td>+6</td>
+<td>Grand Master</td>
+</tr>
+<tr class="centered-column">
+<td>8th</td>
+<td>Sage</td>
+<td>3 Major</td>
+<td>5 Minor, 6 Moderate, 7 Major</td>
+<td>+7</td>
+<td>Grand Master</td>
+</tr>
+<tr class="centered-column">
+<td>9th</td>
+<td>Sage</td>
+<td>3 Major</td>
+<td>5 Minor, 6 Moderate, 10 Major</td>
+<td>+7</td>
+<td>Grand Master</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="bands-and-gates">Bands and Gates</h3>
+<p>You climb the nine Degrees in three bands; each band also sets the highest rank any skill can reach (see <a href="#rank-caps">Rank caps by band</a>):</p>
+<ul>
+<li><strong>Seeker:</strong> 1st through 3rd Degrees. Skills are capped at Expert.</li>
+<li><strong>Shaper:</strong> 4th through 6th Degrees. Skills are capped at Master.</li>
+<li><strong>Sage:</strong> 7th through 9th Degrees. Skills up to Grand Master.</li>
+</ul>
+<p>The requirements for progression to successively higher Degrees stack:</p>
+<ul>
+<li>the Ordeal Req. column is the running total of
+Ordeals that you must have completed to possess that Degree, and
+the New Ordeals column is what each successive Degree Advancement adds to the cumulative total.</li>
+<li>Minor Ordeals carry you through the Seeker band: 2 Minor Ordeals reach 2nd Degree, and
+3 more (5 in all) reach 3rd.</li>
+<li>Moderate Ordeals carry you into the
+Shaper band: a single Moderate Ordeal, the gate, reaches 4th Degree, and
+5 more (6 in all) reach 5th.</li>
+<li>Major Ordeals carry you the rest
+of the way: a single Major Ordeal, the second gate, reaches 6th Degree, and each
+3 more after that adds a Degree: 4 in all reach 7th and the Sage band, 7 reach 8th, and
+10 reach 9th.</li>
+</ul>
+<p>A full <a href="ordeals.html#the-fated-road">Fated Road</a> path is composed of 5 Minor, 6 Moderate and 10 Major Ordeals,
+then <a href="ordeals.html#the-fated-goal">the Reckoning</a>: 22 Ordeals in all.</p>
+<div class="callout">Note: the number of ordeals can and should be adjusted to suit your taste and these are the recommended minimum. For longer campaigns, feel free to adjust the number of ordeals upwards to increase the dramatic impact.</div>
+<h3>Gates</h3> 
+<p>The 4th and 6th Degrees act as gates to the next higher band. Each gate is the first Degree reached
+via completing a higher tier of Ordeal. For example you are at 3rd Degree, with
+all 5 Minor Ordeals behind you, and you reach 4th Degree by completing 1
+Moderate Ordeal; more Minor Ordeals never open the way. The same is true
+at 5th Degree: with 5 Minor and 6 Moderate Ordeals behind you, you reach the 6th Degree by completing 1 Major Ordeal. Take note of the
+following concerning Ordeals:</p>
+<ul>
+<li><strong>Ordeals below your band.</strong> A lower-tier Ordeal still
+changes the world, and it can still yield loot and
+Fragments for other events. It does not count toward your Degree progression.</li>
+<li><strong>Ordeals above your band.</strong> You may take on an Ordeal
+of a higher tier if you dare. It counts as two Ordeals of your current
+band, but no single Ordeal can raise you more than one Degree.
+<strong>It never opens a gate early:</strong> a gate needs one Ordeal of the gate’s own
+tier, completed once you have met every requirement of the band below
+it.</li>
+<li><strong>Failed Ordeals.</strong> A failed Ordeal counts for nothing
+towards Degree advancement. Its Blight applies, and the Goal’s Adversary gains a
+Hold (see <a href="ordeals.html#the-fated-goal">The Reckoning</a>).</li>
+<li><strong>Parties.</strong> Every character who is the Lead or a
+Second in at least one of an Ordeal’s tasks counts it towards their own
+Degrees (see <a href="ordeals.html#party-size">Party Size</a>). Characters of different bands can share
+an Ordeal; each counts it by their own band.</li>
+</ul>
+<div class="callout">Escape the Bleak Forest does not use Degrees; it has its own advancement rules. Leave the Fated Road for Hail Three Wyrd Sisters and later games.</div>
+<h3 id="new-characters">New and Replacement Characters</h3>
+<p>A character can join the road late: a new player arrives, or a character dies for good in a <a href="conditions-death.html#full-recursion-death">Full Recursion Death</a>.</p>
+<ul>
+<li><strong>Starting Degree.</strong> A new character starts one Degree below the highest Degree among the other characters, but never below 1st. Give them the total skill points for that Degree from the table above (13 at 2nd, 17 at 3rd, 22 at 4th, 27 at 5th, 33 at 6th, 39 at 7th, 46 at 8th, 53 at 9th), and count Ordeals from the start of that Degree: they hold that Degree’s Ordeal totals from the table. The <a href="#rank-caps">skill rank cap</a> for that Degree’s band applies.</li>
+<li><strong>Catching up.</strong> A replacement often joins after the lower-tier Ordeals have all been played. Any Ordeal of a higher tier can count towards a shortfall in a lower tier, and it counts as two Ordeals there: a character missing two Moderate Ordeals can make them up with one Major one. Each Ordeal counts towards one tier only.</li>
+<li><strong>Doom and workings.</strong> They start with Doom 6, and know the starting Arcane workings for their Focuses (see <a href="paths-arcane.html#starting-workings">Starting workings</a>).</li>
+<li><strong>The road is the party’s.</strong> Threads, Holds, the Heart and the Fragments found belong to the party, not to one character. A new character shares in the party's progress on the Fated Road.</li>
+<li><strong>Bringing them in.</strong> Give the new character a reason to be on the road: a Rumour, a Fragment they carry, or a debt to someone in the party. A good moment is the next safe place, or the next Omen.</li>
+<li><strong>What the dead leave.</strong> The party may recover a dead character’s gear, if they can reach the body. A character who was <a href="doom-and-boon.html#consumed">Consumed</a> may return as one of the Adversary’s servants (see <a href="adversary-servants.html#servants-holds-and-the-consumed">The Consumed</a>).</li>
+<li><strong>A character who leaves</strong>, because their player cannot keep playing, takes their own gear. If they return, they come back at their old Degree.</li>
+</ul>
+<h3 id="training-ordeals">Training Ordeals</h3>
+<p>Not every lesson is taught by the road. A <strong>Training Ordeal</strong> is an Ordeal built around one skill or Focus, undergone with a trainer of renown. Fated Road Ordeals change the world; a Training Ordeal changes the individual, and once in each band it can stand in for one of the Ordeals your next Degree needs. You build one with the steps below.</p>
+<p>A Training Ordeal is not the only way to learn from a trainer. If you simply want to spend skill points you already hold, on a new skill or on a skill you have not used, find a trainer and take lessons instead: see <a href="#learning-from-a-trainer">Learning from a trainer</a>. That needs no Ordeal and gives no Degree credit.</p>
+<h4 id="training-what-it-replaces">How it fits in Degree Advancement</h4>
+<ul>
+<li><strong>One per band.</strong> You can undergo one Training Ordeal in each band: at most three on the whole road. A successful one counts as one of the Ordeals you need for your next Degree.</li>
+<li><strong>The individual only.</strong> It counts for the trainee alone, and only towards their Degrees. It never counts for the party: it is never an Ordeal of the Goal, never reveals or overcomes a Cause, never yields a Thread or the Heart, never breaks a Hold, and never counts towards the Reckoning.</li>
+<li><strong>Never a gate.</strong> A Training Ordeal can never be the gate Ordeal for a Degree. 4th and 6th Degree still need a real
+Moderate or Major Ordeal. You learn from a master, but you still must prove yourself
+in the world.</li>
+<li><strong>Degrees only.</strong> A Training Ordeal gives no Thread,
+restores no <a href="doom-and-boon.html#restoring-doom">Doom</a>, and its failure gives the Adversary no Hold.</li>
+<li><strong>The trainee alone.</strong> The trainee leads every lesson.
+Others may act as Seconds and Support, but only the trainee counts the
+training. The trainer never joins the party.</li>
+</ul>
+<h4 id="training-the-adversary">The Adversary Awaits</h4>
+<p>The road does not wait while you train. When a Training Ordeal ends, whatever its outcome, each of the party’s Prepared Goal Ordeals makes one <a href="ordeals.html#omen-timing">Omen timing roll</a> at once for each day spent in training (stop at the first 6), even though the trainee was outside its footprint. If its Omen arrives, that Ordeal begins where its Omen falls, even if the trainee is still away. An Ordeal that is already active keeps its <a href="ordeals.html#setbacks-and-the-ruin-die">Ruin die</a> counting down as usual while you train. In Narrator-led play, the Narrator decides whether the Omen arrives.</p>
+<h4 id="training-finding-the-trainer">Finding the trainer</h4>
+<p>What you train towards sets the tier. Like any Ordeal, a Training
+Ordeal begins with <a href="ordeals.html#fragments-preparation-and-omens">Fragments</a>, here called leads: a rumour, a letter
+of introduction, a mark on a blade. A Minor training needs 2 leads, a
+Moderate 3 and a Major 4, and the last one tells you where the trainer
+is. The trainer must hold a higher rank than the one being trained
+towards in order for you to gain any benefit.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Training towards</th>
+<th>Typical trainer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minor</td>
+<td>Skilled or Expert, or Competent Focus</td>
+<td>A veteran in a market town or holdfast</td>
+</tr>
+<tr>
+<td>Moderate</td>
+<td>Master, or Accomplished Focus</td>
+<td>A master in a city, monastery or hermitage</td>
+</tr>
+<tr>
+<td>Major</td>
+<td>Grand Master, or Adept Focus</td>
+<td>A legend at the edge of the map, often inside an Ordeal’s footprint</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="training-the-price">The price</h4>
+<p>Every trainer asks something. Roll 1d6:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>1d6</th>
+<th>The trainer asks for</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1–2</td><td>Coin: as much as the trainer thinks the trainee can bear (1d6x10 copper at Seeker Band; 1d6x10 Silver at Shaper Band; and 1d6x10 Gold at Sage Band)</td></tr>
+<tr><td>3</td><td>A service: an extra Proving lesson done for the trainer</td></tr>
+<tr><td>4</td><td>An item of value</td></tr>
+<tr><td>5</td><td>An oath: a promise the trainee must keep</td></tr>
+<tr><td>6</td><td>A secret, or a Fragment the trainee holds</td></tr>
+</tbody>
+</table></div>
+<h4 id="training-the-lessons">The lessons</h4>
+<p>A Training Ordeal’s tasks are lessons, each checked with the trained
+skill at the tier’s task <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a>. Its tasks may all use one attribute; this is
+the one exception to the rule that an Ordeal covers at least two.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Lesson</th>
+<th>The Lesson Type</th>
+<th>Encounters</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Drill</td><td>Repetition until the skill is flawless</td><td>None, but each attempt takes a full day</td></tr>
+<tr><td>Test</td><td>Facing the trainer, at one step harder than the task BAM!</td><td>One sparring bout: damage to Vitality only, no Critical Damage</td></tr>
+<tr><td>Proving</td><td>Using the skill in the world, in a trial the trainer chooses</td><td>Real encounters, at the usual number for the tier</td></tr>
+</tbody>
+</table></div>
+<p>A Minor training is a Drill and a Proving; a Moderate training adds a
+Test; a Major training adds a second Proving.</p>
+<br><strong>The Patience die.</strong> In place of the Ruin die, set a d6
+to 6 when training begins. It drops by 1 for each failed lesson, each
+natural 1, and each day lost to other business. At 0 the trainer
+dismisses the trainee, and the training fails.
+<br><strong>The Mastery check.</strong> The training ends with a decisive
+check using the trained skill, at the tier’s Decisive BAM!: Difficult
+(16), Challenging (19) or Formidable (22). Each completed lesson grants
+Moderate Advantage, to a maximum of Extreme (three steps), as in any Ordeal.
+<h4 id="training-outcomes">Training Ordeal outcomes</h4>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Success</td><td>It counts as one Ordeal of its tier, if it can replace one. The trainee is <strong>Trained</strong>: at their next Degree, the next rank in the trained skill or Focus costs no skill points, and it may be taken beyond the usual one-rank-per-Degree limit, though never above the band’s <a href="#rank-caps">rank cap</a>.</td></tr>
+<tr><td>Near miss (failed by 1–2, not a natural 1)</td><td>As a success, but the trainer demands more: roll the price again and pay both.</td></tr>
+<tr><td>Failure</td><td>It counts for nothing, the price is lost, and this trainer will not teach the trainee again in this band. A Moderate or Major failure also leaves a Minor Condition of humiliation or injury.</td></tr>
+</tbody>
+</table></div>
+<div id="training-arcane"><strong>Arcane training.</strong> A successful Training Ordeal (or near miss) in Arcana, Alchemy, Sigilcraft, Psionics or Healing also teaches one working of that Focus, of the tier’s Order or lower: Minor 1st, Moderate 2nd, Major 3rd. It is how psionic powers and healing mendings are learned beyond your starting ones (see <a href="paths-arcane.html#learning-workings">Learning new workings</a>).</div>
+<div id="training-example" class="example-box"><strong>Example: a Training Ordeal</strong>
+<p>Wren stands at 2nd Degree with 3 of the 5 Minor Ordeals she needs
+for 3rd. She has Lore at Skilled and wants the Competent Focus, so her
+player seeks a Minor Training Ordeal. It is her first Training Ordeal in the
+Seeker band, and her next Degree is not a gate, so it can replace one
+Minor Ordeal. Two leads, a carter’s rumour and a letter in a dead monk’s
+satchel, bring her to an old archivist in a holdfast, whose price (rolled
+5) is an oath: never to burn a book. Her party heads on without her.</p>
+<p>The Drill takes two days: she fails it once (Patience 5), then
+completes it. The Proving, recovering a ledger from a drowned cellar,
+brings one encounter, which she wins. With two completed lessons, the
+Mastery check of Difficult (16) falls two steps to Easy (10), and she
+succeeds. The training counts as her fourth Minor Ordeal, and at 3rd
+Degree her Competent Focus in Lore costs no skill points.</p>
+<p>When the training ends, the party’s Prepared Goal Ordeal makes one Omen timing roll for each day Wren spent in training. The third roll comes up 6 and the Omen arrives. The Ordeal begins in the town where her party waits, and Wren is still a day’s walk away: they must start without her, and she must hurry to join them.</p></div>
+<h3 id="learning-from-a-trainer">Learning from a trainer</h3>
+<p>If you hold skill points you cannot spend on what the road has taught you, you can seek out a trainer and pay for lessons. This is not an Ordeal: it needs no Fragments, has no Patience die and no Mastery check, and it never counts towards a Degree, for you or anyone else.</p>
+<ul>
+<li><strong>You must have the points.</strong> Lessons only let you spend skill points you already hold. They do not give any.</li>
+<li><strong>What a trainer can teach.</strong> A new skill at Apprentice, a new Focus at Competent, or the next rank of a skill or Focus you have. A trainer can raise you only to one rank below their own, and never above your band’s <a href="#rank-caps">rank cap</a>. The one-rank-per-Degree limit still applies.</li>
+<li><strong>Who can teach.</strong> Anyone with the rank: a veteran in a town, a <a href="Danger-dice-and-encounter-tables.html#Smith">Smith</a> teaching their craft, a Rare being after a <a href="Danger-dice-and-encounter-tables.html#rare-encounter-offers">Lore</a> trade, a <a href="ordeals.html#companions-as-seconds">Companion</a>, or another character in the party.</li>
+<li><strong>Finding them.</strong> Teaching up to Expert, or up to an Accomplished Focus, is found in any market town or larger settlement, or in the party. A Master, Grand Master or Adept trainer must be sought: one Rumour Fragment search at the settlement, at <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a> for Master or Adept and <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a> for Grand Master.</li>
+<li><strong>Time.</strong> Lessons take place in a <a href="rest-and-recovery.html#safe-place">safe place</a>: one day for a new skill or Focus or a rank up to Skilled, two days up to Expert or Accomplished, three days for Master or Adept, and five for Grand Master. Within the party, a teacher can instead give a lesson during a Watch of Rest, for ranks up to Skilled.</li>
+<li><strong>The price.</strong> A trainer outside the party asks a price: roll on the <a href="#training-the-price">price table</a> above.</li>
+<li><strong>The road does not wait.</strong> Days spent in lessons count as days in training for the party’s Prepared Ordeals (see <a href="#training-the-adversary">The Adversary Awaits</a>).</li>
+<li><strong>Arcane lessons.</strong> A Spiritus skill such as Conjuration, Mysticism or Occultism, or a new arcane Focus, also needs a written source or a practitioner, as for <a href="paths-arcane.html#learning-workings">learning arcane workings</a>.</li>
+</ul>
+<h3 id="knacks">Knacks</h3>
+<p>With only nine Degrees to progress through, the road between meaningful advancement them can be long. A <strong>Knack</strong> is a small reward picked up along the way: a narrow piece of know-how the Forest has given you that no Degree teaches. Like an <a href="identity-traits.html">identity trait</a>, it gives only a Minor advantage, and only in a narrow place.</p>
+<h4 id="knacks-gaining">Gaining a Knack</h4>
+<p>Knacks are offered by <a href="Danger-dice-and-encounter-tables.html#rare-encounter-offers">Rare Encounters</a>: a Quest completed, a Test passed or a Lore trade made. The Narrator may also offer one as the reward for a hard-won scene, but never more than one in a session. A Knack costs no skill points and does not count towards a Degree.</p>
+<h4 id="knacks-kinds">Types of Knack</h4>
+<div class="table-scroll"><table>
+<thead>
+<tr><th>Type</th><th>Scope</th><th>Effect</th><th>Example</th></tr>
+</thead>
+<tbody>
+<tr><td id="knack-craft">Craft</td><td>One item type: bows, mail, boots, locks</td><td>Minor Advantage on <a href="Equipment.html#repair-and-preventative-maintenance">Repair</a> checks for that type, and a successful repair restores 1 extra Durability.</td><td>Mail-wright: a hermit-smith showed you how to more efficiently weave mail for a more durable armour.</td></tr>
+<tr><td id="knack-lore">Lore</td><td>One creature type, people, place or age</td><td>Minor Advantage on Lore and Occultism checks about the subject. The first time you meet the subject of your knowledge in a session, ask the Narrator one question about it; the answer is true.</td><td>Barrow-lore: a witch told you how the drowned dead keep their oaths.</td></tr>
+<tr><td id="knack-ground">Ground</td><td>One <a href="Terrain.html">local terrain</a>: Marsh, Hills, Dense Forest</td><td>Minor Advantage on Survival checks to forage and on Navigation checks in that terrain.</td><td>Fen-footed: the Forest Giant showed you how to sense where the sound ground lies.</td></tr>
+<tr><td id="knack-kinship">Kinship</td><td>One people, creature type or faction</td><td>Minor Advantage on Guile checks with them, and +1 to their disposition roll.</td><td>Crow-speech: you know what the carrion birds are saying, and they label you as kin.</td></tr>
+<tr><td id="knack-working">Working</td><td>One working you know</td><td>Minor Advantage on that working’s check.</td><td>Candle-wise: your Mage Candle burns steady in any wind.</td></tr>
+</tbody>
+</table></div>
+<h4 id="knacks-limits">Limits</h4>
+<ul>
+<li><strong>You have as many Knacks as you have Degrees.</strong> To take a new one when you are full, give up an old one.</li>
+<li><strong>They do not stack.</strong> If two Knacks apply to the same roll, use one.</li>
+<li><strong>Keep them narrow.</strong> Write each Knack in a few words with its scope, such as Craft (bows) or Lore (the Undying). If its scope is wider than one item type, one people, one terrain or one working, it is too broad: narrow it.</li>
+</ul>
+<div id="knacks-example" class="example-box"><strong>Example: a Knack</strong>
+<p>Wren meets a Fen Wytch on the fen road and speaks to her. The encounter is Lore: Wren offers the secret behind her Drive, and her Guile check succeeds. The Narrator rolls 2 on the rewards table, so the Wytch grants a Knack: Lore (the drowned dead). From now on Wren has Minor Advantage on Lore checks about the drowned dead, and the first time she meets them in a session she may ask one question about them and get a true answer. She is 3rd Degree, so she can hold three Knacks.</p></div>
+<h3 id="skill-point-spending">Skill Point Spending</h3>
+<p>Skill points earned on advancement may be spent immediately or held, but each point must be <a href="#what-the-road-taught">earned on the road</a>: you raise what you used or what you were taught, not whatever you like.
+Each rank costs 1 point, regardless of rank. Focuses are purchased
+separately at 1 point each. Your focus rank can never exceed your base
+skill rank:</p>
+<ul>
+<li>Apprentice → Skilled: 1 point</li>
+<li>Skilled → Expert: 1 point</li>
+<li>Expert → Master: 1 point</li>
+<li>Master → Grand Master: 1 point</li>
+<li>Focus: Competent; 1 point (requires Apprentice skill rank or
+higher)</li>
+<li>Focus: Accomplished; 1 point (requires Skilled skill rank or
+higher)</li>
+<li>Focus: Adept; 1 point (requires Expert base or higher)</li>
+</ul>
+<div class="callout">You may never advance more than one rank in a single skill per Degree
+advancement, regardless of points available. This applies equally to
+Focus ranks.</div>
+<h4 id="what-the-road-taught">What the road has taught you</h4>
+<p>A skill does not grow because you have points to spend; it grows because you used it or someone taught you. A point can go only to a skill or Focus that meets one of these:</p>
+<ul>
+<li id="skill-ticks"><strong>Used when it mattered.</strong> Since your last Degree you rolled the skill where it counted: a task or decisive check in an Ordeal, a <a href="ordeals.html#second">Support</a>, or any check where failure cost you something (Vitality, Doom, time, a Fragment or a friend). When you make such a roll, tick the skill on your character sheet. Success or failure does not matter: you learn from both. A Focus is ticked when the roll used it.</li>
+<li><strong>Taught.</strong> You took lessons from a trainer (see <a href="#learning-from-a-trainer">Learning from a trainer</a>), or you completed a <a href="#training-ordeals">Training Ordeal</a> in the skill or Focus.</li>
+</ul>
+<p><strong>A new skill needs a trainer.</strong> You cannot tick a skill you do not have, so a new skill, or a new Focus, always comes from <a href="#learning-from-a-trainer">lessons</a> or a Training Ordeal.</p>
+<p><strong>Points you cannot yet spend are held</strong>, and you can spend them later in play, as soon as you have the tick or the teacher: you do not have to wait for the next Degree. Clear all your ticks when you gain a Degree, after spending.</p>
+<p><strong>New and replacement characters</strong> spend their starting points, and the points of every Degree they <a href="#new-characters">join at</a>, freely: their past happened off the page. The rule applies from their first session.</p>
+<div class="example-box"><strong>Example: what the road taught.</strong> Wren reaches 3rd Degree with 4 points. Since 2nd Degree she has ticked Guile (a decisive check), Wits (a Support and a search that cost a Watch) and Athleticism (a fall she failed to avoid). She raises Guile and Wits, and her Guile Focus, Influence, which the decisive check used. Her fourth point she would like to put into Combat, but she has not fought anything that mattered since her last Degree, so she holds it. Two sessions later the Companion Brannoc, an Expert fighter, gives her a lesson during a Watch of Rest at the edge of camp; she spends the held point and her Combat rises from Apprentice to Skilled. It counts for nothing towards her next Degree: it only lets her spend a point she already had.</div>
+<p class="note">In solo and co-op play the players keep their own ticks honestly; in Narrator-led play the Narrator can ask what a tick was for.</p>
+<h4 id="rank-caps">Rank caps by band</h4>
+<p>No skill can rise above the highest rank its band allows, however many points you hold:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr><th>Band</th><th>Degrees</th><th>Highest skill rank</th><th>Highest Focus</th></tr>
+</thead>
+<tbody>
+<tr><td>Seeker</td><td>1st–3rd</td><td>Expert (+3)</td><td>Adept</td></tr>
+<tr><td>Shaper</td><td>4th–6th</td><td>Master (+4)</td><td>Adept</td></tr>
+<tr><td>Sage</td><td>7th–9th</td><td>Grand Master (+5)</td><td>Adept</td></tr>
+</tbody>
+</table></div>
+<p>Focus ranks are limited only by their skill: Adept needs Expert, which every band allows, thus it is possible to have an Adept Focus rank at any tier. Unspent points can be held until a new band opens the next rank.</p>
+<div class="callout">A fully maxed skill path (Grand Master rank + Adept focus) costs 8 points in all, and the Tier skill caps decide when the skill path can be fully trained. The fastest climb is a character who starts at Expert with an Adept Focus: Master at 4th Degree, and Grand Master at 7th, when the Sage band opens. A skill first taken in play rises one rank per Degree to Expert, then must wait to attain the next band to move past the skill cap. The road teaches slowly.</p></div>
+</section>
+
+   </main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+
+// Close the menu after jumping to a section on this page (mobile)
+sidebar.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', closeSidebar);
+});
+</script>
+    <script src="js/back-to-top.js"></script>
+
+</body>
+</html>

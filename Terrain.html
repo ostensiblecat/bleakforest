@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Terrain, Weather, &amp; Danger</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+</head>
+<body>
+  <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Terrain &amp; Weather</h3>
+        <ul>
+            <li><a href="#terrain">Terrain</a></li>
+            <li><a href="#which-terrain-row">How the Tiers Work Together</a></li>
+            <li><a href="#overland-terrain">Overland Terrain</a></li>
+            <li><a href="#local-terrain">Local Terrain</a></li>
+            <li><a href="#terrain-conditions">Bleak and Dead</a></li>
+            <li><a href="#features-and-tactical-ground">Features &amp; Tactical Ground</a></li>
+            <li><a href="#generating-terrain">Generating Terrain</a></li>
+            <li><a href="#getting-lost">Getting Lost</a></li>
+            <li><a href="#Weather">Weather</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html" aria-current="page">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+    
+
+    <!-- MAIN BOOK PAGE -->
+    <main>
+        <section id="introduction">
+         <div class="top-title">
+            <div class="crest">
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            <h1>Bleak Forest</h1>
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+        </div>
+             <h2>Playing the Game: Terrain, Weather, &amp; Danger</h2>
+        <h2>© Johnathan L. Bingham & Ostensible Cat Design</h2>
+        
+</div>
+            <img src="images/Skull(white).png" alt="Skull Icon" class="cc-skull">
+
+ <div>
+<!-- Quickstart SECTION -->
+<section id="terrain">
+<h2>Terrain</h2>
+<p>Terrain sets your trekking speed, how hard it is to forage in the location, the Danger Die for the area and the cover around you. Each map tier has its own function, and play always passes down through each tier as you cross the map (see the <a href="DistanceMovementTime.html#distance-time-and-the-hex-hierarchy">map tiers</a>):</p>
+<section id="which-terrain-row">
+<h3>How map the tiers work together</h3>
+<ul>
+<li><strong>Overland hexes (8 km)</strong> set the <em>dominant terrain</em> for a large region: one broad <a href="#overland-terrain">terrain type</a>, such as Forest, Hills or Mountains. It decides what local terrains the subsequent sub hexes (Operational, Exploration, Encounter, etc.) hex hold. The Overland hex also determines the <a href="#Weather">weather</a>, if a <a href="#getting-lost">navigation check</a> is required, and the major points of interest such as cities, towns, holds, etc.. Use it to plan a long range travel route across a large region.  Its <em>Typical pace</em> is only an estimate for planning a route: “three days to the city, through Hills and Forest.”</li>
+<li><strong>Operational hexes (2 km)</strong> set the <em>local terrain</em>, and are derived from the Overland type: Light Forest, a clearing or Dense Forest inside a Forest hex (see <a href="#zooming-in">Zooming in</a>). The Operational hex local terrain further determines your travel rate, modifiers to foraging, available cover, and the number of Danger Dice for the locale. Every journey across an Overland hex passes through its Operational sub hexes.</li>
+<li><strong>Exploration hexes (500 m)</strong> are where the <a href="Danger-dice-and-encounter-tables.html#Danger-Die">Danger Dice</a> are rolled: once for each Watch of travel, with the worst local terrain crossed that Watch setting how many dice. The roll lands in an Exploration hex of that terrain on your path. When the Danger Die indicates an encounter, stop in that Exploration hex and drop to Encounter hexes (125 m), then to Combat hexes (31.25 m) once the sides close. When the encounter is over, carry on from where you stopped in the Exploration hex (see <a href="Danger-dice-and-encounter-tables.html#when-danger-finds-you">when the Danger Die finds something</a>). If you stay in one place, roll once for the Watch (see <a href="Danger-dice-and-encounter-tables.html#where-to-roll">Where and when to roll</a>). Exploration hexes add no new terrain, only specific <a href="#features-and-tactical-ground">features</a> such as a spring, a deadfall or a ridge to hide behind.</li>
+<li><strong>Encounter (125 m) and Combat (31.25 m) hexes</strong> take over when the Danger Die turns up an encounter: an encounter pulls play down a tier, with sightlines and cover determined from the local terrain.</li>
+</ul>
+<div class="callout">Two conditions types, <a href="#terrain-conditions">Bleak and Dead</a>, can be applied to wooded ground on top of its terrain (only one can apply per Operational hex).</div>
+<h2>Additional modifiers</h2>
+<ul>
+<li><strong>Roads and maintained trails:</strong> along a road, use the <a href="#terrain-road">Road's</a> modifiers for speed and Danger in place of the local terrain’s, and the local terrain for foraging and cover.</li>
+<li><strong>A condition</strong> such as <a href="#terrain-bleak-forest">Bleak</a> or <a href="#terrain-dead-forest">Dead</a> replaces the local terrain’s modifiers it lies over.</li>
+<li><strong>One roll a Watch:</strong> travel rolls the Danger Die once per Watch, using the worst local terrain crossed that Watch, not once per Exploration hex.</li>
+</ul>
+<p><strong>Working out travel time.</strong> Start with the slowest traveller’s trekking speed from <a href="DistanceMovementTime.html#movement">Base Movement</a>, multiply it by the local terrain’s Trekking Multiplier, then apply the <a href="#Weather">weather</a>. Divide 2 by the final speed for the hours to cross that Operational hex. Add up the Operational hexes crossed for the time to cross an Overland hex. For a rough plan, use the Overland type’s Typical pace instead: multiply the trekking speed by it and divide 8 by the result.</p>
+<div class="example-box"><strong>Example:</strong> Wren (Base Movement 9) treks at 4 km/h and crosses a Forest hex in clear weather. Her four Operational hexes roll Light Forest (×1: 30 minutes), Forest (×¾, 3 km/h: 40 minutes), Forest again (40 minutes) and Dense Forest (×½, 2 km/h: 1 hour). The crossing takes 2 hours 50 minutes. Along the way she rolls the Danger Die 16 times, once per Exploration hex: 1d6 in the Light Forest, 2d6 in the Forest (+1) and 3d6 in the Dense Forest (+2). Her Typical pace estimate for a Forest hex (×¾) would have been 2 hours 40 minutes. Don’t round until you’ve applied all modifiers, then round crossing times to the nearest 5 minutes and distances to the nearest 0.5 km.</div>
+</section>
+
+<section id="overland-terrain">
+<h3>Overland terrain</h3>
+<p>Each Overland hex has one broad dominant terrain type (forest, mountains, plains, etc.). The last column of the table contains a d6 sub-table for the local terrain of each Operational hex inside it; the local terrain names link to Local Terrain table below. Speed, foraging, cover and Danger come from those local rows, not from this table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Overland type</th>
+<th>Typical pace (planning only)</th>
+<th>Navigation check</th>
+<th>Local terrain inside it (1d6 for each Operational hex)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td id="overland-plains">Plains</td>
+<td>×1</td>
+<td>No</td>
+<td><ul><li>1–3 <a href="#terrain-grassland">Grassland</a>;</li><li>4–5 <a href="#terrain-farmland">Farmland</a> (Grassland if the hex has no settlement);</li><li>6 <a href="#terrain-light-forest">Light Forest</a> (a copse or wooded stream)</li></ul></td>
+</tr>
+<tr>
+<td id="overland-forest">Forest</td>
+<td>×¾</td>
+<td>Difficult (16)</td>
+<td><ul><li>1 <a href="#terrain-clearing">Clearing</a>;</li><li>2–3 <a href="#terrain-light-forest">Light Forest</a>;</li><li>4–5 <a href="#forest">Forest</a>;</li><li>6 <a href="#terrain-dense-forest">Dense Forest</a></li></ul></td>
+</tr>
+<tr>
+<td id="overland-hills">Hills</td>
+<td>×¾</td>
+<td>No</td>
+<td><ul><li>1–3 <a href="#terrain-rolling-hills">Rolling Hills</a>;</li><li>4–5 <a href="#terrain-steep-hills">Steep Hills</a>;</li><li>6 <a href="#terrain-light-forest">Light Forest</a> (a wooded slope)</li></ul></td>
+</tr>
+<tr>
+<td id="overland-mountains">Mountains</td>
+<td>×¼</td>
+<td>Challenging (19)</td>
+<td><ul><li>1–2 <a href="#terrain-steep-hills">Steep Hills</a> (a pass, foothill or high valley);</li><li>3–5 <a href="#terrain-mountains">Mountains</a>;</li><li>6 <a href="#forest">Forest</a> (pine slopes)</li></ul></td>
+</tr>
+<tr>
+<td id="overland-wetland">Wetland</td>
+<td>×½</td>
+<td>Difficult (16)</td>
+<td><ul><li>1–4 <a href="#terrain-swamp">Swamp</a>;</li><li>5 <a href="#terrain-open-water">Open Water</a>;</li><li>6 <a href="#terrain-dense-forest">Dense Forest</a> (wet woodland)</li></ul></td>
+</tr>
+<tr>
+<td id="overland-badlands">Badlands</td>
+<td>×¾</td>
+<td>Difficult (16)</td>
+<td><ul><li>1–3 <a href="#terrain-badlands">Scrub or Heath</a>;</li><li>4 <a href="#terrain-rolling-hills">Rolling Hills</a>;</li><li>5 <a href="#terrain-steep-hills">Steep Hills</a> (gullies and broken ground);</li><li>6 <a href="#terrain-grassland">Grassland</a></li></ul></td>
+</tr>
+<tr>
+<td id="overland-desert">Desert*</td>
+<td>×¾</td>
+<td>Challenging (19)</td>
+<td><ul><li>1–4 <a href="#terrain-desert">Desert</a>;</li><li>5 <a href="#terrain-badlands">Scrub or Heath</a>;</li><li>6 <a href="#terrain-grassland">Grassland</a> (an oasis, with water)</li></ul></td>
+</tr>
+<tr>
+<td id="overland-tundra">Tundra*</td>
+<td>×½</td>
+<td>Challenging (19)</td>
+<td><ul><li>1–4 <a href="#terrain-tundra">Tundra</a>;</li><li>5 <a href="#terrain-steep-hills">Steep Hills</a>;</li><li>6 <a href="#terrain-light-forest">Light Forest</a> (stunted pine)</li></ul></td>
+</tr>
+<tr>
+<td id="overland-coast">Coast*</td>
+<td>×¾</td>
+<td>No</td>
+<td><ul><li>1–3 <a href="#terrain-coast">Coast</a>;</li><li>4 <a href="#terrain-grassland">Grassland</a> (dunes or machair);</li><li>5 <a href="#terrain-swamp">Swamp</a> (salt marsh);</li><li>6 <a href="#terrain-steep-hills">Steep Hills</a> (cliffs)</li></ul></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>* Desert, Tundra and Coast are used for settings that call for them. Swap them into the <a href="#generating-overland-terrain">Overland terrain table</a> in place of another type of your choosing.</em></p>
+<strong>Navigation check</strong> column shows the BAM! of a <a href="#getting-lost">navigation check</a> for each Watch of travel while off roads, trails, rivers or a coast in this terrain type. If no navigation check is needed it is marked <em>No</em> in the column. Bleak ground raises a navigation check to Challenging (19), and Dead ground to Difficult (16).
+</section>
+
+<section id="local-terrain">
+<h3>Local terrain</h3>
+<p>Each Operational hex has one local terrain type that is derived from the Overland hex as indicated above. This Local Terrain type applies to everything in that hex and the Exploration, Encounter and Combat sub-hexes inside it: speed while travelling through it, foraging, the Danger Die’s terrain modifier, and cover (see <a href="#which-terrain-row">How the tiers work together</a>).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Local terrain</th>
+<th>Trekking Multiplier</th>
+<th>Forage BAM!</th>
+<th>Danger</th>
+<th>Cover and Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td id="terrain-road">Road or Maintained Trail</td>
+<td>×1</td>
+<td>As the land around it</td>
+<td>−1, minimum 1</td>
+<td>Little natural cover; use the surrounding terrain for visibility and foraging.</td>
+</tr>
+<tr>
+<td id="terrain-grassland">Grassland or Open Plains</td>
+<td>×1</td>
+<td><a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></td>
+<td>+0</td>
+<td>Minimal cover; long sightlines. Tall grass may grant partial cover at Near range.</td>
+</tr>
+<tr>
+<td id="terrain-farmland">Farmland and Pasture</td>
+<td>×1</td>
+<td><a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></td>
+<td>+0</td>
+<td>Hedges, walls and ditches give partial cover. Hamlets and farmsteads are close by, and their people notice strangers.</td>
+</tr>
+<tr>
+<td id="terrain-clearing">Clearing or Glade</td>
+<td>×1</td>
+<td><a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></td>
+<td>+0</td>
+<td>Open ground ringed by trees: long sightlines across it, Forest cover at its edge.</td>
+</tr>
+<tr>
+<td id="terrain-light-forest">Light Forest</td>
+<td>×1</td>
+<td><a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></td>
+<td>+0</td>
+<td><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a> to attacks beyond Distant range.</td>
+</tr>
+<tr>
+<td id="forest">Forest</td>
+<td>×¾</td>
+<td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td>
+<td>+1</td>
+<td><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Major Disadvantage</a> to attacks beyond Far range.</td>
+</tr>
+<tr>
+<td id="terrain-dense-forest">Dense Forest or Jungle</td>
+<td>×½</td>
+<td><a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></td>
+<td>+2</td>
+<td><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Extreme Disadvantage</a> to attacks beyond Near range.</td>
+</tr>
+<tr>
+<td id="terrain-rolling-hills">Rolling Hills</td>
+<td>×¾</td>
+<td><a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></td>
+<td>+1</td>
+<td>Ridges break sightlines and provide partial cover.</td>
+</tr>
+<tr>
+<td id="terrain-steep-hills">Steep Hills or Broken Highlands</td>
+<td>×½</td>
+<td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td>
+<td>+1</td>
+<td>Rock, gullies and elevation provide strong cover; mounts and carts may be restricted.</td>
+</tr>
+<tr>
+<td id="terrain-mountains">Mountains</td>
+<td>×¼</td>
+<td><a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></td>
+<td>+2</td>
+<td>Abundant hard cover; exposed routes suffer strongly from wind, snow and poor visibility.</td>
+</tr>
+<tr>
+<td id="terrain-swamp">Swamp, Bog, or Marsh</td>
+<td>×½</td>
+<td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td>
+<td>+2</td>
+<td><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Major Disadvantage</a> to attacks beyond Far range; carts cannot travel without a causeway.</td>
+</tr>
+<tr>
+<td id="terrain-open-water">Open Water</td>
+<td>Boat only</td>
+<td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a>, fish and fowl only</td>
+<td>+1</td>
+<td>A mere, lake or flooded ground. On foot, go round it through a neighbouring Operational hex.</td>
+</tr>
+<tr>
+<td id="terrain-badlands">Scrub, Heath, or Badlands</td>
+<td>×¾</td>
+<td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td>
+<td>+1</td>
+<td>Scattered partial cover; thorns, loose stone or gullies may create local hazards.</td>
+</tr>
+<tr>
+<td id="terrain-desert">Desert or Salt Flat</td>
+<td>×¾</td>
+<td><a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></td>
+<td>+1</td>
+<td>Little cover or water; extreme heat may require Corpus saves (BAM! Difficult (16)).</td>
+</tr>
+<tr>
+<td id="terrain-tundra">Tundra, Snowfield, or Ice</td>
+<td>×½</td>
+<td><a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></td>
+<td>+1</td>
+<td>Little cover; cold exposure and unstable ice may create hazards.</td>
+</tr>
+<tr>
+<td id="terrain-coast">Coast, Beach, or Shingle</td>
+<td>×¾</td>
+<td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td>
+<td>+1</td>
+<td>Open sightlines; tides, cliffs and river mouths can block routes.</td>
+</tr>
+<tr>
+<td id="terrain-ruins">Ruins or Urban Rubble</td>
+<td>×½</td>
+<td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td>
+<td>+2</td>
+<td>Abundant hard cover and concealment; collapse, dead ends and ambushes are common. Used where a ruined site stands, whatever the land around it.</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+
+<section id="terrain-conditions">
+<h3>Conditions: Bleak and Dead</h3>
+<p>These conditions apply over wooded grounds (Clearing, Light Forest, Forest or Dense Forest) and replace that terrain’s modifiers in the local area. Mark these condition overlays on the map. An Overland hex with one of these conditions has it in every wooded Operational hex inside it; its open ground, such as Farmland, keeps its own terrain modifiers. These conditions can occur due to Taint spreading from an Adversary’s growing hold over an area, as set out below.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Trekking Multiplier</th>
+<th>Forage BAM!</th>
+<th>Danger</th>
+<th>Cover and Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td id="terrain-bleak-forest">Bleak</td>
+<td>×½</td>
+<td><a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></td>
+<td>+3</td>
+<td><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Extreme Disadvantage</a> to attacks beyond Near range. You cannot rest here without a guard.</td>
+</tr>
+<tr>
+<td id="terrain-dead-forest">Dead</td>
+<td>×1</td>
+<td>No foraging</td>
+<td>+2</td>
+<td><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a> to attacks beyond Distant range; little concealment at close range. You cannot rest here without a guard.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <strong>Bleak</strong> condition applies when the forest becomes Tainted. Each Overland hex keeps a count of <strong>Taint marks</strong>:</p>
+<ul>
+<li><strong>Gaining a mark.</strong> An Overland hex gains 1 Taint mark each time a <a href="ordeals.html#failure-and-blights">Blight</a> is rolled for an Ordeal whose footprint covers it or spreads into it, and 1 more when an Adversary’s Hold claims the land (see <a href="ordeals.html#hold-land-claimed">The land claimed</a>).</li>
+<li><strong>Turning Bleak.</strong> At 2 Taint marks, the hex’s wooded ground is Bleak.</li>
+<li><strong>Clearing a mark.</strong> When you successfully resolve an Ordeal (a near miss does not count) within a Bleak hex, remove 1 Taint mark. When Taint drops below 2 marks the hex is no longer Bleak, and its wooded ground uses its own modifiers again.</li>
+</ul>
+<strong>Dead ground holds no life at all:</strong> no game, no fruit, no herbs, no clean water and no alchemical components. Nothing can be foraged there, so carry what you need through it. Dead ground never recovers.
+</section>
+
+<section id="features-and-tactical-ground">
+<h3>Features and tactical ground</h3>
+<p>Exploration, Encounter, and Combat hexes retain the local terrain of the Operational hex around them. At these scales what matters is what is in front of you:</p>
+<ul>
+<li><strong>Exploration hexes (500 m)</strong> are where a Danger Die roll lands: once a Watch while travelling, and once for each one you search when you Explore. These hexes possess unique <em>features</em>. When you Explore, Forage or make camp, describe a feature, or roll 1d6 and take the result as follows:
+<ul>
+<li>1 nothing of note;</li><li>2 water (a stream, spring or pool);</li><li>3 shelter (an overhang, a hollow, an old wall);</li><li>4 an obstacle (a deadfall, ravine, thicket or bog hole);</li><li>5 a trail or tracks;</li><li>6 a sign of something: a Taint, an old site, a lair.</li></ul></ul>
+<div class="callout"><strong>Note:</strong> A feature never changes the terrain’s modifiers.
+<strong>Encounter and Combat hexes</strong> show <em>tactical ground</em> features. Apply sightlines and cover from the local terrain’s Cover and Notes, then place a few obstacles, rises or cover to fit it. The terrain also affects the encounter’s starting distance (see <a href="DistanceMovementTime.html#from-encounter-to-combat">From Encounter to Combat</a>).</li>
+
+</section>
+
+<section id="generating-terrain">
+<h3>Generating terrain</h3>
+<p>On a randomly generated (aka <a href="ordeals.html#map-modes">discovered map</a>), terrain is rolled as you go, from the top down: the broad Overland type first, the local terrain of each Operational hex only when the characters zoom in. On a prepared map, draw the Overland types before play and roll or choose local terrain as the characters arrive in the Operational hex, or determine it ahead of time for places where it matters.</p>
+
+<h4 id="generating-overland-terrain">1. Overland Hex: the broad terrain types</h4>
+<p>The first time the characters enter an unexplored Overland hex, roll its general terrain type.</p>
+<ul>
+<li><strong>Keep or change terrain for neighbouring hexes.</strong> Roll 1d6 against the <em>Keep Range</em> as detailed below. If the roll is in the Keep Range, the new hex has the same type as the hex the characters came from. Otherwise roll 2d6 on the table below.</li>
+<li><strong>The Keep Range</strong> starts at 1–4. Each time a new hex retains the same terrain type, the Keep Range drops by one, to 1–3, then 1–2, then 1, and never lower. When a hex's terrain becomes a different type, the Keep Range returns to 1–4. A 2d6 roll that gives the same type still counts as keeping it. Note the current range on the map.</li>
+<li><strong>Forest conditions.</strong> When a new hex is Forest, roll 2d6: on 2–3 it is <a href="#terrain-dead-forest">Dead</a>; on 11–12 it starts with 2 <a href="#terrain-bleak-forest">Taint marks</a> and is Bleak. A Forest hex that retains its type from a Dead or Bleak hex keeps that condition on 1–3 on 1d6 instead.</li>
+</ul>
+<p>Land runs in patches this way: a mountain range or a wood usually spans several hexes, but a change becomes more likely with every hex the same type lasts.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>2d6</th>
+<th>Overland type</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column"><td>2</td><td>Mountains</td></tr>
+<tr class="centered-column"><td>3</td><td>Wetland</td></tr>
+<tr class="centered-column"><td>4</td><td>Hills</td></tr>
+<tr class="centered-column"><td>5–6</td><td>Forest</td></tr>
+<tr class="centered-column"><td>7</td><td>Plains</td></tr>
+<tr class="centered-column"><td>8</td><td>Hills</td></tr>
+<tr class="centered-column"><td>9</td><td>Forest</td></tr>
+<tr class="centered-column"><td>10</td><td>Badlands</td></tr>
+<tr class="centered-column"><td>11</td><td>Wetland</td></tr>
+<tr class="centered-column"><td>12</td><td>Mountains</td></tr>
+</tbody>
+</table></div>
+<p><em>Swap terrain types to suit your setting, such as Coast along a shoreline, Tundra for the far north or Desert for the south.</em></p>
+<strong>Mark only major places of interest.</strong> At this scale, mark only what the whole region would know about: towns and cities, holdfasts, shrines and monasteries, major roads and bridges, and well-known landmarks. Roll for them with <a href="ordeals.html#discovered-map">What is here</a>. Hamlets, farmsteads and lesser sites are only determined when you zoom in to the next map tier below.</p>
+<div class="example-box"><strong>Example:</strong> the party leaves a Forest hex with the Keep Range at 1–4. They roll a 2, so the next hex is Forest too and the range drops to 1–3; its condition roll is 7, so the wood is living. A 3 retains Forest again, and the range drops to 1–2. In the third hex the Keep Range roll is 5, so they roll 2d6 and get 7: Plains. The terrain type has changed, so the Keep Range returns to 1–4.</div>
+
+<h4 id="zooming-in">2. Operational Hex: the local terrain types</h4>
+<p>Roll an Operational hex’s local terrain the first time the characters enter it or when an Ordeal puts a site of interest in it. Roll 1d6 on the <a href="#overland-terrain">Overland terrain table</a>, and mark the result. Roll only the Operational hexes the characters use; the rest stay unrolled.</p>
+<ul>
+<li><strong>Borders blur.</strong> On the edge of an Overland hex, facing a hex of another terrain type, roll 1d6 first: on 1–2, roll on the neighbour’s local terrain table instead.</li>
+<li><strong>Places.</strong> Put a major place marked on the Overland map in the Operational hex that suits it, or the central one. In Plains and Hills with a settlement, Farmland holds hamlets and farmsteads that can be used as part of a <a href="ordeals.html#ordeal-scale">Minor Ordeal</a>.</li>
+<li><strong>Conditions carry down to the lower hex tiers (Exploration, Encounter, and Combat).</strong> A Bleak or Dead Overland hex makes every wooded local terrain inside it Bleak or Dead.</li>
+</ul>
+<div class="example-box"><strong>Example:</strong> the party camps in a Forest hex. The player rolls 1d6 for their Operational hex and gets a 1: a Clearing, so they forage at Average (13) and camp with open ground around them. Next morning they scout east into a neighbouring Operational hex and roll a 6: Dense Forest. The Danger Die there gains +2, and moving through it is ×½.</div>
+
+<h4 id="zooming-further">3. Exploration Hexes and smaller</h4>
+<p>Nothing more is rolled for terrain in these hexes. Describe or roll <a href="#features-and-tactical-ground">features</a> and tactical ground as the scene demands them.</p>
+</section>
+</section>
+
+<section id="getting-lost">
+<h3>Getting Lost</h3>
+<p>Away from roads, it is possible to lose your way. Make a <strong>navigation check</strong> for each Watch of Travel off roads, trails, rivers or a coast that traverses through any Overland terrain type with a BAM! under <a href="#overland-terrain">Navigation check</a>, and for travel in any terrain with any of the following conditions: fog, a downpour, snow, or darkness without light (Average (13) where the type lists No).</p>
+<ul>
+<li><strong>The check.</strong> The character leading the way makes a Wits check (Anima modifier + Wits rank) against the Overland terrain type’s navigation BAM!, applying the weather’s visibility penalties. On Bleak ground the BAM! is set at Challenging (19). Your <a href="skills.html#focus-survival">Survival Focus</a> gives Advantage by its rank: Moderate at Competent, Major at Accomplished, Extreme at Adept. A hired guide in their home region gives Moderate Advantage; a good map or a known landmark in sight gives Minor Advantage.</li>
+<li><strong>On a success</strong>, the party travels to where it meant to go.</li>
+<li><strong>On a failure</strong>, the party is lost, and does not know it. Roll 1d6 to determine where that Watch’s travel takes it: 1–2 the hex to the left of the one intended, 3–4 the hex to the right, 5 back towards where you started, 6 the right hex, but at half the distance.</li>
+<li><strong>On a natural 1</strong>, the party is lost as above and the Forest notices: add 1 to the Danger Die for that Watch.</li>
+<li><strong>Staying lost.</strong> At the start of each subsequent Watch, the character leading the way makes a Wits check, Average (13), using their Survival Focus Advantage, to see if they realise the party is lost. Until this realisation is made, each Watch of travel is rolled as described above instead of as the navigation check.</li>
+<li><strong>Finding the way.</strong> Once the party knows it is lost, make an Explore action (Wits check Average (13)) from high ground or a landmark, and apply any Survival Focus Advantage.</li>
+<li><strong>In Solo and Co-Op play</strong>, you know the characters are lost before the in-game characters do. Play it straight: keep travelling as if on course until a check reveals your true result.</li>
+</ul>
+</section>
+ <section id="Weather"> 
+  <h2 class="optional-rule" title="Not essential in Narrator-led play: see Ways to Play">Weather</h2>
+<p>Roll weather once per 4-hour Watch for the Overland hex you are in. Determine movement in this order:
+Start with the slowest traveller’s trekking speed, multiply it by the
+local terrain’s multiplier, then multiply the result by the weather multiplier.
+Retain fractions until all modifiers are applied. If an effect causes
+time to be lost during the Watch, subtract that time before calculating
+distance; for example, losing 1 hour leaves 3 hours of movement. Round
+Watch distance to the nearest 0.5 km and crossing time to the nearest 5
+minutes. If a weather result lists a special multiplier for the current
+terrain, use that multiplier instead of the weather’s general
+multiplier; <strong>do not apply both</strong>. Visibility limits the maximum range at
+which creatures, landmarks, and ranged targets can be clearly perceived.
+If terrain and weather impose the same kind of visibility or cover
+penalty, use only the worse result. Danger Die modifiers stack to the
+normal maximum of 4 dice.</p>
+<h3>Weather terrain categories:</h3> 
+<p>For weather effects,
+<strong>open terrain</strong> means Roads, Plains, Grassland, Farmland, Clearings, Desert, Tundra,
+and exposed Coast. <strong>Hills</strong> means the Hills type and the Rolling Hills and
+Steep Hills local terrains. <strong>Mountains</strong> means the Mountains type and local terrain.
+<strong>Forest</strong> means the Forest type and Light Forest, Forest, Dense Forest, and Bleak or Dead ground.
+<strong>Swamp</strong> means the Wetland type and Swamp local terrain. Weather is rolled for the Overland hex you are in, so its category comes from the Overland terrain type; the movement rate it modifies is the one from the local terrain (see <a href="#which-terrain-row">How the tiers work together</a>).
+When terrain appears in both a general and a specific weather category, use the more restrictive listed
+multiplier once; never apply both multipliers.</p>
+<div class="example-box"><strong>Combined example:</strong> A heavily loaded traveller has
+Base Movement 6 and treks at 3 km/h. In Forest local terrain, the ×¾ terrain
+multiplier reduces this to 2.25 km/h. Rain applies a further ×¾ weather
+multiplier, producing a final speed of 1.6875 km/h. The traveller covers
+6.75 km during the Watch, rounded to 7 km, and requires about 4 hours 44
+minutes to cross one 8 km Overland hex, rounded to 4 hours 45
+minutes, if every Operational hex on the way is Forest.</div>
+<div class="example-box"><strong>Fog example:</strong> A heavily loaded traveller has Base
+Movement 6 and treks at 3 km/h. In Forest local terrain, the ×¾ terrain
+multiplier reduces this to 2.25 km/h. Fog applies a further ×¾ weather
+multiplier, producing a final speed of 1.6875 km/h. If the Wits check
+succeeds, the traveller moves for the full 4-hour Watch and covers 6.75
+km, rounded to 7 km. If the check fails, 1 hour is lost correcting
+course, leaving 3 hours of movement; the traveller covers 5.0625 km,
+rounded to 5 km. The lost hour reduces movement time but does not apply
+another speed multiplier. If the Fog persists without change, an 8 km
+Overland hex takes about 5 hours 44 minutes to cross after one failed
+navigation check, rounded to 5 hours 45 minutes.</div>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>2d6</th>
+<th>Weather</th>
+<th>Travel and Watch Effect</th>
+<th>Visibility, Foraging, and Danger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td id="weather-downpour">Downpour</td>
+<td>Half the terrain-modified trekking speed. Watch distance and hex
+crossing time are recalculated from that reduced rate. No exposed fire
+or safe rest.</td>
+<td>Visibility limited to Far. Foraging at <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a>. Danger
+Die −1, minimum 1.</td>
+</tr>
+<tr>
+<td>3–4</td>
+<td id="weather-fog">Fog</td>
+<td>Three-quarter terrain pace. If travelling off a road or known trail,
+make a Wits check (Average 13) each Watch or lose 1 hour correcting
+course.</td>
+<td>Visibility limited to Near. Danger Die +1.</td>
+</tr>
+<tr>
+<td>5–8</td>
+<td id="weather-clear">Clear</td>
+<td>No change to terrain pace or Watch distance.</td>
+<td>No additional effect.</td>
+</tr>
+<tr>
+<td>9</td>
+<td id="weather-snow">Snow</td>
+<td>Three-quarter terrain pace; half pace in mountains, tundra, or
+existing snowfields. If the temperature is severe, make a Corpus save at
+the end of the Watch or gain 1 Fatigue.</td>
+<td>Visibility limited to Far. Tracking gains Major Advantage; foraging
+suffers Moderate Disadvantage.</td>
+</tr>
+<tr>
+<td>10–11</td>
+<td id="weather-rain">Rain</td>
+<td>Three-quarter terrain pace on roads, grasslands, hills, forest,
+coast, and ruins; half pace in swamp, marsh, or steep mountains.</td>
+<td>Visibility limited to Far. Foraging suffers Moderate Disadvantage in
+open terrain.</td>
+</tr>
+<tr>
+<td>12</td>
+<td id="weather-high-winds">High Winds</td>
+<td>Three-quarter terrain pace in open terrain; half pace in hills,
+mountains, desert, tundra, or along exposed coasts. No exposed fire or
+safe rest.</td>
+<td>Ranged attacks beyond Near suffer Major Disadvantage. Foraging at
+Moderate Disadvantage. Danger Die −1, minimum 1.</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+
+            <img src="images/CrownedSkullwhite.png" alt="Skull Icon" class="crown-skull">
+
+ </div>
+        </section>
+    </main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+</script>
+    <script src="js/back-to-top.js"></script>
+</body>
+</html>

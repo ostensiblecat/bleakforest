@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Ordeals &amp; the Fated Road</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+    <script src="js/open-details.js" defer></script>
+
+    <style>
+        /* Page-specific additions; everything else comes from CSS/styles.css */
+        .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+        .table-scroll table { margin: 0; }
+        .chapter-title { margin-top: 3em; }
+        main ol li, main ul li { margin-bottom: 0.35em; }
+        main ul ul, main li > ol, main li > ul { margin-top: 0.35em; }
+        main h4 { margin: 1.6em 0 0.3em; }
+        main h4 + p { margin-top: 0.2em; }
+        .fr-diagram { margin: 1.5em 0; overflow-x: auto; }
+        .fr-svg { display: block; width: 100%; max-width: 760px; min-width: 560px; height: auto; color: inherit; }
+    </style>
+</head>
+<body>
+
+    <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Ordeals &amp; the Fated Road</h3>
+        <ul>
+            <li class="nav-subhead">Ordeals</li>
+            <li><a href="#ordeals-overview">Ordeals</a></li>
+            <li><a href="#fragments-preparation-and-omens">Fragments, Preparation, and Omens</a></li>
+            <li><a href="#taint">Taint</a></li>
+            <li><a href="#red-herrings">Red Herrings</a></li>
+            <li><a href="#ordeal-scale">Ordeal Scale</a></li>
+            <li><a href="#ordeal-structure">Ordeal Structure</a></li>
+            <li><a href="#decisive-check">The Decisive Check</a></li>
+            <li><a href="#failure">Failure &amp; Blights</a></li>
+            <li><a href="#setbacks-and-the-ruin-die">Setbacks &amp; the Ruin die</a></li>
+            <li><a href="#party-size">Party Size</a></li>
+            <li><a href="#travel-terrain-and-the-danger-die">Travel, Terrain, &amp; Danger</a></li>
+            <li><a href="#ordeal-to-ordeal">From One Ordeal to the Next</a></li>
+            <li class="nav-subhead">Building Ordeals</li>
+            <li><a href="#ordeal-generator">Ordeal Generator</a></li>
+            <li><a href="#ordeal-taint">Taint (step 4b)</a></li>
+            <li><a href="#example-the-sequence-in-play">Example: An Ordeal in Play</a></li>
+            <li class="nav-subhead">The Fated Road</li>
+            <li><a href="#the-fated-road">Overview</a></li>
+            <li><a href="#the-fated-goal">The Goal: The Unfallen King</a></li>
+            <li><a href="#building-the-road">Building the Road</a></li>
+            <li><a href="#the-road-map">The Road’s Map</a></li>
+            <li><a href="#the-adversary">The Adversary</a></li>
+            <li><a href="#threads-and-the-heart">Threads &amp; the Heart</a></li>
+            <li><a href="#holds">Holds</a></li>
+            <li><a href="#losing-ground">Losing Ground</a></li>
+            <li><a href="#the-reckoning">The Reckoning</a></li>
+            <li><a href="#doom">Doom</a></li>
+            <li><a href="#unfallen-king-ordeals">The Unfallen King’s Ordeals</a></li>
+            <li><a href="#making-your-own-goal">Making Your Own Goal</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html" aria-current="page">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+
+    <!-- MAIN BOOK PAGE -->
+    <main>
+
+        <section id="introduction">
+         <div class="top-title">
+            <div class="crest">
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            <h1>Bleak Forest</h1>
+            <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+        </div>
+        <h2>Campaign Play: Ordeals &amp; the Fated Road</h2>
+        <h2>Created by Johnathan L. Bingham</h2>       
+</div>
+<img src="images/Dwellers in Darkness.jpeg" alt="Dwellers in Darkness" class="coming-soon">
+</section>
+
+<section id="ordeals-overview">
+<h1>Ordeals and the Fated Road</h1>
+<p>Ordeals are the heart of the Bleak Forest Engine. They drive the narrative and allow for advancement and growth, even as they test and torment you. An <strong>Ordeal</strong> is a locale in trouble with a hidden Cause: a village, a city or a whole region. You discover Fragments that reveal a piece of the puzzle that reveals what must be done to overcome the Cause and an Omen starts the Trouble once it manifests. You must resolve the Ordeal's tasks, and make one decisive check against the Cause to settle it. Completing Ordeals changes the world and is how you gain advancement in the form of <a href="Advancement.html#the-nine-degrees">Degrees</a>.</p>
+<p>Ordeals come in three tiers: <a href="#ordeal-minor">Minor</a>, <a href="#ordeal-moderate">Moderate</a> and <a href="#ordeal-major">Major</a>. The tier sets how many tasks an Ordeal has, how hard they are to complete and how much of the map the Ordeal covers (see <a href="#ordeal-structure">Ordeal Structure</a> and <a href="#ordeal-scale">Ordeal Scale</a>). Every Ordeal’s tasks use at least two different attributes, so every character has a way in to resolve the Ordeal.</p>
+<p>This page is comprised of three parts: the rules for running Ordeals; the <a href="#building-ordeals">Ordeal Generator</a> for building your own; and <a href="#the-fated-road">The Fated Road</a>, a complete example campaign that follows one Goal, The Unfallen King, to its Reckoning. Where the rules mention the Goal tables, they mean the <a href="#unfallen-king-ordeals">Goal’s own Ordeals</a>. Wherever they name the Adversary, they mean whoever stands behind the Ordeal’s Cause.</p>
+</section>
+
+<section id="fragments-preparation-and-omens">
+<h2>Section 1. Ordeals: Fragments, Preparation, and Omens</h2>
+<p>The cycle of an Ordeal weaves through the following five steps, which repeat in a loop, one Ordeal after another, until the pattern the Fates have designed is complete:</p>
+<ol class="indent">
+<li><strong>Find Fragments.</strong> Each Fragment is a clue tied to
+one named Ordeal.</li>
+<li><strong>The Ordeal Becomes Prepared.</strong> When you have uncovered the
+required number of Fragments, the Ordeal holds, the Ordeal is now Prepared.</li>
+<li><strong>Receive an Omen.</strong> When an Omen manifests, the world signals that the
+Prepared Ordeal begins, usually establishing when or where it
+starts.</li>
+<li><strong>Resolve the Ordeal.</strong> Work through the Ordeal's tasks and make the decisive check against the Cause.</li>
+<li><strong>Follow the Trail.</strong> As soon as the Ordeal is resolved, the next one is seeded, and a <a href="#the-road-points-on">Trail</a> points the way to it.</li>
+</ol>
+<h3 id="fragment">Fragments</h3>
+<p>A <strong>Fragment</strong> is a piece of evidence tied to one named Ordeal. Record each Fragment against its Ordeal. Fragments never transfer between Ordeals.</p>
+<ul>
+<li><strong>Task Fragment:</strong> reveals one task of an Ordeal: what must be done, and at which site within the Ordeal's footprint.</li>
+<li><strong>Cause Fragment:</strong> found last; it reveals the Ordeal’s hidden Cause. On the Fated Road, the Cause Fragment of a Major Ordeal is also known as a <a href="#threads-and-the-heart">Thread</a>.</li>
+</ul>
+<h3 id="fragment-forms">Fragment forms</h3>
+<p>Every Fragment has a form, and the form determines how it is presented and encountered inside the Ordeal. An Ordeal from the Goal tables (the Fated Road's Ordeals) lists each Fragment’s form; otherwise roll 1d6 for each one on the table below. Each search takes a Watch to complete, and the check is at the Ordeal’s task BAM! unless the table says otherwise. A failed search finds nothing this Watch; try again next Watch.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>1d6</th>
+<th>Form</th>
+<th>Gained by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Relic:</strong> an object from the site</td>
+<td>Explore the site where it lies (Wits), or find it among loot there</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Witness:</strong> a creature that saw something</td>
+<td>Gather stories from the locals in the footprint for a Watch (Guile), or Parley with an encounter that saw it</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Mark:</strong> a sign carved, burned or left behind</td>
+<td>Explore the site where the Fragment was left (Wits, <a href="Bleak-Forest-Core.html#bam-difficult">Difficult 16</a>)</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Rumour:</strong> a story from a traveller or wanderer</td>
+<td>Gather rumours in a settlement or among travellers in the footprint for a Watch (Guile), or a Special Event</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Vision:</strong> a dream during rest</td>
+<td>A dream that comes to you during a Short or Full Rest inside the Ordeal’s footprint, then a Spiritus save at the task BAM!; on a failure the dream does not come this rest</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Echo:</strong> a memory from a past Recursion</td>
+<td>Spending an Echo to recall a death; or, like a Vision, a rest in the footprint and a Spiritus save at the task BAM!, as the memory of a past Recursion surfaces</td>
+</tr>
+</tbody>
+</table></div>
+<p>Fragments can also turn up through Rare Encounters, loot and Lore. Exploring for a Fragment is a Wits check (Difficult 16) unless another rule says otherwise. A Fragment found before its Ordeal is known can be identified with a Lore check (Difficult 16). A Fragment for an Ordeal one tier above the characters’ band can be found and recorded, but that Ordeal cannot begin until all of the other Fragments have been gathered and it is Prepared.</p>
+<h3>Order of discovery.</h3> 
+<p>The Goal tables and the Ordeal Generator list Fragments in the order that makes most sense, but they can occur in any order, with the exception being that the Ordeal’s Cause Fragment is always last. If you reach the Cause Fragment’s location early, you find signs of it but not the Fragment itself. Where an Ordeal’s Fragments lie is explained under <a href="#ordeal-scale">Ordeal Scale</a>, and some of them are false: see <a href="#red-herrings">Red Herrings</a>.</p>
+<h3 id="prepared">Prepared</h3>
+<p>An Ordeal becomes <strong>Prepared</strong> when it holds one true Fragment for each of its tasks, plus its Cause Fragment: 3 for a Minor Ordeal, 4 for a Moderate and 5 for a Major. A Prepared Ordeal does not begin at once. It waits for its Omen to manifest.</p>
+<h3 id="omen">Omens</h3>
+<p>An <strong>Omen</strong> is the sign that a Prepared Ordeal begins: the moment the Trouble breaks into the open. An Ordeal from the Goal tables has its own Omen; or use the Ordeal Generator to roll one. The Omen can come from the Omen timing roll below, a Danger Die Special result, a Sisters’ Omen (which follows the same rules as any other) or a scenario trigger. When the Omen manifests, the Ordeal begins at the time and place the Omen indicates (see <a href="#ordeal-scale">Where the Omen falls</a>).</p>
+<h3>A Sisters’ Omen far from the footprint.</h3> 
+<p>When a Special Event Omen (a Sisters’ Omen, a strong Sisters’ Omen or a Sisters’ Warning) begins an Ordeal while the characters are outside its footprint, they learn of it as a Rumour. The Ordeal has begun, but its Ruin die is not set until the characters enter its footprint: the Sisters warn; they do not start the clock.</p>
+<div class="callout">An Omen for an Ordeal that is not yet Prepared does not begin it. Instead, it reveals the <a href="#fragment-forms">form</a> of the Ordeal’s next missing Fragment.</div>
+<h3 id="omen-timing" class="optional-rule" title="Not essential in Narrator-led play: see Ways to Play">Omen Timing</h3>
+<p>Once an Ordeal is Prepared, roll 1d6 at the end of each day in which the characters spent at least one Watch inside the Ordeal's footprint. On a 6, its Omen manifests. The wait does not add to the roll, and once the Omen has come, no further Omen timing rolls are made for that Ordeal.</p>
+</section>
+
+<section id="taint">
+<h2>Taint</h2>
+<p>Every Ordeal’s Cause leaves a <strong>Taint</strong>: a smell, a sign or a wrongness that marks everything it touches. The Taint is there from the first scene. It shows in the signs of the Ordeal's Trouble, on every Fragment, in the Omen and at the Cause encounter, so you always know when you are on this Ordeal’s trail.</p>
+<p>A Taint never directly identifies the Cause. Each Taint fits three Causes, so it narrows down the hunt, but only the Cause Fragment reveals the actual Cause of the Trouble. The characters know the old signs as well as anyone, so share the “Could mean” column with the players freely.</p>
+<ul>
+<li><strong>Finding the Taint.</strong> Roll it on the d66 Taint table below. If it does not align with the Cause, reroll the second die until it can: half of every row fits, so this rarely takes long. You may choose the row instead, to pick the sense that suits the scene. When you write an Ordeal yourself, choose a Taint whose “Could mean” includes its Cause.</li>
+<li><strong>False Fragments carry the Taint as well.</strong> A Taint proves a Fragment belongs to this Ordeal, not that it is true (see <a href="#red-herrings">Red Herrings</a>).</li>
+<li><strong>A spreading Cause keeps its Taint.</strong> When a Blight spreads the Cause to a new place, the new Ordeal shows the same Taint.</li>
+<li><strong>On the Fated Road,</strong> a Goal’s own Ordeals also carry the Goal’s <a href="#signature-taints">signature Taint</a>, the mark of its Adversary.</li>
+</ul>
+<p id="taint-table">The Taint table is read as a <strong>d66</strong>: roll two d6 and read them in order, not added. The first die picks the row, a sense or a part of daily life; the second picks the Taint in that row. Every row holds exactly three Taints for each Cause.</p>
+<h4 id="taint-smell-and-taste">1. Smell and taste</h4>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>d66</th>
+<th>Taint</th>
+<th>Could mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11</td>
+<td><strong>Rot-sweet:</strong> a smell of rotting fruit and honey</td>
+<td>Fae bargain, Demonic, Abrikoth</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Grave soil:</strong> the smell of wet earth and grave soil indoors</td>
+<td>Greed or fear, Restless dead, Elemental</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>Burning (with no visible fire):</strong> a smell of burnt hair or sulphur with nothing alight</td>
+<td>Greed or fear, Demonic, Elemental</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>A taste of Iron in the mouth:</strong> food and drink that taste of blood or old coin</td>
+<td>Greed or fear, Restless dead, Demonic</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Salt and brine:</strong> the smell of the sea, far from any shore</td>
+<td>Fae bargain, Elemental, Abrikoth</td>
+</tr>
+<tr>
+<td>16</td>
+<td><strong>Cellar damp:</strong> the smell of wet stone and old cellars in sunlit rooms</td>
+<td>Fae bargain, Restless dead, Abrikoth</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="taint-sound">2. Sound</h4>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>d66</th>
+<th>Taint</th>
+<th>Could mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21</td>
+<td><strong>Barking dogs:</strong> dogs that will not stop barking after dark</td>
+<td>Greed or fear, Restless dead, Demonic</td>
+</tr>
+<tr>
+<td>22</td>
+<td><strong>Bells unrung:</strong> bells that ring on their own accord, at no discernible hour</td>
+<td>Fae bargain, Restless dead, Abrikoth</td>
+</tr>
+<tr>
+<td>23</td>
+<td><strong>Phantom Music (no musician):</strong> a pipe or a song emanates from somewhere but there is no one present playing or singing</td>
+<td>Fae bargain, Demonic, Abrikoth</td>
+</tr>
+<tr>
+<td>24</td>
+<td><strong>Knocking:</strong> loud knocking in the walls and under the floors</td>
+<td>Greed or fear, Restless dead, Elemental</td>
+</tr>
+<tr>
+<td>25</td>
+<td><strong>Dusk silence:</strong> birds and insects falling eerily still at dusk</td>
+<td>Demonic, Elemental, Abrikoth</td>
+</tr>
+<tr>
+<td>26</td>
+<td><strong>Banging doors:</strong> doors that bang and slam in still air, and locks heard turning at night</td>
+<td>Greed or fear, Fae bargain, Elemental</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="taint-beasts-and-growing-things">3. Beasts and growing things</h4>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>d66</th>
+<th>Taint</th>
+<th>Could mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>31</td>
+<td><strong>Crows:</strong> throngs of crows gathering while the songbirds fall silent</td>
+<td>Restless dead, Demonic, Abrikoth</td>
+</tr>
+<tr>
+<td>32</td>
+<td><strong>Rings:</strong> sudden appearance of rings of mushrooms or stones</td>
+<td>Fae bargain, Restless dead, Elemental</td>
+</tr>
+<tr>
+<td>33</td>
+<td><strong>Turned beasts:</strong> livestock becoming ill, or turning on their keepers</td>
+<td>Greed or fear, Demonic, Abrikoth</td>
+</tr>
+<tr>
+<td>34</td>
+<td><strong>Out of season:</strong> flowers in frost, and crops ripening overnight</td>
+<td>Fae bargain, Elemental, Abrikoth</td>
+</tr>
+<tr>
+<td>35</td>
+<td><strong>Vermin:</strong> rats fleeing the location, or swarming its grain stores</td>
+<td>Greed or fear, Restless dead, Elemental</td>
+</tr>
+<tr>
+<td>36</td>
+<td><strong>Doorstep gifts:</strong> posies, dead birds or small bones left on doorsteps</td>
+<td>Greed or fear, Fae bargain, Demonic</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="taint-water-weather-and-light">4. Water, weather and light</h4>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>d66</th>
+<th>Taint</th>
+<th>Could mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>41</td>
+<td><strong>Water gone wrong:</strong> brackish wells and streams running red</td>
+<td>Greed or fear, Demonic, Elemental</td>
+</tr>
+<tr>
+<td>42</td>
+<td><strong>Cold spots:</strong> cold spots, and breath fogging indoors</td>
+<td>Restless dead, Elemental, Abrikoth</td>
+</tr>
+<tr>
+<td>43</td>
+<td><strong>The hour mist:</strong> a mist that rises at the same hour every day</td>
+<td>Fae bargain, Restless dead, Abrikoth</td>
+</tr>
+<tr>
+<td>44</td>
+<td><strong>Ash on the sills:</strong> soot and fine ash settling on surfaces, though no chimney smokes</td>
+<td>Greed or fear, Demonic, Elemental</td>
+</tr>
+<tr>
+<td>45</td>
+<td><strong>Field lights:</strong> lights moving in the fields or the marsh at night</td>
+<td>Greed or fear, Fae bargain, Restless dead</td>
+</tr>
+<tr>
+<td>46</td>
+<td><strong>Wrong reflections:</strong> still water and mirrors that show another sky than the one overhead</td>
+<td>Fae bargain, Demonic, Abrikoth</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="taint-hearth-and-household">5. Hearth and household</h4>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>d66</th>
+<th>Taint</th>
+<th>Could mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>51</td>
+<td><strong>Soured milk:</strong> milk soured and bread mouldered overnight</td>
+<td>Fae bargain, Demonic, Abrikoth</td>
+</tr>
+<tr>
+<td>52</td>
+<td><strong>Rust:</strong> nails, hinges and blades rusting overnight</td>
+<td>Fae bargain, Elemental, Abrikoth</td>
+</tr>
+<tr>
+<td>53</td>
+<td><strong>Misplaced coin:</strong> coin where it should not be: in wells, on graves, in cradles</td>
+<td>Greed or fear, Restless dead, Abrikoth</td>
+</tr>
+<tr>
+<td>54</td>
+<td><strong>Charms and salt:</strong> charms nailed over doors, and salt on every threshold</td>
+<td>Greed or fear, Fae bargain, Demonic</td>
+</tr>
+<tr>
+<td>55</td>
+<td><strong>Spoilt flame:</strong> candles burning blue, and fires that will not catch</td>
+<td>Restless dead, Demonic, Elemental</td>
+</tr>
+<tr>
+<td>56</td>
+<td><strong>Things moved:</strong> chairs turned to the wall, crockery cracked, doors found open in the morning</td>
+<td>Greed or fear, Restless dead, Elemental</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="taint-people">6. People</h4>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>d66</th>
+<th>Taint</th>
+<th>Could mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>61</td>
+<td><strong>Lost time:</strong> hours no one remembers, candles burnt too far, meals gone cold</td>
+<td>Fae bargain, Restless dead, Abrikoth</td>
+</tr>
+<tr>
+<td>62</td>
+<td><strong>Shared dreams:</strong> the whole village dreaming one dream, and sleepwalkers by night</td>
+<td>Fae bargain, Demonic, Abrikoth</td>
+</tr>
+<tr>
+<td>63</td>
+<td><strong>Turned earth:</strong> fresh-dug earth where no one admits to digging</td>
+<td>Greed or fear, Restless dead, Elemental</td>
+</tr>
+<tr>
+<td>64</td>
+<td><strong>The long way round:</strong> a place everyone walks around, and no one will say why</td>
+<td>Greed or fear, Demonic, Elemental</td>
+</tr>
+<tr>
+<td>65</td>
+<td><strong>Untaught rhymes:</strong> children singing a morbid rhyme no one taught them</td>
+<td>Fae bargain, Restless dead, Demonic</td>
+</tr>
+<tr>
+<td>66</td>
+<td><strong>Grey sickness:</strong> grey skin and aching joints with no fever, worst near one location</td>
+<td>Greed or fear, Elemental, Abrikoth</td>
+</tr>
+</tbody>
+</table></div>
+
+<p>Outside <em>Hail Three Wyrd Sisters</em> there is no Abrikoth’s hand, so some Taints point to only two Causes.</p>
+<h3 id="deepening-taint" class="optional-rule" title="Optional rule">Deepening Taint</h3>
+<p>For a Major Ordeal, its Omen brings a second Taint, found in the same way but from a different row on the table. From then on, the Ordeal shows both Taints. Two Taints together usually leave one or two Causes, so the hunt sharpens just as the Trouble breaks into the open.</p>
+</section>
+
+<section id="red-herrings">
+<h2>Red Herrings</h2>
+<p>The Adversary does not want to be found, so every Ordeal hides false clues among the true ones. Seed 1 False Fragment for a Minor Ordeal, 2 for a Moderate and 3 for a Major, in the same way as real Fragments. A False Fragment looks exactly like a true one and points to a false task or a false Cause.</p>
+<ul>
+<li><strong>False Fragments never count towards the Ordeal being Prepared.</strong> If the party thinks an Ordeal is Prepared but holds a False Fragment, the next Omen does not begin it. It reveals the form of the missing true Fragment instead, as normal. That is the tell.</li>
+<li><strong>Testing a Fragment.</strong> Any character may test a Fragment they hold with a Lore or Wits check at the Ordeal’s task <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a>, or by spending 1 <a href="doom-and-boon.html#boon-points">Boon Point</a>. On a success, the Narrator says whether it is true. Exposing a False Fragment grants <strong>Insight</strong>: <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Advantage</a> on that Ordeal’s decisive check. Insight from several red herrings does not add up.</li>
+<li><strong>Acting on a False Fragment.</strong> The false task can be attempted like any other, with its encounters and its time. Completing it grants no Advantage. When it is done, the deception comes out, and a Setback strikes.</li>
+<li><strong>False Fragments carry the Taint.</strong> A False Fragment shows the Ordeal’s <a href="#taint">Taint</a> like any true one, so the Taint never exposes a lie on its own. Its tell is that it carries the Taint too neatly, or in the wrong place: frost on a relic in a warm room, grave soil on a witness who never left the village. Describe the tell lightly when the Fragment is found. Sharp players may catch it before they test.</li>
+</ul>
+<div class="table-scroll" id="red-herring-table"><table>
+
+<thead>
+<tr>
+<th>1d6</th>
+<th>Red herring</th>
+<th>Exposed by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Scapegoat:</strong> an innocent person or family is framed for the Trouble.</td>
+<td>Anima: their story holds up, and someone wanted them blamed.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Lesser monster:</strong> a real beast is blamed for the Adversary’s work. Killing it changes nothing.</td>
+<td>Wits: its tracks, its kills or its hunting grounds do not match.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Planted relic:</strong> an object left by the Adversary’s servants.</td>
+<td>Lore: it is too new, too clean, or from the wrong place.</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Lying witness:</strong> paid, frightened or under a charm.</td>
+<td>Anima: they contradict themselves, or someone else saw them paid.</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>False vision:</strong> a dream the Adversary sends.</td>
+<td>Spiritus: it is too clear, and it asks something of you.</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Old sin:</strong> a real crime in the place’s past, unrelated to this Trouble, that the place wants buried.</td>
+<td>Lore or Anima: it happened, but long before the Trouble began.</td>
+</tr>
+</tbody>
+</table></div>
+<p>On the Fated Road, each Adversary also has a favourite lie, which it tells in every Ordeal of its Goal. Use it as one of a Moderate or Major Ordeal’s False Fragments (see <a href="#favourite-lies">The Adversary’s favourite lie</a>).</p>
+</section>
+
+<section id="ordeal-scale">
+<h2>Ordeal Scale</h2>
+<p>An Ordeal’s tier sets how much of the map its footprint covers.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Tier</th>
+<th>Scale</th>
+<th>Footprint on the map</th>
+<th>Sites</th>
+<th>Typical length</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td id="ordeal-minor">Minor</td>
+<td>A village, hamlet, holdfast, shrine or crossing</td>
+<td>One Exploration hex (500 m) and the Operational hex (2 km) around it</td>
+<td>1</td>
+<td>1 to 3 days</td>
+</tr>
+<tr>
+<td id="ordeal-moderate">Moderate</td>
+<td>A town or city, or a district of several sites</td>
+<td>One Overland hex (8 km), or 2 to 4 joined Operational hexes</td>
+<td>2 to 3</td>
+<td>3 to 7 days</td>
+</tr>
+<tr>
+<td id="ordeal-major">Major</td>
+<td>A region: a valley, a march, a river’s length, a forest</td>
+<td>3 to 5 joined Overland hexes (24 to 40 km across), linked by a road, river or ridge</td>
+<td>4, one per task</td>
+<td>1 to 3 weeks</td>
+</tr>
+<tr>
+<td id="ordeal-reckoning"><a href="#the-reckoning">Reckoning</a></td>
+<td>The heart of the Fated Goal, and every place it touches</td>
+<td>The Adversary’s seat, plus every site of the Goal’s Major Ordeals</td>
+<td>5 or more</td>
+<td>As long as it takes</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Sites.</h3> <p>A site is where a task is performed: a mill, a gaol, a barrow, a bridge. In a Moderate Ordeal, give each site its own Operational hex. In a Major Ordeal, put each task’s site in a different Overland hex, so the characters must travel between them, and the Danger Die is checked between sites as normal.</p>
+<h3>Where Fragments lie.</h3> <p>Every Fragment of an Ordeal is found inside its footprint. In a Moderate or Major Ordeal, each task’s Fragment lies at that task’s site or on the way to it. The Cause Fragment lies where the wrongness is strongest.</p>
+<h3>Where the Omen falls.</h3> <p>The Omen of a Minor Ordeal happens in the Ordeal’s footprint. The Omen of a Moderate Ordeal is seen in any settlement in its Overland hex. The Omen of a Major Ordeal is felt across the whole region. If the characters are outside the footprint when the Omen arrives, they hear of it as a Rumour. The Ordeal has still begun: set its Ruin die to 6 when the Rumour reaches them. It falls at its usual times whether or not they come, and the tasks wait for them in the footprint.</p>
+<h3>Choosing the place.</h3> <p>An Ordeal from the Goal tables describes its locale or place, and the <a href="#ordeal-place">Ordeal Generator</a> rolls one. Use the nearest unused site that fits, inside the band’s ring (see <a href="#the-road-map">The road’s map</a>), and rename it if you wish; if there is none, take the next nearest. For a Moderate Ordeal the place is where the Trouble centres in its town or district; for a Major Ordeal it is the region’s first site, in country the characters have not yet crossed.</p>
+</section>
+
+<section id="ordeal-structure">
+<h2>Ordeal Structure</h2>
+<p>An Ordeal is a chain of tasks, each guarded by encounters, ending in one decisive check against its Cause. Bigger Ordeals have more tasks, more encounters in each task, and stronger creatures.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>Tier</th>
+<th>Tasks</th>
+<th>Task BAM!</th>
+<th>Encounters per task</th>
+<th>Cause encounter</th>
+<th>Encounters in all</th>
+<th>Creatures</th>
+<th>Decisive BAM!</th>
+<th>Fragments</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>Minor</td>
+<td>2</td>
+<td><a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></td>
+<td>1</td>
+<td>None</td>
+<td>About 2 to 3</td>
+<td>Common table, Might 0</td>
+<td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td>
+<td>3</td>
+</tr>
+<tr class="centered-column">
+<td>Moderate</td>
+<td>3</td>
+<td><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td>
+<td>2</td>
+<td>1</td>
+<td>About 7</td>
+<td>Uncommon table, up to Tier I</td>
+<td><a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></td>
+<td>4</td>
+</tr>
+<tr class="centered-column">
+<td>Major</td>
+<td>4</td>
+<td><a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></td>
+<td>3</td>
+<td>1</td>
+<td>About 13</td>
+<td>Rare table, up to Tier II</td>
+<td><a href="Bleak-Forest-Core.html#bam-formidable">Formidable (22)</a></td>
+<td>5</td>
+</tr>
+<tr class="centered-column">
+<td><a href="#the-reckoning">Reckoning</a></td>
+<td>5, plus 1 per Hold</td>
+<td><a href="Bleak-Forest-Core.html#bam-formidable">Formidable (22)</a></td>
+<td>3</td>
+<td>1, the Adversary</td>
+<td>16 or more</td>
+<td>The Adversary, Tier III</td>
+<td><a href="Bleak-Forest-Core.html#bam-inconceivable">Inconceivable (25)</a></td>
+<td>5 Threads and the Heart</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout">The number of Tasks and Encounters are for a party of 3 or 4; <a href="#party-size">Party Size</a> scales them for 1 to 6 characters. The Reckoning is the last Ordeal of the Fated Road; its own rules are under <a href="#the-reckoning">The Reckoning</a>. The totals count only the encounters inside tasks and at the Cause. Travel between sites, foraging and Fragment hunting add their own Danger Die encounters as normal.</div>
+<h3 id="tasks">Tasks</h3>
+<p>Each task has an attribute, a site and a check. The Goal tables, or the Ordeal Generator’s <a href="#ordeal-tasks">Tasks</a> step, give every task’s attribute and what it asks. A task’s check uses the attribute named and whichever skill fits the approach the player describes.</p>
+<h3 id="encounters-within-a-task">Encounters within a task</h3>
+<p>Before the task check, play out its encounters. An Ordeal from the Goal tables names its task encounters; when you need more, or want variety, roll 1d6 on the table below. Each encounter is a full scene, resolved with the normal encounter, combat and skill rules.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>1d6</th>
+<th>Encounter</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–2</td>
+<td>Adversary</td>
+<td>A creature or band of the Ordeal’s tier stands in the way. Fight, parley, hide, flee or trick it.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Hazard</td>
+<td>The site itself is dangerous: a collapse, a flood, a fire, a fall. One check at the task’s <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> by the character who faces it; on a failure, they take the harm the encounter names, or 1d6 damage if it names none (1d6+1 in a Major Ordeal or the Reckoning).</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Witness</td>
+<td>Someone knows something. Parley at the task’s BAM!; on a success they give a Fragment for another Ordeal or tell you the Cause’s weakness, which gives Minor Advantage on the decisive check (once per Ordeal, however many tell you).</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Temptation</td>
+<td>An easier way, at a price: Corruption, a broken oath, a life traded. Accepting it counts the encounter as resolved in your favour, earns 1 Boon and calls for a Doom save. Refusing it costs nothing, and it counts as neither won nor lost.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Signature</td>
+<td>On the Fated Road, an encounter from the Goal’s own <a href="#signature-encounters">signature table</a>. Off the road, roll again.</td>
+</tr>
+</tbody>
+</table></div>
+<p>When the task’s encounters are done:</p>
+<ul>
+<li><strong>All resolved in your favour</strong> (won, avoided, talked down or survived without retreat): the task's main check gains <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a>.</li>
+<li><strong>Mixed:</strong> no change (no advantage or disadvantage for the main task).</li>
+<li><strong>All lost or fled:</strong> the task’s main check is at Moderate Disadvantage.</li>
+</ul>
+<h3 id="decisive-check">The decisive check</h3>
+<p>When every task has been attempted, the characters confront the Cause of the Ordeal. In a Moderate or Major Ordeal, play the Cause encounter first. Then one character, the Lead, makes the decisive check against the Ordeal’s Decisive BAM!, using the attribute and skill that best fits how they face the Cause. The others can Support it (see <a href="#roles-in-a-task">Party Size</a>), and their earlier successes provide the Advantage from completed tasks.</p>
+<p><strong>The Cause encounter</strong> is meant to be overcome, not necessarily killed: fight it, outwit it, bind it, bargain it down or slip past it, as you choose. Overcoming it, by beating it or by winning its encounter any other way without retreat, gives Moderate Advantage on the decisive check. Slipping past it counts as avoiding it, and avoiding it gives nothing: no Advantage, and no Setback. Being driven off or fleeing it is a Setback, and the decisive check is still made.</p>
+<ul>
+<li>Each completed task grants Moderate Advantage on the decisive check.</li>
+<li>The Advantage from completed tasks stacks, but the cap below holds it to three steps (Extreme). Without a cap, a Major Ordeal’s four tasks would drop Formidable (22) all the way to <a href="Bleak-Forest-Core.html#bam-easy">Easy (10)</a>.</li>
+<li>On the decisive check, the Lead’s <a href="skills.html#skill-focus">Focus</a> Advantage and the Advantage from completed tasks count as the same kind, so they don’t stack: use whichever is higher. Overcoming the Cause, Insight, the Cause’s weakness and Supports each add as their own kind.</li>
+<li id="ordeal-advantage-cap"><strong>No more than three steps in all.</strong> On any task check, Support or decisive check in an Ordeal, all its Advantages together can move the BAM! at most three steps easier (Extreme), whatever their sources: a Focus at Adept, completed tasks, the Cause overcome and Supports all count towards the same three steps. Minor Advantages still add to the roll. So a Major Ordeal’s decisive check can fall from Formidable (22) to Average (13), never to Easy (10), and the Reckoning’s from Inconceivable (25) to Difficult (16). Disadvantage still offsets Advantage before the cap is applied.</li>
+<li>Each failed task leaves its complication in play. Its encounter, hazard or harm is still waiting at the decisive check, and the Narrator may apply Minor Disadvantage for each one.</li>
+</ul>
+<h3 id="success">Success</h3>
+<p>The Trouble is resolved and the place changes for good. Every character who was the Lead or a Second in a task counts the Ordeal towards their <a href="Advancement.html#the-nine-degrees">Degrees</a> and <a href="doom-and-boon.html#restoring-doom">restores Doom</a>: +1 for a Minor or Moderate Ordeal, +2 for a Major. An Ordeal from the Goal tables says what its success brings to the place.</p>
+<h3 id="near-miss">Near miss: success at a cost</h3>
+<p>If the decisive check fails by 1 or 2, and the die did not show a <a href="Bleak-Forest-Core.html#activity-check">natural 1</a>, the Ordeal succeeds at a cost. The Trouble is resolved, every character who took a role counts the Ordeal towards their Degrees, and on the Fated Road a Major Ordeal’s Cause Fragment still becomes a <a href="#threads-and-the-heart">Thread</a>. But the Adversary takes its due:</p>
+<ul>
+<li>on the Fated Road, the Goal’s Adversary gains a <a href="#holds">Hold</a>; and</li>
+<li>no Doom is restored.</li>
+</ul>
+<p>Spend Boon on the roll first if you mean to: a near miss is judged on the final result. In a general Ordeal off the Fated Road, where there is no Adversary to gain a Hold, the place’s Danger Die rises by 1 permanently instead. The Reckoning’s near miss is harsher: see <a href="#reckoning-near-miss">The Last Refuge</a>.</p>
+<h3 id="failure">Failure</h3>
+<p>An Ordeal <strong>fails</strong> when its decisive check fails by 3 or more, or rolls a <a href="Bleak-Forest-Core.html#activity-check">natural 1</a> whatever the total, or when <a href="#time-runs-out">time runs out</a>. When an Ordeal fails:</p>
+<ul>
+<li>it does not count towards anyone’s <a href="Advancement.html#the-nine-degrees">Degrees</a> and restores no Doom;</li>
+<li>every character who took a role loses 1 <a href="doom-and-boon.html#doom">Doom</a>, with no save;</li>
+<li>roll its <a href="#failure-and-blights">Blight</a>, unless the Ruin die already gave one; and</li>
+<li>on the Fated Road, the Adversary gains a <a href="#holds">Hold</a>, and a failed Goal Major Ordeal’s Cause Fragment does not become a <a href="#threads-and-the-heart">Thread</a>.</li>
+</ul>
+<div class="callout"><strong>If the Trouble is not resolved:</strong> the Ordeal is not played again. The place endures the Trouble, and the Adversary’s Hold on it, until the Hold is broken (see <a href="#breaking-a-hold">Breaking a Hold</a> and <a href="#recovering-a-thread">Recovering a Thread</a>). The Reckoning has its own <a href="#the-reckoning">failure</a>.</div>
+<h3 id="failure-and-blights">Blights</h3>
+<p>A <strong>Blight</strong> is the lasting harm an Ordeal does to its place when it is lost or overrun. Roll one, once per Ordeal at most, when the Ordeal fails or its <a href="#setbacks-and-the-ruin-die">Ruin die</a> reaches 0, whichever comes first. Roll 1d6 on the table below. Whatever the roll, every Overland hex in the footprint also gains a <a href="Terrain.html#terrain-bleak-forest">Taint mark</a>.</p>
+<div class="table-scroll" id="blight-table"><table>
+
+<thead>
+<tr>
+<th>1d6</th>
+<th>Blight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–2</td>
+<td>The place is lost. Its Danger Die rises by 1 for good.</td>
+</tr>
+<tr>
+<td>3–4</td>
+<td>The Cause spreads to a neighbouring place as a new Ordeal one tier higher. A Major Ordeal spreads as a Major Ordeal with one more task, to a maximum of 5 tasks; a 5-task Major Ordeal cannot spread, so on a 3–4 its place is lost instead (as on 1–2). The spread Ordeal is seeded at once and counts as a general Ordeal of its tier. If it has not been played by the time the characters complete their next Ordeal of that tier, on the Fated Road the Adversary gains a Hold there; off the road its place is lost.</td>
+</tr>
+<tr>
+<td>5–6</td>
+<td>The place’s people, or its faction, become Hostile to you.</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+
+<section id="setbacks-and-the-ruin-die">
+<h2>Setbacks and the Ruin die</h2>
+<p>Once an Ordeal’s Omen arrives, the Trouble gets worse until it is stopped. The Ruin die tracks how long the characters have to resolve the Trouble; Setbacks are what goes wrong along the way.</p>
+<h3 id="the-ruin-die">The Ruin die</h3>
+<p>When the Omen manifests, set a d6 to 6. This is the Ruin die. Lower it by 1:</p>
+<ul>
+<li>at the end of each day of a Minor Ordeal, every 2 days of a Moderate Ordeal, or every 4 days of a Major Ordeal or the Reckoning; and</li>
+<li>each time a Setback strikes.</li>
+</ul>
+<div class="callout">A task check that <a href="Bleak-Forest-Core.html#succeed-with-style">succeeds with style</a> (beating its <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> by 6 or more) raises the Ruin die by 1, to a maximum of 6 (but not at <a href="#the-reckoning">the Reckoning</a>).</div>
+<p><strong>At 0, the Trouble peaks.</strong> Roll on the Blight table now: the place suffers it whatever happens next. The decisive check can still be made, at <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a>. Success still ends the Trouble and counts towards Degrees, but restores no Doom. If a success with style lifts the Ruin die off 0, the Blight already rolled stands and the Moderate Disadvantage lifts; the Ordeal fails only if the die would drop below 0 again.</p>
+<p id="time-runs-out"><strong>When time runs out.</strong> If the decisive check has not been made by the next time the Ruin die would drop, the Ordeal <a href="#failure">fails</a>. The Blight already rolled stands; no second one is rolled.</p>
+<p id="time-outside-ordeals"><strong>Time between Ordeals is free.</strong> Travel, exploration, foraging, training and rest between Ordeals cost no Ruin. Once an Ordeal’s Omen has manifested, though, it cannot be paused: its Ruin die keeps falling wherever the characters are, even if they were outside the Ordeal’s footprint when it began (see <a href="#ordeal-scale">Where the Omen falls</a>).</p>
+<h3 id="setbacks">Setbacks</h3>
+<p>A Setback strikes when:</p>
+<ul>
+<li>a task check fails;</li>
+<li>any task, Support or decisive check rolls a <a href="Bleak-Forest-Core.html#checks-and-saves">natural 1</a>;</li>
+<li>the party loses or flees an encounter inside a task; or</li>
+<li>the Wyrd die calls for one. Before the Omen there is no Ruin die to lower: the Setback’s effect still happens, and the Ruin die starts at 5 instead of 6 when the Omen comes (never lower than 4 from this).</li>
+</ul>
+<p>Each Setback lowers the Ruin die by 1. Then roll 1d6.</p>
+<div class="table-scroll" id="setback-table"><table>
+
+<thead>
+<tr>
+<th>1d6</th>
+<th>Setback</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Delay</td>
+<td>Lose 1 Watch: the road floods, the witness hides, the door is barred.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Losses</td>
+<td>Lose 1d3 uses of food, water or torches, or 1 Durability from one item.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Hunted</td>
+<td>The Adversary knows you are here. Add one Adversary encounter to your next task.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Turned</td>
+<td>The place’s people turn Wary. Anima tasks are at Minor Disadvantage until a task succeeds.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Wounded</td>
+<td>The character with the lowest Vitality takes a Minor Condition of the Narrator’s choice.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>The Adversary’s gaze</td>
+<td>Every character in the footprint makes a <a href="doom-and-boon.html#doom-save">Doom save</a>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A character may spend 1 <a href="doom-and-boon.html#boon-points">Boon Point</a> to cancel a Setback as it is rolled. The Ruin die still drops.</p>
+</section>
+
+<section id="party-size">
+<h2>Party Size</h2>
+<p>An Ordeal works for 1 to 6 characters. The number of tasks and Fragments never changes, so every Ordeal works as written, whether it comes from the Goal tables or the generator. What scales is who takes part in each task, how many encounters each task holds, and how many enemies each encounter brings. Every character must take a role in at least one task, or the Ordeal does not count for them.</p>
+<h3 id="roles-in-a-task">Roles in a task</h3>
+<p>Every task has one <strong>Lead</strong> and any number of <strong>Seconds</strong>.</p>
+<ul>
+<li id="lead"><strong>Lead:</strong> makes the task check. One per task.</li>
+<li id="second"><strong>Second:</strong> takes part in one of two ways:
+<ul>
+<li><strong>Face an encounter.</strong> The Second is the one who carries one of the task’s encounters: makes its key roll, takes point in the fight, or does the talking. Others may join in as normal.</li>
+<li><strong>Support the check.</strong> The Second describes how they help and makes a check with any attribute and skill that fits, at the task’s <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a>. One successful Support gives the Lead <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Advantage</a>; two or more give Moderate Advantage. That is the most Supports can give. A <a href="Bleak-Forest-Core.html#checks-and-saves">natural 1</a> on a Support check is a Skill Mishap for the supporter (a Magical Misfire for a Spiritus check).</li>
+</ul></li>
+</ul>
+<div class="callout">A character can take a role in several tasks. To count the Ordeal towards <a href="Advancement.html#the-nine-degrees">Degrees</a>, each character must be the Lead or a Second in at least one task. The decisive check works the same way: one Lead, and Seconds who can Support it.</div>
+<h3 id="encounters-by-party-size" class="optional-rule" title="Not essential in Narrator-led play: see Ways to Play">Encounters by party size</h3>
+<p>The encounter numbers in Ordeal Structure are for a party of 3 or 4. Use this table for other sizes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Characters</th>
+<th>Minor</th>
+<th>Moderate</th>
+<th>Major</th>
+<th>Reckoning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1</td>
+<td>1 per task</td>
+<td>1 per task</td>
+<td>2 per task</td>
+<td>2 per task</td>
+</tr>
+<tr class="centered-column">
+<td>2</td>
+<td>1 per task</td>
+<td>2 per task</td>
+<td>2 per task</td>
+<td>3 per task</td>
+</tr>
+<tr class="centered-column">
+<td>3–4</td>
+<td>1 per task</td>
+<td>2 per task</td>
+<td>3 per task</td>
+<td>3 per task</td>
+</tr>
+<tr class="centered-column">
+<td>5–6</td>
+<td>2 per task</td>
+<td>3 per task</td>
+<td>4 per task</td>
+<td>4 per task</td>
+</tr>
+</tbody>
+</table></div>
+<p>When the table adds encounters, roll them on the encounter table in Ordeal Structure, or, on the Fated Road, use the Goal’s signature encounters.</p>
+<h3 id="enemies-by-party-size" class="optional-rule" title="Not essential in Narrator-led play: see Ways to Play">Enemies by party size</h3>
+<p>The Number listed for a creature in the Creature Compendium is for a party of 3 or 4.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Characters</th>
+<th>Number appearing</th>
+<th>Cause encounter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Half, rounded up</td>
+<td>The Cause alone, without its guards</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Half, rounded up</td>
+<td>The Cause and one guard</td>
+</tr>
+<tr>
+<td>3–4</td>
+<td>As listed</td>
+<td>As written</td>
+</tr>
+<tr>
+<td>5–6</td>
+<td>Half again, rounded up</td>
+<td>As written, plus one more creature of the Ordeal’s tier</td>
+</tr>
+</tbody>
+</table></div>
+<p>Never scale a single named creature (a champion, a lieutenant, the Adversary) up or down. Scale the creatures around it instead.</p>
+<h3>How it plays at each size</h3>
+<ul>
+<li><strong>1 character:</strong> they Lead every task, with fewer encounters and enemies, and their Companions can Support (see below). A solo Major Ordeal is 8 encounters and the Cause.</li>
+<li><strong>2 characters:</strong> they share the tasks, Leading some and Supporting others.</li>
+<li><strong>3 or 4 characters:</strong> the standard. In a Minor Ordeal at least one character will only be a Second: give them an encounter to carry.</li>
+<li><strong>5 or 6 characters:</strong> more encounters, so everyone carries something; a Second with no encounter Supports the check. A party of 6 in a Minor Ordeal has 2 Leads and 4 encounters to carry, one role each.</li>
+</ul>
+<h3 id="companions-as-seconds">Companions as Seconds</h3>
+<p>A character’s Companions, their <a href="skills.html#focus-devoted-follower">Devoted Followers</a> and <a href="skills.html#focus-soul-bound">Soul Bound</a> animals, can Support a task’s check. A Companion makes the check at the task’s BAM!, adding <strong>+2</strong>, <strong>+4</strong> or <strong>+6</strong> for the Focus that granted it at Competent, Accomplished or Adept; the Narrator may allow a hireling or other ally at +2. A natural 1 is a <a href="mishaps-misfires.html#skill-mishap">Skill Mishap</a> for the Companion. A Companion cannot Lead, and never counts an Ordeal towards Degrees. To keep the characters at the centre:</p>
+<ul>
+<li><strong>A Companion’s success gives only Minor Advantage,</strong> and the Support cap still applies: Moderate Advantage needs at least two successful Supports from characters.</li>
+<li><strong>One Companion per player in each task.</strong></li>
+<li><strong>In a party, characters carry the encounters.</strong> A solo character’s Companions may each Support a task, and one may carry one encounter in each Ordeal in the character’s place.</li>
+</ul>
+<div class="example-box"><strong>Companions and the Adversary (Narrator options).</strong> A Companion who stands in an Ordeal is part of it, and the Adversary knows it. These are options for the Narrator, or results for a solo player to apply on a <a href="#setbacks-and-the-ruin-die">Setback</a> or a Wyrd die:
+<ul>
+<li><strong>The Setback falls on the Companion.</strong> When a task a Companion Supported fails, its Setback may strike the Companion instead: wounded, captured, lost or scattered. The Ruin die still drops.</li>
+<li><strong>The lie takes root.</strong> Companions are the first to believe the Goal’s <a href="#favourite-lies">favourite lie</a>, and the easiest mark for a Temptation encounter. A Companion who believes it may bring the party a <a href="#red-herrings">False Fragment</a> in good faith.</li>
+<li><strong>A Companion becomes a Hold.</strong> When the Adversary gains a Hold, it may be <a href="#hold-one-of-yours">One of yours taken</a>: a Companion turned, corrupted or captured. Breaking that Hold means facing them.</li>
+<li><strong>Faith falters.</strong> While a character’s <a href="doom-and-boon.html#doom-states">Doom</a> is Failing (1–2), their Companions make Support checks at Minor Disadvantage.</li>
+<li><strong>The price of the Reckoning.</strong> One of the Reckoning’s tasks may demand a sacrifice. A Companion who has walked the road since the Minor band gives it weight.</li>
+</ul></div>
+<h3 id="characters-who-miss-an-ordeal">Characters who miss an Ordeal</h3>
+<p>A character who was absent, or who took no role, does not count the Ordeal. To keep a party together, the Narrator may allow catching up: an absent character’s next completed Ordeal counts as two Ordeals of their band. Catching up can never raise a character more than one Degree from one Ordeal, never above the party’s highest Degree, and never through a gate.</p>
+</section>
+
+<section id="travel-terrain-and-the-danger-die">
+<h2>Travel, Terrain and the Danger Die</h2>
+<p>Ordeals happen on the map, so every travel rule still applies inside an Ordeal’s footprint, and the Trouble makes the land worse. Getting from one site to the next is travel. Terrain and weather slow you down and make tasks harder, and the Danger Die keeps rolling.</p>
+<h3>Moving between sites</h3>
+<p>Travel between sites uses trekking speed, the terrain and weather multipliers, and Forced March, all as normal. In a Moderate Ordeal each site is its own Operational hex, and in a Major Ordeal each is its own Overland hex, so a Major Ordeal is also a journey.</p>
+<h3>The Danger Die inside the footprint</h3>
+<p>Roll the Danger Die on entering each new Exploration hex, as normal (see <a href="Danger-dice-and-encounter-tables.html#where-to-roll">Where and when to roll</a>), with these changes while an Ordeal is Prepared or under way:</p>
+<ul>
+<li><strong>+1 die</strong> for the Trouble, and +1 more in the hex of a Major Ordeal’s Cause. The pool still never goes above 4d6.</li>
+<li><strong>When the sum gives an encounter,</strong> roll 1d6. On 1–3, use the region’s normal table of that rarity. On 4–6, the encounter belongs to the Ordeal: roll on the Ordeal encounter table in Ordeal Structure, with creatures of the Ordeal’s tier.</li>
+<li><strong>When the Wyrd die shows 1,</strong> roll 1d6 instead of a Special Event. On 1–2, a Setback strikes. On 3–4, you meet a Witness, or find a Fragment for another Ordeal (see <a href="#overlapping-ordeals">More than one Ordeal at a time</a>). On 5–6, the Trouble flares: roll for the Omen now (if the Ordeal is Prepared).</li>
+<li><strong>Rest</strong> inside the footprint is never safe. Resting without a guard adds a die as normal, and no Full Rest is possible at the Cause’s site.</li>
+</ul>
+<h3>Terrain at the site</h3>
+<p>A task done outdoors is shaped by the ground it is done on: the <a href="Terrain.html#local-terrain">local terrain</a> of the site’s Operational hex, rolled when the site is placed if it is not yet known. A Bleak or Dead site uses the speed row for the condition’s own Trekking Multiplier (Bleak ×½, Dead ×1) and adds the effects of its own row. Tasks done indoors, underground or in a settlement ignore this table.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Terrain at the site</th>
+<th>Effect on tasks there</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Speed ×1 (road, grassland, farmland, clearing, light forest)</td>
+<td>None.</td>
+</tr>
+<tr>
+<td>Speed ×¾ (rolling hills, scrub, coast, desert, forest)</td>
+<td>Corpus tasks at <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Disadvantage</a>.</td>
+</tr>
+<tr>
+<td>Speed ×½ (steep hills, tundra, swamp, ruins, dense forest, Bleak ground)</td>
+<td>Corpus tasks at Moderate Disadvantage. Hazard encounters deal 1 more harm. Stealth tasks at Minor Advantage.</td>
+</tr>
+<tr>
+<td>Speed ×¼ (mountains)</td>
+<td>Corpus tasks at Major Disadvantage. Hazard encounters deal 1d3 more harm.</td>
+</tr>
+<tr>
+<td><a href="Terrain.html#terrain-dead-forest">Dead</a> ground</td>
+<td>Spiritus tasks at Minor Disadvantage. Nothing can be foraged for the task.</td>
+</tr>
+<tr>
+<td><a href="Terrain.html#terrain-bleak-forest">Bleak</a> ground</td>
+<td>Spiritus tasks at Moderate Disadvantage, and <a href="doom-and-boon.html#doom-bam">Doom saves</a> there are one step harder.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="weather-on-the-day" class="optional-rule" title="Not essential in Narrator-led play: see Ways to Play">Weather on the day</h3>
+<p>Roll the weather (2d6) at the start of each Watch as normal. It applies to every task done outdoors that Watch, on top of its effect on travel.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>2d6</th>
+<th>Weather</th>
+<th>Effect on tasks outdoors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>Downpour</td>
+<td>Corpus and sight-based tasks at Moderate Disadvantage. No task that needs fire.</td>
+</tr>
+<tr>
+<td>3–4</td>
+<td>Fog</td>
+<td>Sight-based and tracking tasks at Moderate Disadvantage. Stealth tasks at Moderate Advantage.</td>
+</tr>
+<tr>
+<td>5–8</td>
+<td>Clear</td>
+<td>None.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Snow</td>
+<td>Tracking tasks at Major Advantage. Corpus tasks at Minor Disadvantage.</td>
+</tr>
+<tr>
+<td>10–11</td>
+<td>Rain</td>
+<td>Ranged and fire-based tasks at Minor Disadvantage.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>High Winds</td>
+<td>Climbing tasks at Moderate Disadvantage; ranged tasks beyond Near at Major Disadvantage. No task that needs fire.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout">The characters may wait for better weather. Waiting costs time, and time is what the Ruin die measures.</div>
+</section>
+
+<section id="ordeal-to-ordeal">
+<h2>From One Ordeal to the Next</h2>
+<p>An Ordeal ends in success, a near miss or failure, but the road does not end with it. The next Ordeal is already waiting somewhere in the land, and the end of one Ordeal always points the way to the next. This section covers how that hand-off works, and what happens when the characters stand in more than one Ordeal’s country at once.</p>
+
+<h3 id="the-road-points-on">The road points on</h3>
+<p>The moment an Ordeal is resolved, whether by success, a near miss or failure, the Narrator does three things:</p>
+<ol class="indent">
+<li><strong>Roll the next Ordeal</strong> for the tier the party’s next Degree needs (see <a href="#building-the-road">Building the road</a>, step 2).</li>
+<li><strong>Place it</strong> at the scale its tier needs, outside every footprint that is still unresolved (see <a href="#ordeal-scale">Ordeal Scale</a>), and seed its Fragments inside its footprint.</li>
+<li><strong>Give the party its Trail.</strong></li>
+</ol>
+<p>A <strong id="trail">Trail</strong> is a Rumour that points to the next Ordeal. It tells the characters <em>where</em> the Trouble is (the settlement, the road or the Overland hex) and shows its <a href="#taint">Taint</a>, so they know what to look for when they get there. It does not reveal any task or the Cause. A Trail is not a Fragment and does not count towards Prepared, unless one of the new Ordeal’s Fragments takes the Rumour <a href="#fragment-forms">form</a>, in which case the Trail is that Fragment. This is the same way the first Ordeal is announced when the road begins (see <a href="order-of-play.html#starting-a-campaign">Starting a Campaign</a>).</p>
+<p>An Ordeal from the Goal tables may say where its Trail comes from. Otherwise choose, or roll 1d6:</p>
+<div class="table-scroll"><table>
+<thead><tr><th>1d6</th><th>Where the Trail comes from</th></tr></thead>
+<tbody>
+<tr><td>1–2</td><td>The people of the place you have just left. After a success, someone you saved tells you; after a failure, someone fleeing the Blight does.</td></tr>
+<tr><td>3–4</td><td>A traveller met on the way out of the footprint: a pedlar, a pilgrim, a carter, a deserter.</td></tr>
+<tr><td>5–6</td><td>A dream at your first rest outside the footprint. The Taint is in it, and so is the way.</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Losing the Trail.</strong> If the characters have forgotten the Trail, or have no Trail to an Ordeal that has been seeded, a <a href="settlements.html#settlement-actions">Gather rumours</a> success in any settlement gives the Trail to the nearest seeded Ordeal, in place of one of its Rumour rolls.</li>
+<li><strong>Leaving the finished footprint.</strong> Once an Ordeal is resolved, its footprint is ordinary country again. The extra Trouble die stops, and Danger Die encounters there no longer belong to the Ordeal (see <a href="#travel-terrain-and-the-danger-die">The Danger Die inside the footprint</a>). Its Blight, its Taint marks and any Hold it gave stay.</li>
+<li><strong>In Solo or Co-Op play,</strong> the Trail is all that you read of the new Ordeal: its place and its Taint. Read the rest only as its Fragments reveal it (see <a href="oracles.html#keeping-the-road-secret">Keeping the Road Secret</a>).</li>
+<li><strong>Off the Fated Road,</strong> the Narrator gives a Trail whenever a general Ordeal is seeded, in the same way.</li>
+</ul>
+
+<h3 id="overlapping-ordeals">More than one Ordeal at a time</h3>
+<p>Usually only one Ordeal is in play at a time, but the characters can know of several. The next Ordeal is seeded the moment the last one ends; a <a href="#failure-and-blights">Blight</a> can spread a Cause to a new place; a Wyrd die can turn up a Fragment for another Ordeal; and a Fragment for an Ordeal of a higher tier can be found early. When two Ordeals are known at once, these rules apply.</p>
+<ul>
+<li><strong>Footprints do not overlap.</strong> Place every new Ordeal outside every footprint that is still unresolved. A resolved footprint may be used again: a new Moderate Ordeal’s town can stand in the same Overland hex as an old Minor Ordeal’s village. The Reckoning is the one exception, because its footprint takes in every site of the Goal’s Major Ordeals.</li>
+<li><strong>Each Ordeal keeps its own record.</strong> Every Ordeal has its own Fragments, its own Prepared state, its own Omen and its own Ruin die. Fragments never move between Ordeals.</li>
+<li><strong>The ground you stand on decides.</strong> Inside an Ordeal’s footprint, the Danger Die follows that Ordeal’s rules: its Trouble die, its encounters on 4–6 and its Wyrd die table. Outside every footprint, the Danger Die is normal, even while an Ordeal’s Ruin die is falling somewhere else. Where hexes are shared (only at the Reckoning), add the Trouble die once, and encounters on 4–6 belong to the Ordeal whose Omen has come; if both or neither have begun, they belong to the higher tier.</li>
+<li><strong>Search for one Ordeal at a time.</strong> A search Watch looks for one Fragment of one Ordeal: say which before you roll. You can search for any Ordeal whose footprint you are in, even while another Ordeal’s Ruin die is falling.</li>
+<li><strong>Another Ordeal’s Fragment.</strong> When the Wyrd die inside a footprint finds “a Fragment for another Ordeal”, it belongs to the nearest unresolved Ordeal that still lacks one. If no other Ordeal has been seeded, roll and place the next one now: the Fragment is its first, and it is its Trail as well.</li>
+<li><strong>Omen timing for each.</strong> At the end of each day, roll <a href="#omen-timing">Omen timing</a> separately for every Prepared Ordeal whose footprint the characters spent at least one Watch inside. A Sisters’ Omen, or a Rumour that reveals a Fragment’s form, applies to the nearest Ordeal it can.</li>
+<li><strong>Two clocks can run at once.</strong> Once its Omen has come, an Ordeal’s Ruin die falls wherever the characters are (see <a href="#time-outside-ordeals">Time outside an Ordeal</a>). If a second Ordeal begins while the first is under way, both dice fall. Wandering into a Prepared Ordeal’s footprint while another is under way risks starting its Omen. A party can stay out of that footprint until it is ready to begin.</li>
+<li><strong>Walking away from an active Ordeal.</strong> The characters may leave a begun Ordeal, to follow a Fragment, rest in a safe place or chase another Ordeal. Its tasks wait for them in the footprint, but its Ruin die keeps falling. If time runs out, the Ordeal <a href="#failure">fails</a> as normal: its Blight is rolled and, on the Fated Road, the Adversary gains a Hold. Only characters who took a role lose Doom, but no one counts the Ordeal towards their Degrees.</li>
+</ul>
+<div class="example-box"><strong>Example:</strong> Wren completes <a href="#unfallen-king-minor">The Life-Tithe of Wick</a>. The Narrator rolls the next Minor Ordeal, The Herald’s Feast, and places it in a hamlet on the king’s road two Overland hexes east. The Trail roll is a 4: on the way out of Wick, a pedlar tells her of a hamlet where a table is laid every night for a herald who never comes, and where the bells stop at noon. That is the Taint, and with it the way. Wren follows the road east and finds two of the Feast’s three Fragments. Then the Wyrd die gives her “a Fragment for another Ordeal”: an old Blight has spread to a mill a hex north. She spends a Watch searching there, naming the mill’s Ordeal; while she is there, the Danger Die uses the mill’s Ordeal, not the Feast’s. She finds the Feast’s last Fragment the next day, and the Feast is Prepared. That evening its Omen timing roll comes up 6: the Omen arrives, and its Ruin die starts at 6. It will fall each day, whether Wren goes back to the mill or not.</div>
+</section>
+
+
+<section id="building-ordeals">
+<h1 class="chapter-title">Section 2: Building Ordeals</h1>
+<p>The Ordeal Generator builds an Ordeal of your own: its Trouble, place, Cause, Taint, tasks, Fragments and Omen. Use it for Ordeals off the road, for the general Major Ordeals the road needs, and to break a <a href="#holds">Hold</a>, or write your own to suit your table.</p>
+</section>
+
+<section id="ordeal-generator">
+<h2>Ordeal Generator</h2>
+<p>Build an Ordeal with these steps.</p>
+<h3 id="ordeal-tier">1. Tier</h3>
+<p>Roll 1d6: 1–3 Minor, 4–5 Moderate, 6 Major. On the <a href="#building-the-road">Fated Road</a>, use the tier the characters’ next Degree needs instead. The tier sets everything else: see <a href="#ordeal-structure">Ordeal Structure</a> and <a href="#ordeal-scale">Ordeal Scale</a>.</p>
+<h3 id="ordeal-place">2. Place</h3>
+<p>Roll 1d6:</p>
+<ol class="indent">
+<li>A hamlet</li>
+<li>A market town</li>
+<li>A road or bridge</li>
+<li>A shrine or monastery</li>
+<li>A holdfast</li>
+<li>A stretch of wilds</li>
+</ol>
+<h3 id="ordeal-trouble-and-cause">3 &amp; 4. Trouble and Cause</h3>
+<p>Roll 1d6 once for the Trouble and once for its hidden Cause.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>d6</th>
+<th>Trouble</th>
+<th>Cause</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1</td>
+<td>Sickness spreading</td>
+<td>Human greed or fear</td>
+</tr>
+<tr class="centered-column">
+<td>2</td>
+<td>Failing food or water</td>
+<td>A Fae bargain gone sour</td>
+</tr>
+<tr class="centered-column">
+<td>3</td>
+<td>A feud tearing it apart</td>
+<td>The restless dead</td>
+</tr>
+<tr class="centered-column">
+<td>4</td>
+<td>A haunting</td>
+<td>Demonic influence</td>
+</tr>
+<tr class="centered-column">
+<td>5</td>
+<td>A predator taking people</td>
+<td>An elemental grievance</td>
+</tr>
+<tr class="centered-column">
+<td>6</td>
+<td>Corruption spreading</td>
+<td>An Abrikoth’s hand (<em>HTWYS</em>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Outside <em>Hail Three Wyrd Sisters</em>, reroll a Cause of 6. The characters may discover signs of the Trouble immediately. The
+Cause remains hidden until the final required Fragment is found.</p>
+<h3 id="ordeal-taint">4b. Taint</h3>
+<p>Find the Ordeal’s <a href="#taint">Taint</a> on the d66 <a href="#taint-table">Taint table</a>, rerolling the second die until it fits the Cause, and show it in every Fragment, true or false, and in the Omen.</p>
+<div class="example-box"><strong>Example:</strong> the Cause is the restless dead. You roll 4 and 1: Water gone wrong, which could mean greed or fear, Demonic influence or an elemental grievance, but not the dead. Roll the second die again: 2, Cold spots, which fits. The town’s houses are cold in the middle of the day.</div>
+<h3 id="ordeal-tasks">5. Tasks</h3>
+<p>For each task, first determine its attribute:</p>
+<ul>
+<li><strong>1–2:</strong> Corpus</li>
+<li><strong>3–4:</strong> Anima</li>
+<li><strong>5–6:</strong> Spiritus</li>
+</ul>
+<p>Then roll 1d6 in that attribute’s column. If the Ordeal already has that task, roll again.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr class="centered-column">
+<th>d6</th>
+<th>Corpus</th>
+<th>Anima</th>
+<th>Spiritus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1</td>
+<td>Repair or rebuild</td>
+<td>Investigate records</td>
+<td>Cleanse or ward</td>
+</tr>
+<tr class="centered-column">
+<td>2</td>
+<td>Descend somewhere dangerous</td>
+<td>Negotiate a truce</td>
+<td>Bargain with an entity</td>
+</tr>
+<tr class="centered-column">
+<td>3</td>
+<td>Hunt or drive off</td>
+<td>Expose a lie</td>
+<td>Heal the afflicted</td>
+</tr>
+<tr class="centered-column">
+<td>4</td>
+<td>Escort through danger</td>
+<td>Rally the people</td>
+<td>Banish or bind</td>
+</tr>
+<tr class="centered-column">
+<td>5</td>
+<td>Hold a position</td>
+<td>Track to a source</td>
+<td>Read the omens</td>
+</tr>
+<tr class="centered-column">
+<td>6</td>
+<td>Carry supplies through</td>
+<td>Uncover a hidden figure</td>
+<td>Undo a working</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout">If every task uses the same attribute, reroll the last task’s attribute until there are at least two.</div>
+<h3 id="ordeal-fragments">6. Fragments</h3>
+<p>One Fragment for each task and one for the Cause (see <a href="#prepared">Prepared</a>). Roll each one’s <a href="#fragment-forms">form</a>, then seed the <a href="#red-herrings">False Fragments</a>.</p>
+<h3 id="ordeal-omen">7. Omen</h3>
+<p>Roll 1d6 for the sign that the Trouble breaks into the open:</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>d6</th>
+<th>Omen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>The first death, in public</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The last of something runs out</td>
+</tr>
+<tr>
+<td>3</td>
+<td>A leader falls or flees</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Violence in the street</td>
+</tr>
+<tr>
+<td>5</td>
+<td>The dead walk at noon</td>
+</tr>
+<tr>
+<td>6</td>
+<td>The Sisters stand in the square</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ordeal-resolution">8. Run it</h3>
+<p>Run it with <a href="#ordeal-structure">Ordeal Structure</a>, and resolve it under <a href="#success">Success</a>, <a href="#near-miss">Near miss</a> or <a href="#failure">Failure</a>.</p>
+</section>
+
+<section id="example-the-sequence-in-play">
+<h2>Example: An Ordeal in Play</h2>
+<div class="example-box" id="ordeal-example"><p>Ash enters a market town whose wells are failing: a <strong>Moderate Ordeal</strong>, so three tasks and four Fragments. Each Fragment carries the same <a href="#taint">Taint</a>: the cisterns taste of salt and the stream below the mill runs red. Water gone wrong could mean human greed or fear, Demonic influence or an elemental grievance, so Ash watches the town’s own people as closely as anything older.</p>
+<p>The first three Fragments reveal the tasks: investigate altered records (Anima), descend into a flooded cistern (Corpus) and negotiate access to the last water (Anima). The fourth reveals the Cause, and the Ordeal is Prepared. At the end of a later day the last public well runs dry: the Omen, and the Ruin die is set to 6.</p>
+<p>Each task is guarded by its encounters, a clerk who will not open the ledgers, the cold dark of the cistern, a well-warden who wants paying, and is checked against Difficult (16). Ash confronts the Cause and makes the decisive check against <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a>, with Moderate Advantage for each completed task.</p></div>
+</section>
+
+
+<section id="the-fated-road">
+<h1 class="chapter-title">Section 3: The Fated Road</h1>
+<p>The world is stalled in a segment of the Cosmic Cycle where every day is suffering, grief and strife, and the Adversary’s agents mean to keep it so. As agents of the Fates, the characters are fated to end the age, or at least to carry the cycle on to its next stage. Every Bleak Forest campaign follows one <strong>Fated Goal</strong>, and every Ordeal completed is a step along it: Minor Ordeals save a village, Moderate Ordeals a city or district, Major Ordeals a region, and a final Ordeal, the Reckoning, ends the Goal. Each tier carries the characters through a band of <a href="Advancement.html#bands-and-gates">Degrees</a>. The Fated Road is a thematically consistent campaign consisting of inter-related Ordeals that all tie back to a common Adversary.</p>
+<ul>
+<li id="fated-path-goal"><strong>Goal:</strong> the purpose that ties the campaign together, with its Adversary and its Reckoning. This page’s example is <a href="#the-fated-goal">The Unfallen King</a>.</li>
+<li id="fated-path-ordeal"><strong>Ordeal:</strong> a place in trouble with a hidden Cause. A Goal has six Ordeals at each tier.</li>
+<li id="fated-path-task"><strong>Task:</strong> what must be done to put the place right: 2, 3 or 4 per Ordeal.</li>
+<li id="fated-path-encounter"><strong>Encounter:</strong> a scene on the way to finishing a task.</li>
+<li id="fated-path-fragment"><strong>Fragment:</strong> a clue: one for each task, and one for the Cause.</li>
+<li id="fated-path-omen"><strong>Omen:</strong> the sign that a Prepared Ordeal has begun.</li>
+<li id="fated-path-thread"><strong>Thread:</strong> the Cause Fragment of one of the Goal’s Major Ordeals. Five lead to the Reckoning.</li>
+</ul>
+<figure class="fr-diagram" aria-label="The Fated Road at a glance">
+<svg class="fr-svg" viewBox="0 0 760 424" role="img" aria-label="The Ordeals that carry one Goal to its Reckoning" font-size="13">
+<defs><marker id="fr-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<text x="20" y="22" font-size="16" font-weight="600" fill="currentColor"><tspan x="20">The Fated Path is defined by the Ordeals that carry one Goal to its Reckoning</tspan><tspan x="20" dy="19">with a specific Adversary for the campaign</tspan></text>
+<text x="20" y="58" font-size="12" fill="currentColor" opacity="0.75">The road: each band (Minor, Moderate, or Major) is opened by an Ordeal of its own tier as follows:</text>
+<text x="20" y="210" font-size="12" fill="currentColor" opacity="0.75">Inside each Ordeal, Fragments, Omens, and Tasks drive events forward as follows:</text>
+<g fill="none" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.25">
+<path d="M148 124H166" marker-end="url(#fr-arrow)"/>
+<path d="M294 124H312" marker-end="url(#fr-arrow)"/>
+<path d="M440 124H458" marker-end="url(#fr-arrow)"/>
+<path d="M586 124H604" marker-end="url(#fr-arrow)"/>
+<path d="M140 260H160" marker-end="url(#fr-arrow)"/>
+<path d="M280 260H300" marker-end="url(#fr-arrow)"/>
+<path d="M420 260H440" marker-end="url(#fr-arrow)"/>
+<path d="M560 260H580" marker-end="url(#fr-arrow)"/>
+<path d="M640 296V328" marker-end="url(#fr-arrow)"/>
+<path d="M600 296V312H500V328" marker-end="url(#fr-arrow)"/>
+</g>
+<rect x="20" y="72" width="128" height="104" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="84" y="96" text-anchor="middle" font-weight="600" fill="currentColor">Fated Goal</text>
+<text x="84" y="112" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">The Unfallen King</text>
+<text x="84" y="128" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">Sets the Adversary</text>
+<text x="84" y="144" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">6 Ordeals a tier</text>
+<rect x="166" y="72" width="128" height="104" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="230" y="96" text-anchor="middle" font-weight="600" fill="currentColor">Minor band</text>
+<text x="230" y="112" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">5 Ordeals</text>
+<text x="230" y="128" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">Degrees 1 to 3</text>
+<text x="230" y="144" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">A village</text>
+<rect x="312" y="72" width="128" height="104" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="376" y="96" text-anchor="middle" font-weight="600" fill="currentColor">Moderate band</text>
+<text x="376" y="112" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">6 Ordeals</text>
+<text x="376" y="128" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">Degrees 4 to 5</text>
+<text x="376" y="144" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">City or district</text>
+<rect x="458" y="72" width="128" height="104" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="522" y="96" text-anchor="middle" font-weight="600" fill="currentColor">Major band</text>
+<text x="522" y="112" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">10 Ordeals</text>
+<text x="522" y="128" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">Degrees 6 to 9</text>
+<text x="522" y="144" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">A region</text>
+<text x="522" y="160" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">1 Thread each</text>
+<rect x="604" y="72" width="128" height="104" rx="8" stroke="var(--accent-color, #c9a14a)" stroke-width="2" fill="var(--accent-color, #c9a14a)" fill-opacity="0.12"/>
+<text x="668" y="96" text-anchor="middle" font-weight="600" fill="currentColor">Reckoning</text>
+<text x="668" y="112" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">Needs 5 Threads</text>
+<text x="668" y="128" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">and the Heart</text>
+<text x="668" y="144" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">Ends the age</text>
+<rect x="20" y="224" width="120" height="72" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="80" y="248" text-anchor="middle" font-weight="600" fill="currentColor">Fragments</text>
+<text x="80" y="264" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">1 per task</text>
+<text x="80" y="280" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">+ 1 for the Cause</text>
+<rect x="160" y="224" width="120" height="72" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="220" y="248" text-anchor="middle" font-weight="600" fill="currentColor">Prepared</text>
+<text x="220" y="264" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">All Fragments</text>
+<text x="220" y="280" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">found</text>
+<rect x="300" y="224" width="120" height="72" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="360" y="248" text-anchor="middle" font-weight="600" fill="currentColor">Omen</text>
+<text x="360" y="264" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">1d6 each Watch</text>
+<text x="360" y="280" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">+1 per Watch</text>
+<rect x="440" y="224" width="120" height="72" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="500" y="248" text-anchor="middle" font-weight="600" fill="currentColor">Tasks</text>
+<text x="500" y="264" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">Encounters,</text>
+<text x="500" y="280" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">then a check</text>
+<rect x="580" y="224" width="120" height="72" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="640" y="248" text-anchor="middle" font-weight="600" fill="currentColor">Decisive</text>
+<text x="640" y="264" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">1 step per task,</text>
+<text x="640" y="280" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">3 at most</text>
+<rect x="440" y="328" width="120" height="72" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="500" y="352" text-anchor="middle" font-weight="600" fill="currentColor">Failure</text>
+<text x="500" y="368" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">Blight, Hold,</text>
+<text x="500" y="384" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">and lost Doom</text>
+<rect x="580" y="328" width="120" height="72" rx="8" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.25" fill="none"/>
+<text x="640" y="352" text-anchor="middle" font-weight="600" fill="currentColor">Success</text>
+<text x="640" y="368" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">Degrees, Doom,</text>
+<text x="640" y="384" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.85">and a Thread</text>
+</svg>
+</figure>
+<p>The top row describes the arc of the whole campaign; the rows below repeat for every Ordeal in it. A higher band opens only when you face an Ordeal of its tier.</p>
+</section>
+<section id="ordeals-on-the-road">
+<span id="ordeals-rules"></span>
+<h2>Ordeals on the Road</h2>
+<p>The road runs on the Ordeal rules above, and adds only the campaign around them. A full road is 22 Ordeals (see <a href="Advancement.html#the-nine-degrees">The Nine Degrees</a>):</p>
+<div class="table-scroll"><table>
+<thead>
+<tr><th>Ordeal</th><th>Degrees</th><th>On the road</th><th>Where it comes from</th></tr>
+</thead>
+<tbody>
+<tr><td>Minor</td><td>1st to 3rd</td><td>5</td><td>The Goal’s <a href="#unfallen-king-minor">Minor table</a>.</td></tr>
+<tr><td>Moderate</td><td>4th to 5th</td><td>6</td><td>The Goal’s <a href="#unfallen-king-moderate">Moderate table</a>.</td></tr>
+<tr><td>Major, from the Goal</td><td>6th to 9th</td><td>6</td><td>The Goal’s <a href="#unfallen-king-major">Major table</a>. Its Cause Fragment is a Thread.</td></tr>
+<tr><td id="general-major-ordeals">Major, general</td><td>6th to 9th</td><td>4</td><td>The <a href="#ordeal-generator">Ordeal Generator</a>, set in the Goal’s world. They run at the Moderate structure (3 tasks at 3 sites, the Moderate number of encounters, and 4 Fragments with 2 False among them) but keep Major BAM!s, creatures, scale and Doom restoration. No Thread.</td></tr>
+<tr><td>Reckoning</td><td>9th</td><td>1</td><td>The last Ordeal: 5 tasks, plus 1 per Hold (see <a href="#the-reckoning">The Reckoning</a>).</td></tr>
+</tbody>
+</table></div>
+<h3 id="what-the-road-adds">What the road adds</h3>
+<ul>
+<li><strong>Goal tables.</strong> The <a href="#unfallen-king-ordeals">Goal’s own Ordeals</a> name their place, tasks, encounters, Fragments, Omen and what success brings.</li>
+<li><strong>The Adversary,</strong> felt more strongly with each tier (see <a href="#the-adversary">The Adversary</a>), with its <a href="#favourite-lies">favourite lie</a> among the False Fragments and its <a href="#signature-taints">signature Taint</a> on its Ordeals.</li>
+<li><strong>Holds.</strong> Failures strengthen the Adversary before the Reckoning (see <a href="#holds">Holds</a>).</li>
+<li><strong>Threads.</strong> The Goal’s own Major Ordeals lead to the Reckoning (see <a href="#threads-and-the-heart">Threads and the Heart</a>).</li>
+<li id="doom"><strong>Doom.</strong> The Goal’s Adversary takes the place of the Abrikoth as the power behind <a href="doom-and-boon.html">Doom</a>, and its <a href="doom-and-boon.html#doom-goal-effects">extra effect</a> applies on every failed Doom save.</li>
+</ul>
+</section>
+
+<section id="the-fated-goal">
+<h2>The Fated Goal: The Unfallen King</h2>
+<p>The basics of every Fated Goal are the same: the world is dying, and something is holding it in its death throes but will not issue the killing stroke. You have been chosen by Fate and must see the ending through so the new age can begin. This page follows one Goal from start to finish as an example of how to set up a campaign. Use it as written, change it to suit your table, or <a href="#making-your-own-goal">make your own</a> in the same shape using the rules above.</p>
+<p>The old king should have died a hundred years ago. Instead he hid his death outside his body, the needle in the egg in the duck in the hare in the chest under the oak on the island, and he rules on. The land withers with him: fields fail, wells sour, and his court drinks the life of the realm to stay young beside him. The characters must find the king’s death, piece by piece, and deliver it to him, so the land can heal and a new reign begin.</p>
+<div class="table-scroll"><table>
+<tbody>
+<tr><th>The world is held by</th><td>A king who has hidden his death, and a land that withers under him</td></tr>
+<tr><th>The characters must</th><td>Find the king’s death and deliver it to him</td></tr>
+<tr><th>The Adversary</th><td>The Undying Court and the Unfallen King</td></tr>
+<tr><th>Who serves it</th><td>Tax-gatherers, heralds and the king’s loyal subjects (Might 0). Lieutenants: Undying knights, court physicians and royal judges who share the king’s long life (up to Tier I). Champions: the King’s Hound, the Lake-Witch, the Queen of the Court and the Seneschal (up to Tier II). The Unfallen King (Tier III). See <a href="adversary-servants.html#servant-rosters">Who Serves the Unfallen King</a>.</td></tr>
+<tr><th>On a failed Doom save</th><td>You kneel: lose 1 Boon Point, and give up one possession of value as tribute. See <a href="doom-and-boon.html#doom-goal-effects">Doom &amp; Boon</a>.</td></tr>
+</tbody>
+</table></div>
+<h3 id="signature-encounters">Signature encounters</h3>
+<p>When an encounter roll inside an Ordeal comes up 6, Signature (see <a href="#encounters-within-a-task">Encounters within a task</a>), roll 1d6 here.</p>
+<div class="table-scroll"><table><thead><tr class="centered-column"><th>d6</th><th>Signature encounter</th></tr></thead><tbody>
+<tr><td>1</td><td>A royal tax-gatherer with a cart of life-tithe reliquaries.</td></tr>
+<tr><td>2</td><td>A field where nothing has grown for twenty years.</td></tr>
+<tr><td>3</td><td>A statue of the king that turns its head to watch you.</td></tr>
+<tr><td>4</td><td>A family hiding their firstborn from the king’s men.</td></tr>
+<tr><td>5</td><td>A beggar who swears he was the king’s own son, a century ago.</td></tr>
+<tr><td>6</td><td>An Undying knight on a horse that does not breathe.</td></tr>
+</tbody></table></div>
+<div class="callout">Hail Three Wyrd Sisters has its own ready-made Goal, sealing away the six Abrikoth, and its Ordeals already serve that purpose. Use The Unfallen King for other campaigns, or as a second road once the Abrikoth are sealed.</div>
+<h3 id="building-the-road">Building the road</h3>
+<p>The road begins during <a href="order-of-play.html#starting-a-campaign">Starting a Campaign</a>: the Goal is set and the first Minor Ordeal is seeded before the first session. These are the steps the road follows from there.</p>
+<ol type="1" class="indent">
+<li><strong>Set the Goal.</strong> Use The Unfallen King or a Goal of your own. Read its premise, Adversary and Reckoning aloud, or keep the Adversary hidden until the first Thread.</li>
+<li><strong>Roll each Ordeal when it is needed.</strong> As soon as an Ordeal is resolved (see <a href="#the-road-points-on">The road points on</a>), roll 1d6 on the <a href="#unfallen-king-ordeals">Goal’s table</a> for the tier their next Degree needs (Minor to 3rd Degree, Moderate to 5th, Major to 9th), rerolling one already used. Once the Goal’s six Major Ordeals are spent, the last four come from the generator as <a href="#general-major-ordeals">general Major Ordeals</a>.</li>
+<li><strong>Place it on the map</strong> at the scale its tier needs (see <a href="#ordeal-scale">Ordeal Scale</a>).</li>
+<li><strong>Seed its Fragments.</strong> Put each Fragment where its <a href="#fragment-forms">form</a> says it is found, inside the footprint, with its <a href="#red-herrings">False Fragments</a> among them.</li>
+<li><strong>Give the Trail.</strong> Tell the party where the Trouble is, and show its Taint (see <a href="#the-road-points-on">The road points on</a>). Its first Fragment, a Rumour or a Danger Die Special result can also reveal it.</li>
+<li><strong>Run it</strong> using <a href="#ordeal-structure">Ordeal Structure</a>.</li>
+<li><strong>When a character stands at 9th Degree and the party holds five Threads and the Heart, run the Reckoning.</strong></li>
+</ol>
+<div class="callout">General Ordeals can still be played off the road. They count towards Degrees but add nothing to the Goal: no Thread, and no Hold if they fail.</div>
+<h3 id="the-road-map">The road’s map</h3>
+<p>The road grows outward from where it begins, so build its map in three rings of <a href="DistanceMovementTime.html#distance-time-and-the-hex-hierarchy">Overland hexes</a>, one for each band. A full road needs about 270 to 330 Overland hexes: a radius of 9 to 10 hexes from the starting place, or about 150 to 170 km across.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Ring</th>
+<th>Radius from the start</th>
+<th>Overland hexes</th>
+<th>Across</th>
+<th>About the size of</th>
+<th>Holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minor</td>
+<td>2</td>
+<td>19</td>
+<td>About 32 km</td>
+<td>4 or 5 baronies</td>
+<td>The 5 Minor Ordeals’ villages and sites</td>
+</tr>
+<tr>
+<td>Moderate</td>
+<td>5</td>
+<td>91</td>
+<td>About 90 km</td>
+<td>An earldom or large county</td>
+<td>The 6 Moderate Ordeals’ towns and cities</td>
+</tr>
+<tr>
+<td>Major</td>
+<td>9 to 10</td>
+<td>271 to 331</td>
+<td>About 150 to 170 km</td>
+<td>Half a great duchy</td>
+<td>The 10 Major Ordeals’ regions and the Adversary’s seat</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Leave room between Ordeals.</strong> Ten Major Ordeals of 3 to 5 hexes each fill only about 40 hexes. Leave two or three times that as open country for exploration, ruins, trainers and side roads. Time there costs no Ruin (see <a href="#time-outside-ordeals">Time outside an Ordeal</a>), and a full road runs about a year to eighteen months in the world.</li>
+<li><strong>Travel times.</strong> At Base 9 a party covers 4 Overland hexes a day before <a href="Terrain.html">terrain</a>. Crossing the whole map takes about 5 days in open country and 10 or more in rough country; moving from one Major region to the next takes 1 to 4 days.</li>
+</ul>
+<h4 id="random-starting-hex">The 18 by 18 map and a random starting hex</h4>
+<p>An 18 by 18 grid of Overland hexes (324 hexes, about 144 km across) holds a full road, and any hex on it can be rolled with four d6, each hex as likely as any other. Number the columns and rows 1 to 18 and label each hex column first, then row, from 01-01 to 18-18. Then roll for the column, and again for the row:</p>
+<ol type="1" class="indent">
+<li><strong>Roll a d6 for the third.</strong> On 1–2 add 0, on 3–4 add 6, on 5–6 add 12.</li>
+<li><strong>Roll a second d6</strong> and add it, for a result from 1 to 18.</li>
+</ol>
+<p>Heavier lines every 6 hexes split the map into 9 blocks of 6 by 6. The first d6 of each pair then picks the block and the second picks the hex inside it, and each block, about the size of a county, can serve as a region or an earldom.</p>
+<p><strong>Measure the rings from the start.</strong> A random start can fall near an edge, so treat the rings above as distances from the starting hex, not circles around the middle of the map: Minor Ordeals within 2 hexes of the start, Moderate within about 5, and Major Ordeals across the rest of the map. A start near an edge simply pushes the road inland.</p>
+<div class="example-box"><strong>Example:</strong> the Narrator rolls for the party’s starting hex. For the column, the first d6 shows 4 (add 6) and the second shows 2, so the column is 6 + 2 = 8. For the row, the first d6 shows 6 (add 12) and the second shows 5, so the row is 12 + 5 = 17. The road begins in hex 08-17, near the southern edge, in the lower middle block. Its Minor Ordeals lie within 2 hexes, mostly north, east and west of it, its Moderate Ordeals within about 5, and its Major Ordeals spread north across the rest of the map.</div>
+<h4 id="map-modes">Prepared or discovered map</h4>
+<p>Choose one way of making the Overland map before play (see <a href="order-of-play.html#starting-a-campaign">Starting a Campaign</a>). A <strong>prepared map</strong> is drawn and populated before the first session, and suits a Narrator. A <strong>discovered map</strong> starts blank and is rolled hex by hex as the characters travel, and suits solo play. Either way, the players only learn what lies beyond their home as they travel, explore or hear of it, and the Adversary’s seat stays secret until the Heart reveals it: on a prepared map put it anywhere; on a discovered map put it in an unexplored hex, or the farthest Major region if none is left.</p>
+<h4 id="using-a-physical-map">A prepared map</h4>
+<p>You can draw the whole map before play, with its settlements, holdfasts, shrines and regions already marked, and let the Goal tables and the <a href="#ordeal-generator">Ordeal Generator</a> decide where the Trouble breaks out. These notes assume the 18 by 18 map and its 9 blocks above.</p>
+<p><strong>Spread the sites over every block.</strong> The road can start anywhere, so every part of the map needs about 5 sites within 2 hexes for the Minor band and 6 towns, cities or districts within about 5 hexes for the Moderate band. Aim for this in each block:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>In each 6 by 6 block</th>
+<th>Count</th>
+<th>Whole map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Towns, with a city in 3 or 4 of the blocks</td>
+<td>2</td>
+<td>About 18</td>
+</tr>
+<tr>
+<td>Named villages and hamlets</td>
+<td>4 to 6</td>
+<td>About 45</td>
+</tr>
+<tr>
+<td>A holdfast or castle</td>
+<td>1</td>
+<td>9</td>
+</tr>
+<tr>
+<td>A shrine or monastery</td>
+<td>1</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Bridges or crossings on the roads</td>
+<td>1 to 2</td>
+<td>About 13</td>
+</tr>
+<tr>
+<td>A Major region: 3 to 5 joined hexes along a road, river or ridge</td>
+<td>1</td>
+<td>About 10</td>
+</tr>
+<tr>
+<td>Wilds</td>
+<td>The rest</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Villages are everywhere.</strong> An Overland hex holds several villages, so mark only the notable ones. Any farmed hex has unnamed hamlets that a Minor Ordeal can use.</li>
+<li><strong>A stretch of wilds</strong> rolled as a place can be any wild hex.</li>
+<li><strong>Leave room to spread.</strong> Keep unused sites beside every Ordeal’s place, so a <a href="#failure-and-blights">Blight</a> that spreads the Cause has somewhere to go.</li>
+<li><strong>Mark changes, don’t draw them.</strong> Lost places, Hostile factions and the Adversary’s <a href="#holds">Holds</a> change the map. Show them with tokens, flags or a dry-erase overlay, and keep a short site log, so the same map serves your next road.</li>
+<li><strong>A start in the wilds.</strong> If the starting hex is empty, either start at the nearest settlement or let the road open with the walk to the first village.</li>
+</ul>
+<div class="example-box"><strong>Example:</strong> the party starts in hex 08-17 and faces its first Minor Ordeal. The generator rolls a shrine or monastery. The nearest unused shrine within 2 hexes is the chapel of Saint Orrin in hex 09-16, so the Trouble breaks out there. Later the Ordeal fails and its Blight spreads the Cause to a neighbouring place as a Moderate Ordeal. The Narrator places it in the market town in hex 10-16, the nearest town to the chapel, and puts a Blight token on the chapel.</div>
+<h4 id="discovered-map">A discovered map</h4>
+<p>Start with a blank 18 by 18 grid of Overland hexes and mark only the starting hex. The first time the characters enter an unexplored Overland hex, roll for it and mark the result. Work from the top down: the broad terrain and the major places first, the detail only when the characters zoom in.</p>
+<ol type="1" class="indent">
+<li><strong>Terrain.</strong> Roll the hex’s broad Overland type, carrying the last type on with the keep range (see <a href="Terrain.html#generating-overland-terrain">Generating terrain</a>). Local terrain inside the hex is rolled later, only when the characters <a href="Terrain.html#zooming-in">zoom in</a>.</li>
+<li><strong>What is here.</strong> Roll 1d6, with −1 in Mountains, Wetland or Bleak or Dead Forest. On 1–3 there is nothing the whole region would know of, though a Plains or Hills hex next to a settlement is farmed and holds unnamed hamlets. On 4–6, roll on the Ordeal Generator’s <a href="#ordeal-place">Place</a> table and mark what it gives: on a hamlet, the hex is farmed and settled, and its hamlets are placed when you zoom in; mark a market town, a road or bridge, a shrine or monastery, a holdfast, or a notable stretch of wilds on the Overland map.</li>
+<li><strong>Roads.</strong> When you mark a market town, draw a road from it to the nearest settlement already on the map.</li>
+</ol>
+<ul>
+<li><strong>Ordeals still find their places.</strong> When an Ordeal needs a place and no fitting site is yet marked inside its band’s ring, put the place in the nearest unexplored hex inside the ring and mark it. Its first Fragment or a Rumour tells the characters it is there. Roll that hex’s terrain when they arrive.</li>
+<li><strong>Major regions.</strong> When a Major Ordeal is rolled, mark its region as 3 to 5 joined hexes around its first site. Its other hexes are rolled as the characters enter them.</li>
+<li><strong>Smaller hexes are rolled as you zoom in.</strong> An Operational hex gets its local terrain when the characters first move, Explore, Forage or camp in it, or when an Ordeal site is placed there (see <a href="Terrain.html#zooming-in">Zooming in</a>).</li>
+</ul>
+<div class="example-box"><strong>Example:</strong> the character leaves Hollin, in a Hills hex at 08-17, and walks north into the blank hex 08-16. The keep d6 shows 2, so it is Hills again. The site d6 shows 5, so the player rolls on the Place table and gets a holdfast, and names it Crow Tower. Next day the character turns east into 09-16, where the first Ordeal’s chapel was already marked. Its keep d6 shows 6, and the 2d6 shows 9: Forest. When the character reaches the chapel, its Operational hex is rolled on the Forest row and shows 2: Light Forest around the chapel.</div>
+<h3 id="the-adversary">The Adversary</h3>
+<p>The Adversary is the power that wants the dying to go on for ever. It is felt more strongly as the road goes on:</p>
+<ul>
+<li><strong>Minor Ordeals:</strong> its servants and the people it has fooled. Creatures of Might 0.</li>
+<li><strong>Moderate Ordeals:</strong> its lieutenants. Up to Tier I.</li>
+<li><strong>Major Ordeals:</strong> its champions, each guarding a Thread. Up to Tier II.</li>
+<li><strong>The Reckoning:</strong> the Adversary itself, Tier III.</li>
+</ul>
+<p>Build its servants, lieutenants and champions with <a href="adversary-servants.html">The Adversary’s Servants</a>, which gives stat blocks for its mortal servants, a base for every named figure of The Unfallen King, and what they carry. Monsters come from the <a href="creature-compendium.html">Creature Compendium</a>.</p>
+<h3 id="favourite-lies">The Adversary’s favourite lie</h3>
+<p>The Adversary has a favourite lie, which it tells in every Ordeal of its Goal. Use it as one of a Moderate or Major Ordeal’s False Fragments (<a href="#red-herrings">Red Herrings</a> has the rules for False Fragments).</p>
+<div class="callout"><strong>The Unfallen King’s lie:</strong> the king is dying of poison, and his heir or a pretender is the poisoner.</div>
+<h3 id="signature-taints">The Goal’s signature Taint</h3>
+<p>The Goal’s own Ordeals carry its signature Taint as well as the <a href="#taint">Taint</a> of their Cause. When you run a Goal Ordeal, choose a Cause Taint from the table that fits its written Cause, or use the signature alone. The signature marks the Adversary’s hand, not the Cause: players who learn it know the Adversary is near, and nothing more. False Fragments in a Goal Ordeal carry it too. General Ordeals on the road do not, so its absence is a clue in itself.</p>
+<div class="callout"><strong>The Unfallen King’s signature Taint:</strong> funeral lilies and embalming spice, and clocks and bells that stop at the same hour.</div>
+<h3 id="threads-and-the-heart">Threads and the Heart</h3>
+<p>The Cause Fragment of every Major Ordeal of the Goal is a Thread: it shows how that Ordeal’s Cause ties back to the Adversary, and it reveals one of the Reckoning’s tasks. A party that completes five of the Goal’s own Major Ordeals holds five Threads. General Ordeals played on the road carry no Thread. A Thread lost when a Goal Major Ordeal fails can be won back by breaking the Hold that failure gave (see <a href="#recovering-a-thread">Recovering a Thread</a>), so the road never closes for good.</p>
+<p>The sixth and last Fragment of the Reckoning is the <strong>Heart</strong>: where the Adversary can be faced. It comes as a Vision during the first Full Rest after a character reaches 9th Degree. With five Threads and the Heart, the Reckoning is Prepared, and its Omen is rolled like any other (see <a href="#omen-timing">Omen Timing</a>).</p>
+<h3 id="holds">Holds</h3>
+<p>A <strong>Hold</strong> is a lasting gain for the Adversary on the Fated Road: ground taken, a servant raised, a chain mended. Each Hold sits in a place on the map, makes the Reckoning longer, and changes the world around it until the characters break it.</p>
+
+<h4 id="gaining-holds">When the Adversary gains a Hold</h4>
+<p>The Adversary gains one Hold, and only one, each time one of these happens:</p>
+<ul>
+<li><strong>An Ordeal on the road <a href="#failure">fails</a>:</strong> a decisive check that fails by 3 or more or rolls a natural 1, or an Ordeal whose time runs out.</li>
+<li><strong>An Ordeal on the road ends in a <a href="#near-miss">near miss</a>.</strong></li>
+<li><strong>A character is <a href="doom-and-boon.html#consumed">Consumed</a></strong> (Doom 0).</li>
+</ul>
+<p>“On the road” means the Goal’s own Ordeals and the general Major Ordeals the road uses once the Goal’s six are spent. A general Ordeal played off the road gives no Hold, and neither does an Ordeal played to <a href="#breaking-a-hold">break a Hold</a>. Nothing else gives the Adversary a Hold: not Setbacks, Blights or lost encounters.</p>
+
+<h4 id="hold-types">Types of Hold</h4>
+<p>When the Adversary gains a Hold, roll 1d6 for its type, or choose the one that best fits how the Ordeal was lost. A Hold from a Consumed character is always <em>One of yours taken</em>: the Consumed character themself. Mark each Hold on the map, in the place of the Ordeal that gave it (or where a character was Consumed), with its type and the tier that gave it.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>d6</th><th>Hold</th><th>In the world, until it is broken</th><th>Its Reckoning task</th></tr></thead>
+<tbody>
+<tr id="hold-servant-raised"><td>1</td><td><strong>A servant raised</strong></td><td>The Adversary raises a new servant at the rank of the Ordeal that gave it (Minor a servant, Moderate a lieutenant, Major a champion), built from the Goal’s roster (see <a href="adversary-servants.html#servants-holds-and-the-consumed">Holds and the Consumed</a>). It haunts the place, and Adversary encounters there use it.</td><td>Defeat it or turn it. It is one of the task’s three encounters. Usually Corpus.</td></tr>
+<tr id="hold-stronghold"><td>2</td><td><strong>A stronghold rebuilt</strong></td><td>A fortress, temple, mill or seat in the place becomes the Adversary’s. Its Danger Die gains +1 die while the Hold stands, and the stronghold cannot be entered openly.</td><td>Storm it, undermine it or find the way in. Usually Corpus.</td></tr>
+<tr id="hold-chain-mended"><td>3</td><td><strong>A chain mended</strong></td><td>An old seal, oath or binding that held the Adversary back is restored. Every <a href="doom-and-boon.html#doom-save">Doom save</a> made in the place is one step harder.</td><td>Break the chain or unmake the oath. Usually Spiritus.</td></tr>
+<tr id="hold-people-won"><td>4</td><td><strong>A people won</strong></td><td>The place’s people, or its faction, serve the Adversary. They are Hostile to the characters, its trade and services are closed to them, and its Witnesses tell the Adversary’s <a href="#favourite-lies">favourite lie</a>.</td><td>Win them back, or get past them. Usually Anima.</td></tr>
+<tr id="hold-land-claimed"><td>5</td><td><strong>The land claimed</strong></td><td>Every Overland hex in the footprint gains 1 more <a href="Terrain.html#terrain-bleak-forest">Taint mark</a>, on top of any from a Blight; at 2 marks its wooded ground turns Bleak. Taint marks cannot be cleared there while the Hold stands.</td><td>Cross or cleanse the claimed land. Usually Spiritus.</td></tr>
+<tr id="hold-one-of-yours"><td>6</td><td><strong>One of yours taken</strong></td><td>Someone the characters know is turned, corrupted or captured: a Companion, a hireling, a trainer or a friendly Witness. If there is no one, the Hold is <em>A servant raised</em> instead. A Consumed character returns as one of the Adversary’s creatures (see <a href="adversary-servants.html#servants-holds-and-the-consumed">Holds and the Consumed</a>).</td><td>Face them: free them, redeem them or put them down. Usually Anima.</td></tr>
+</tbody></table></div>
+
+<h4 id="what-holds-do">What Holds do</h4>
+<ul>
+<li><strong>At the Reckoning,</strong> each Hold still standing adds one task at <a href="Bleak-Forest-Core.html#bam-formidable">Formidable (22)</a>, with its three encounters, shaped by the Hold’s type (see <a href="#the-reckoning">The Reckoning</a>).</li>
+<li><strong>Against your Doom,</strong> while the Adversary has 3 or more Holds standing, every Doom save against it is one step harder (see <a href="doom-and-boon.html#doom-bam">The Doom BAM!</a>).</li>
+<li><strong>In the world,</strong> each Hold has the effect on its place shown in the table.</li>
+</ul>
+
+<h4 id="breaking-a-hold">Breaking a Hold</h4>
+<p>To break a Hold, complete a general Ordeal from the <a href="#ordeal-generator">Ordeal Generator</a> of the same tier as the Ordeal that gave it, set in the Hold’s place, with a Cause that fits the Hold. For a Hold from a Consumed character, use the tier of the Ordeal they were Consumed in, or the tier the party is playing if they fell between Ordeals.</p>
+<ul>
+<li><strong>On a success or a near miss,</strong> the Hold is broken. Its effect on the place ends, and it no longer adds a Reckoning task or counts towards the 3 Holds that harden Doom saves. The breaking Ordeal counts towards Degrees like any general Ordeal.</li>
+<li><strong>On a failure,</strong> its Blight strikes as normal and the Hold stands. No new Hold is gained.</li>
+<li id="recovering-a-thread"><strong>Recovering a Thread.</strong> If the Hold came from a failed Goal Major Ordeal, breaking it also recovers that Ordeal’s lost Thread: the breaking Ordeal’s Cause Fragment becomes the Thread, and it reveals the same Reckoning task the failed Ordeal would have. Otherwise a breaking Ordeal carries no Thread of its own.</li>
+</ul>
+<h4 id="losing-ground">Losing ground</h4>
+<p>Failures compound. Each failure or near miss on the road adds a Hold, and so a longer Reckoning and, at 3 Holds, harder Doom saves. Each failure costs every participant 1 Doom, and a character Consumed gives yet another Hold. Each Blight leaves Taint marks, so two failures in one region can turn its woods <a href="Terrain.html#terrain-bleak-forest">Bleak</a>, and a Blight that spreads adds a harder Ordeal next door. A failed Ordeal gives no Degree credit and is not replayed: make up the count with general Ordeals of the same tier.</p>
+<p>The way back is always the same: break the Holds. Each one broken takes a task off the Reckoning, lifts its effect from the land and, if it came from a Goal Major Ordeal, recovers its Thread.</p>
+<div class="example-box"><strong>Example:</strong> Wren’s party fails a Moderate Ordeal in the market town of Coldharbour. The Adversary gains a Hold; the player rolls a 4, <em>A people won</em>, and marks it on the town. Coldharbour’s guilds now serve the Undying Court: they are Hostile, its market is closed, and every Witness there swears the heir poisoned the king. Two Degrees later the party returns and plays a general Moderate Ordeal in Coldharbour, its Cause a guildmaster bought with the life-tithe. They succeed: the Hold is broken, the market reopens, and the Reckoning loses a task.</div>
+<h3 id="the-reckoning">The Reckoning</h3>
+<p>The Reckoning is the final Ordeal of the Goal. It begins only when a character stands at 9th Degree and the party holds five Threads and the Heart.</p>
+<ul>
+<li><strong>Ruin die:</strong> the Reckoning uses a d12 for its Ruin die. When its Omen comes, set it to 6 plus 1 for each Thread the party holds, counting no more than five (so 11 at most), minus 1 for each <a href="#holds">Hold</a> still standing. A task check that succeeds with style does not raise it: at the Reckoning there is no winning time back. Everything else about it works as for any Ruin die, including its fall every 4 days.</li>
+<li><strong>Tasks:</strong> 5, plus 1 per Hold, at Formidable (22). Each Thread reveals one task; the Goal’s entry lists them (see <a href="#unfallen-king-reckoning">The King’s Death</a>).</li>
+<li><strong>Encounters:</strong> 3 per task, then the Adversary itself as the Cause encounter.</li>
+<li><strong>Decisive check:</strong> <a href="Bleak-Forest-Core.html#bam-inconceivable">Inconceivable (25)</a>. Completed tasks grant <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a> each, and as with any decisive check the Lead’s Focus Advantage does not add to it; the <a href="#ordeal-advantage-cap">three-step cap</a> applies.</li>
+<li><strong>Success:</strong> the age ends and the new one begins. Every character who took part may retire as a legend of the turning, or walk on into the new age.</li>
+<li id="reckoning-near-miss"><strong>Near miss: the Last Refuge.</strong> If the Reckoning’s decisive check fails by 1 or 2 and the die did not show a natural 1, the Adversary is broken but not ended. It flees to its Last Refuge, and the party must follow before it mends:
+<ul>
+<li>the Adversary gains a <a href="#holds">Hold</a>, and every character who took part loses 2 Doom (no save);</li>
+<li>the Ruin die is not reset: it keeps falling from where it stands, every 4 days and with each Setback;</li>
+<li>the Refuge is a place in the Reckoning’s footprint (the Narrator chooses, or roll a direction and 1d3 hexes). It needs no Fragments, and its Omen has already come;</li>
+<li>it has 2 tasks at Formidable (22), 3 encounters each, then the Adversary again as the Cause encounter;</li>
+<li>its decisive check is at Inconceivable (25), with completed tasks, the Cause and Supports counting as in any Ordeal, up to the three-step cap.</li>
+</ul>
+On a success the age turns, as on a Reckoning success. A failure of any size, or time running out, is a Reckoning failure: there is no second Refuge.</li>
+<li><strong>Failure:</strong> the Adversary’s grip closes. The age goes on dying. The road begins again from the Major band with a new Adversary rising from the old one’s ashes, and every Hold remains.</li>
+</ul>
+</section>
+
+<section id="unfallen-king-ordeals">
+<h2>The Unfallen King’s Ordeals</h2>
+<p>These are the Goal’s own Ordeals, rolled on 1d6 at each tier as set out in <a href="#building-the-road">Building the road</a>. Open an Ordeal only when it is rolled, and in Solo or Co-Op play read only what has been revealed (see <a href="oracles.html#keeping-the-road-secret">Keeping the Road Secret</a>). Every Ordeal here carries the <a href="#signature-taints">signature Taint</a> as well as its Cause’s own <a href="#taint">Taint</a>.</p>
+<h3 id="unfallen-king-minor">Minor Ordeals</h3>
+<p>Roll 1d6 when the characters need a Minor Ordeal (to reach 3rd Degree). The road uses 5 of these 6.</p>
+<details class="goal-ordeal" id="uk-minor-1">
+<summary><strong>1. The Life-Tithe of Wick</strong> <span class="goal-where">A farming hamlet</span></summary>
+<p><strong>Where:</strong> A farming hamlet.<br><strong>Trouble:</strong> The fields of Wick yield nothing, though the king’s tithe is paid each spring.<br><strong>Cause</strong> (hidden until its Fragment is found): The tithe is not grain but life, sealed in a reliquary the tax-gatherer carries to court.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Persuade the hamlet to refuse the tithe</td><td>Anima</td><td>The tax-gatherer and his guards</td><td><a href="#fragment-forms">Rumour</a>: a pedlar says every hamlet that pays the tithe grows old early</td></tr>
+<tr><td>Break the reliquary and return its life to the land</td><td>Spiritus</td><td>Hazard: the reliquary’s ward (Spiritus save, Average 13, or age 1d6 years)</td><td><a href="#fragment-forms">Relic</a>: a silver reliquary, warm and beating</td></tr>
+</tbody></table></div>
+<p><strong>Cause Fragment</strong> (<a href="#fragment-forms">Mark</a>): the king’s seal on the reliquary: a crown over a closed coffin.<br><strong>Omen:</strong> The oldest woman in Wick dies on tithe day, and the tax-gatherer smiles.<br><strong>Success:</strong> The reliquary breaks, and the fields of Wick green over within a week.</p>
+</details>
+<details class="goal-ordeal" id="uk-minor-2">
+<summary><strong>2. The Herald’s Feast</strong> <span class="goal-where">A hamlet on the king’s road</span></summary>
+<p><strong>Where:</strong> A hamlet on the king’s road.<br><strong>Trouble:</strong> A royal herald demands a feast for the king’s honour, and eats and drinks the hamlet bare.<br><strong>Cause</strong> (hidden until its Fragment is found): The herald is an Undying courtier, feeding the court through his belly.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Shame the herald before the hamlet</td><td>Anima</td><td>Witness: the reeve, who is terrified of offending the king</td><td><a href="#fragment-forms">Witness</a>: the cook, who has seen the herald eat a whole ox</td></tr>
+<tr><td>Drive the herald and his men out</td><td>Corpus</td><td>The herald’s escort</td><td><a href="#fragment-forms">Mark</a>: the herald’s plates are scraped to the metal</td></tr>
+</tbody></table></div>
+<p><strong>Cause Fragment</strong> (<a href="#fragment-forms">Vision</a>): the herald’s belly is a door, and behind it the king sits feasting.<br><strong>Omen:</strong> The hamlet’s last cow is slaughtered for the herald’s table.<br><strong>Success:</strong> The herald flees, and the hamlet keeps its winter stores.</p>
+</details>
+<details class="goal-ordeal" id="uk-minor-3">
+<summary><strong>3. The King’s Image</strong> <span class="goal-where">A village green</span></summary>
+<p><strong>Where:</strong> A village green.<br><strong>Trouble:</strong> The villagers kneel daily before a statue of the king and come away weaker.<br><strong>Cause</strong> (hidden until its Fragment is found): The statue drinks their life for the court.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Convince the villagers to stop kneeling</td><td>Anima</td><td>The village priest, a loyal subject</td><td><a href="#fragment-forms">Witness</a>: a child who will not kneel and is the only healthy one in the village</td></tr>
+<tr><td>Topple the statue</td><td>Corpus</td><td>Hazard: the statue fights back (falling stone, 1d6)</td><td><a href="#fragment-forms">Mark</a>: the statue’s knees are worn by the villagers’ kisses</td></tr>
+</tbody></table></div>
+<p><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>): a heart of red glass inside the statue.<br><strong>Omen:</strong> Three villagers die kneeling on the same morning.<br><strong>Success:</strong> The statue falls, and the village grows strong again.</p>
+</details>
+<details class="goal-ordeal" id="uk-minor-4">
+<summary><strong>4. The Firstborn</strong> <span class="goal-where">A hill hamlet</span></summary>
+<p><strong>Where:</strong> A hill hamlet.<br><strong>Trouble:</strong> The king’s men take every firstborn child for the king’s service, and none come back.<br><strong>Cause</strong> (hidden until its Fragment is found): The court physician uses their youth to keep the king young.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Hide the next firstborn from the king’s men</td><td>Anima</td><td>The king’s men, searching</td><td><a href="#fragment-forms">Witness</a>: a mother who has lost two children</td></tr>
+<tr><td>Ambush the king’s men and free the taken children</td><td>Corpus</td><td>The king’s men in force</td><td><a href="#fragment-forms">Mark</a>: a child’s bootprint beside the cart tracks</td></tr>
+</tbody></table></div>
+<p><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>): the physician’s order, signed with the crown over the coffin.<br><strong>Omen:</strong> A mother is beaten in the square for hiding her son.<br><strong>Success:</strong> The children come home, and the king’s men stop coming.</p>
+</details>
+<details class="goal-ordeal" id="uk-minor-5">
+<summary><strong>5. The Hermit’s Riddle</strong> <span class="goal-where">A hermitage in the hills</span></summary>
+<p><strong>Where:</strong> A hermitage in the hills.<br><strong>Trouble:</strong> The king’s hounds are hunting a hermit, and every village that shelters him burns.<br><strong>Cause</strong> (hidden until its Fragment is found): The hermit knows the riddle of where the king hid his death.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Protect the hermit from the hounds</td><td>Corpus</td><td>1d3 of the King’s hounds (use Hellhound at Might 0)</td><td><a href="#fragment-forms">Mark</a>: hound tracks that burn the grass</td></tr>
+<tr><td>Earn the hermit’s trust</td><td>Anima</td><td>Witness: the hermit, who tests you with a riddle</td><td><a href="#fragment-forms">Witness</a>: a shepherd who fed the hermit</td></tr>
+</tbody></table></div>
+<p><strong>Cause Fragment</strong> (<a href="#fragment-forms">Vision</a>): the riddle, spoken in your sleep: an oak on an island, and something inside something.<br><strong>Omen:</strong> A village burns in the night.<br><strong>Success:</strong> The hermit lives, and he tells you the first line of the king’s death.</p>
+</details>
+<details class="goal-ordeal" id="uk-minor-6">
+<summary><strong>6. The Old Soldier</strong> <span class="goal-where">A roadside inn</span></summary>
+<p><strong>Where:</strong> A roadside inn.<br><strong>Trouble:</strong> An old deserter drinks at the inn, and the king’s knights are coming for him.<br><strong>Cause</strong> (hidden until its Fragment is found): He saw the king die on a battlefield a hundred years ago, and rise again.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Get the old soldier’s story</td><td>Anima</td><td>The innkeeper, who wants the reward</td><td><a href="#fragment-forms">Rumour</a>: the inn’s drinkers say the old man is a hundred and twenty</td></tr>
+<tr><td>Defend the inn against the knights</td><td>Corpus</td><td>An Undying knight and his squires</td><td><a href="#fragment-forms">Mark</a>: the soldier’s scar, in the shape of a crown</td></tr>
+</tbody></table></div>
+<p><strong>Cause Fragment</strong> (<a href="#fragment-forms">Witness</a>): the soldier tells you where the king rose: under an oak.<br><strong>Omen:</strong> The knights’ horns sound at the edge of the wood.<br><strong>Success:</strong> The soldier lives, and dies peacefully a week later, having told what he knows.</p>
+</details>
+<h3 id="unfallen-king-moderate">Moderate Ordeals</h3>
+<p>Roll 1d6 when the characters need a Moderate Ordeal (to reach 5th Degree). The road uses all 6. The <a href="#favourite-lies">favourite lie</a> is one of each Ordeal’s False Fragments.</p>
+<details class="goal-ordeal" id="uk-moderate-1">
+<summary><strong>1. The Royal Progress</strong> <span class="goal-where">A market town</span></summary>
+<p><strong>Where:</strong> A market town; sites: the town gate, the market square, the lodging house.<br><strong>Trouble:</strong> The king’s progress is coming, and every town it passes is drained of life.<br><strong>Cause</strong> (hidden until its Fragment is found): The progress carries an Undying knight who feeds on the crowd.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Delay the progress at the gate</td><td>The town gate</td><td>Anima</td><td>The progress’s heralds; the town’s mayor, eager to please</td><td><a href="#fragment-forms">Witness</a>: a survivor of the last town the progress passed</td></tr>
+<tr><td>Break up the crowd before the knight feeds</td><td>The market square</td><td>Corpus</td><td>The crowd; the knight’s squires</td><td><a href="#fragment-forms">Mark</a>: the crowd’s shadows stretch towards the knight</td></tr>
+<tr><td>Break the knight’s bond to the king</td><td>The lodging house</td><td>Spiritus</td><td>The knight’s wards; his servants</td><td><a href="#fragment-forms">Relic</a>: the knight’s token, a ring with the crown over the coffin</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The Undying knight (Tier I).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Vision</a>): the knight is one of a hundred, all bound to the king.<br><strong>Omen:</strong> The progress’s banners appear on the hill above the town.<br><strong>Success:</strong> The progress turns back, and the town lives.</p>
+</details>
+<details class="goal-ordeal" id="uk-moderate-2">
+<summary><strong>2. The Tournament of Ashes</strong> <span class="goal-where">A city</span></summary>
+<p><strong>Where:</strong> A city; sites: the lists, the champions’ tents, the royal box.<br><strong>Trouble:</strong> The king’s tournament draws the bravest of the realm, and the winners are never seen again.<br><strong>Cause</strong> (hidden until its Fragment is found): The tournament’s master feeds the champions to the king.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Win your way to the final</td><td>The lists</td><td>Corpus</td><td>Other champions; a rigged joust</td><td><a href="#fragment-forms">Rumour</a>: last year’s winner was seen at court, aged sixty</td></tr>
+<tr><td>Warn the other champions</td><td>The champions’ tents</td><td>Anima</td><td>The master’s spies; a proud champion</td><td><a href="#fragment-forms">Witness</a>: a squire whose knight won last year</td></tr>
+<tr><td>Break the box’s binding</td><td>The royal box</td><td>Spiritus</td><td>The master’s guards; the box’s ward</td><td><a href="#fragment-forms">Mark</a>: the royal box’s throne is set over a well of ashes</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The tournament master (Tier I).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>): the tournament’s prize, a cup that drinks life.<br><strong>Omen:</strong> The final is announced for dawn.<br><strong>Success:</strong> The tournament ends, and the champions go home.</p>
+</details>
+<details class="goal-ordeal" id="uk-moderate-3">
+<summary><strong>3. The Court of Petitions</strong> <span class="goal-where">A city</span></summary>
+<p><strong>Where:</strong> A city; sites: the courthouse, the petitioners’ quarter, the judge’s chambers.<br><strong>Trouble:</strong> Those who petition the king’s court come away years older.<br><strong>Cause</strong> (hidden until its Fragment is found): An Undying judge who takes a year from every petition.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Warn the petitioners</td><td>The petitioners’ quarter</td><td>Anima</td><td>Lawyers; a desperate petitioner</td><td><a href="#fragment-forms">Witness</a>: a girl who aged ten years in a morning</td></tr>
+<tr><td>Disrupt the court</td><td>The courthouse</td><td>Corpus</td><td>Bailiffs; a riot</td><td><a href="#fragment-forms">Mark</a>: the courtroom’s floor is worn into a channel</td></tr>
+<tr><td>Find the judge’s stolen years</td><td>The judge’s chambers</td><td>Spiritus</td><td>The chambers’ wards; the judge’s clerk</td><td><a href="#fragment-forms">Relic</a>: a jar of years</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The Undying judge (Tier I).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Witness</a>): the judge’s clerk, who knows the judge was appointed a century ago.<br><strong>Omen:</strong> An old man dies in the dock.<br><strong>Success:</strong> The court closes, and the years return.</p>
+</details>
+<details class="goal-ordeal" id="uk-moderate-4">
+<summary><strong>4. The Leper Town</strong> <span class="goal-where">A walled town of the sick</span></summary>
+<p><strong>Where:</strong> A walled town of the sick; sites: the lazar house, the town walls, the physician’s house.<br><strong>Trouble:</strong> The sick of the realm are sent here, and none recover.<br><strong>Cause</strong> (hidden until its Fragment is found): The king’s physician drains them to keep the king alive.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Heal the sick</td><td>The lazar house</td><td>Spiritus</td><td>The sickness; the despair</td><td><a href="#fragment-forms">Witness</a>: a nun who has seen the physician’s carts</td></tr>
+<tr><td>Break the town’s walls so the sick can leave</td><td>The walls</td><td>Corpus</td><td>Guards; the walls</td><td><a href="#fragment-forms">Mark</a>: the walls are built to keep the sick in, not the world out</td></tr>
+<tr><td>Expose the physician</td><td>The physician’s house</td><td>Anima</td><td>His servants; his patients</td><td><a href="#fragment-forms">Relic</a>: the physician’s case of vials</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The physician (Tier I).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Vision</a>): the physician at the king’s bedside, pouring the vials into him.<br><strong>Omen:</strong> The physician’s carts arrive for the sick.<br><strong>Success:</strong> The sick go free, and some recover.</p>
+</details>
+<details class="goal-ordeal" id="uk-moderate-5">
+<summary><strong>5. The Granary of the Crown</strong> <span class="goal-where">A farming district</span></summary>
+<p><strong>Where:</strong> A farming district; sites: the royal granary, the villages, the steward’s manor.<br><strong>Trouble:</strong> The villages starve while the royal granary overflows.<br><strong>Cause</strong> (hidden until its Fragment is found): The royal steward hoards the grain to feed the king’s court.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Break into the granary</td><td>The granary</td><td>Corpus</td><td>Guards; the granary’s locks</td><td><a href="#fragment-forms">Mark</a>: the granary is full of rotting grain</td></tr>
+<tr><td>Distribute the grain fairly</td><td>The villages</td><td>Anima</td><td>Hungry mobs; a hoarding merchant</td><td><a href="#fragment-forms">Witness</a>: a villager who worked at the granary</td></tr>
+<tr><td>Break the steward’s bond to the king</td><td>The steward’s manor</td><td>Spiritus</td><td>The steward’s wards; his servants</td><td><a href="#fragment-forms">Relic</a>: the steward’s key to the court</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The steward (Tier I).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Rumour</a>): the steward has served three kings, and they are all the same king.<br><strong>Omen:</strong> A village starves to death in a single winter week.<br><strong>Success:</strong> The grain is shared, and the villages survive.</p>
+</details>
+<details class="goal-ordeal" id="uk-moderate-6">
+<summary><strong>6. The Mourning Bells</strong> <span class="goal-where">A town</span></summary>
+<p><strong>Where:</strong> A town; sites: the bell tower, the graveyard, the knight’s hall.<br><strong>Trouble:</strong> Mourning is forbidden by royal decree, and the dead are buried in silence.<br><strong>Cause</strong> (hidden until its Fragment is found): An Undying knight enforcing the decree, because grief weakens the king.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Convince the townsfolk to mourn openly</td><td>The town</td><td>Anima</td><td>The knight’s spies; the town’s fear</td><td><a href="#fragment-forms">Witness</a>: a widow who was whipped for weeping</td></tr>
+<tr><td>Ring the mourning bells</td><td>The bell tower</td><td>Corpus</td><td>Guards; the tower’s climb</td><td><a href="#fragment-forms">Mark</a>: the bells’ ropes have been cut</td></tr>
+<tr><td>Lay the unmourned dead</td><td>The graveyard</td><td>Spiritus</td><td>The restless dead; the knight’s ward</td><td><a href="#fragment-forms">Vision</a>: the dead, waiting for their mourning</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The Undying knight (Tier I).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>): the decree, signed by the king himself.<br><strong>Omen:</strong> A child is buried in silence.<br><strong>Success:</strong> The bells ring, the town mourns, and the king feels it.</p>
+</details>
+<h3 id="unfallen-king-major">Major Ordeals</h3>
+<p>Roll 1d6 when the characters need a Major Ordeal (to reach 9th Degree). The road uses all 6, plus 4 general Major Ordeals from the <a href="#ordeal-generator">Ordeal Generator</a>. Each Cause Fragment here is a <a href="#threads-and-the-heart">Thread</a> and reveals one Reckoning task.</p>
+<details class="goal-ordeal" id="uk-major-1">
+<summary><strong>1. The Isle of the Oak</strong> <span class="goal-where">A lake region</span></summary>
+<p><strong>Where:</strong> A lake region; sites: the lake towns, the ferry, the island, the oak.<br><strong>Trouble:</strong> The lake towns are ruled by a giant who guards the island.<br><strong>Cause</strong> (hidden until its Fragment is found): The Oak’s Guardian, a giant bound by the king.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Find a guide to the island</td><td>The lake towns</td><td>Anima</td><td>The giant’s spies; a frightened ferry-keeper; a Witness</td><td><a href="#fragment-forms">Rumour</a>: the island is never visited</td></tr>
+<tr><td>Cross the lake</td><td>The ferry</td><td>Corpus</td><td>Storms; lake beasts; the giant’s boats</td><td><a href="#fragment-forms">Mark</a>: the island’s shore is littered with bones</td></tr>
+<tr><td>Break the island’s ward</td><td>The island</td><td>Spiritus</td><td>Wards; the island’s spirits; a Temptation</td><td><a href="#fragment-forms">Vision</a>: the oak, and something buried beneath it</td></tr>
+<tr><td>Dig beneath the oak</td><td>The oak</td><td>Corpus</td><td>The oak’s roots; the giant’s hounds; the oak itself</td><td><a href="#fragment-forms">Relic</a>: the chest’s key</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The Oak’s Guardian (Tier II).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>, a Thread): the oak’s root, which holds the shape of the king’s death.<br><strong>Reckoning task revealed:</strong> Speak the shape of the king’s death, from the oak’s root, aloud in his hall.<br><strong>Omen:</strong> The lake freezes in midsummer.<br><strong>Success:</strong> The giant falls, and the lake towns are free.</p>
+</details>
+<details class="goal-ordeal" id="uk-major-2">
+<summary><strong>2. The Iron Chest</strong> <span class="goal-where">A mountain region</span></summary>
+<p><strong>Where:</strong> A mountain region; sites: the mining towns, the deep road, the vault, the chest.<br><strong>Trouble:</strong> The mountain’s mines have been seized by the king’s men, who dig for something.<br><strong>Cause</strong> (hidden until its Fragment is found): The Chest’s Warden, a Greater demon bound by the king.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Win the miners’ help</td><td>The mining towns</td><td>Anima</td><td>The king’s men; miners who will not talk; a Witness</td><td><a href="#fragment-forms">Witness</a>: a miner who saw the chest</td></tr>
+<tr><td>Travel the deep road</td><td>The deep road</td><td>Corpus</td><td>Collapses; deep beasts; the king’s men</td><td><a href="#fragment-forms">Mark</a>: the chest’s chains run through the rock</td></tr>
+<tr><td>Break the vault’s wards</td><td>The vault</td><td>Spiritus</td><td>Wards; the demon’s servants; a Temptation</td><td><a href="#fragment-forms">Vision</a>: the chest, and the hare within it</td></tr>
+<tr><td>Open the chest</td><td>The chest</td><td>Corpus</td><td>The chest’s traps; the demon’s fury; the chest’s chains</td><td><a href="#fragment-forms">Relic</a>: a lock of the chest</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The Chest’s Warden (Tier II).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>, a Thread): the iron chest itself, cold as death.<br><strong>Reckoning task revealed:</strong> Carry the iron chest through the king’s guard.<br><strong>Omen:</strong> The mountain shakes, and a mining town falls.<br><strong>Success:</strong> The mines are free, and the chest is open.</p>
+</details>
+<details class="goal-ordeal" id="uk-major-3">
+<summary><strong>3. The Hare of the Long Fields</strong> <span class="goal-where">A plains region</span></summary>
+<p><strong>Where:</strong> A plains region; sites: the farmsteads, the hunting grounds, the warren, the hare’s hill.<br><strong>Trouble:</strong> The King’s Hound hunts the plains, and the farmers flee.<br><strong>Cause</strong> (hidden until its Fragment is found): The King’s Hound, guarding the hare.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Shelter the farmers</td><td>The farmsteads</td><td>Anima</td><td>The hound’s pack; frightened farmers; a traitor</td><td><a href="#fragment-forms">Witness</a>: a farmer who saw a hare outrun the hound</td></tr>
+<tr><td>Survive the hound’s hunt</td><td>The hunting grounds</td><td>Corpus</td><td>The pack; the plains; the hound’s scent</td><td><a href="#fragment-forms">Mark</a>: the hare’s tracks, which glow</td></tr>
+<tr><td>Find the hare’s warren</td><td>The warren</td><td>Spiritus</td><td>The warren’s spirits; a ward; the hare’s tricks</td><td><a href="#fragment-forms">Vision</a>: the hare, with a duck in its belly</td></tr>
+<tr><td>Catch the hare</td><td>The hare’s hill</td><td>Corpus</td><td>The hare’s speed; the hound; the hill</td><td><a href="#fragment-forms">Relic</a>: the hare’s foot</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The King’s Hound (Tier II).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>, a Thread): the hare, caught and still.<br><strong>Reckoning task revealed:</strong> Loose the hare in the hall, where the king’s hounds will chase it.<br><strong>Omen:</strong> The hound’s howl is heard in every farmstead.<br><strong>Success:</strong> The hound falls, and the plains are safe.</p>
+</details>
+<details class="goal-ordeal" id="uk-major-4">
+<summary><strong>4. The Duck of the Black Lake</strong> <span class="goal-where">A fen region</span></summary>
+<p><strong>Where:</strong> A fen region; sites: the fen villages, the reed maze, the lake, the witch’s hut.<br><strong>Trouble:</strong> The fen’s waters are black, and its people are cursed.<br><strong>Cause</strong> (hidden until its Fragment is found): The Lake-Witch, the king’s ally, guarding the duck.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Lift the curse from the villages</td><td>The fen villages</td><td>Anima</td><td>The cursed; the witch’s spies; a Witness</td><td><a href="#fragment-forms">Witness</a>: a villager who saw a duck fly from the hare</td></tr>
+<tr><td>Navigate the maze</td><td>The reed maze</td><td>Corpus</td><td>The maze; the fen’s beasts; the witch’s traps</td><td><a href="#fragment-forms">Mark</a>: the duck’s feathers in the reeds</td></tr>
+<tr><td>Break the lake’s curse</td><td>The lake</td><td>Spiritus</td><td>The curse; the drowned; the witch’s ward</td><td><a href="#fragment-forms">Vision</a>: the duck, with an egg inside it</td></tr>
+<tr><td>Steal the duck</td><td>The witch’s hut</td><td>Corpus</td><td>The witch’s servants; her traps; the duck’s flight</td><td><a href="#fragment-forms">Relic</a>: the duck’s feather</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The Lake-Witch (Tier II).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>, a Thread): the duck, caught and still.<br><strong>Reckoning task revealed:</strong> Hold the court back while the duck is opened.<br><strong>Omen:</strong> The lake turns black overnight.<br><strong>Success:</strong> The curse lifts, and the lake clears.</p>
+</details>
+<details class="goal-ordeal" id="uk-major-5">
+<summary><strong>5. The Egg in the Rookery</strong> <span class="goal-where">A crag region</span></summary>
+<p><strong>Where:</strong> A crag region; sites: the crag villages, the cliffs, the rookery, the Queen’s tower.<br><strong>Trouble:</strong> The Queen of the Court feeds on the crag villages.<br><strong>Cause</strong> (hidden until its Fragment is found): The Queen, a vampire, guarding the egg.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Protect the villages from the Queen</td><td>The crag villages</td><td>Anima</td><td>The Queen’s thralls; the villagers’ fear; a Witness</td><td><a href="#fragment-forms">Witness</a>: a thrall who escaped</td></tr>
+<tr><td>Climb the cliffs</td><td>The cliffs</td><td>Corpus</td><td>The cliffs; the rooks; the Queen’s guards</td><td><a href="#fragment-forms">Mark</a>: the rookery’s nests are made of bones</td></tr>
+<tr><td>Break the rookery’s ward</td><td>The rookery</td><td>Spiritus</td><td>The ward; the rooks; a Temptation</td><td><a href="#fragment-forms">Vision</a>: the egg, with a needle inside it</td></tr>
+<tr><td>Take the egg from the Queen’s tower</td><td>The Queen’s tower</td><td>Corpus</td><td>Her servants; her traps; the Queen’s hunger</td><td><a href="#fragment-forms">Relic</a>: an eggshell</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The Queen of the Court (Tier II).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>, a Thread): the egg, whole and cold.<br><strong>Reckoning task revealed:</strong> Break the egg without breaking the needle.<br><strong>Omen:</strong> The rooks blacken the sky.<br><strong>Success:</strong> The Queen falls, and the villages are free.</p>
+</details>
+<details class="goal-ordeal" id="uk-major-6">
+<summary><strong>6. The Needle at the Palace</strong> <span class="goal-where">The capital region</span></summary>
+<p><strong>Where:</strong> The capital region; sites: the city, the palace gate, the throne room, the treasury.<br><strong>Trouble:</strong> The capital is a city of the half-dead, ruled by the Seneschal in the king’s name.<br><strong>Cause</strong> (hidden until its Fragment is found): The Seneschal, who guards the needle.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Task</th><th>Site</th><th>Attribute</th><th>Encounters</th><th>Fragment that reveals it</th></tr></thead><tbody>
+<tr><td>Raise the city against the Seneschal</td><td>The city</td><td>Anima</td><td>His spies; the half-dead; a Temptation</td><td><a href="#fragment-forms">Witness</a>: a courtier who wants to die</td></tr>
+<tr><td>Break into the palace</td><td>The palace gate</td><td>Corpus</td><td>The guards; the gate; the palace’s traps</td><td><a href="#fragment-forms">Mark</a>: the palace’s floors are worn by a century of the same footsteps</td></tr>
+<tr><td>Break the throne room’s ward</td><td>The throne room</td><td>Spiritus</td><td>The ward; the court; the king’s shadow</td><td><a href="#fragment-forms">Vision</a>: the needle, and the king’s death on its point</td></tr>
+<tr><td>Steal the needle</td><td>The treasury</td><td>Corpus</td><td>The treasury’s guards; its traps; the Seneschal</td><td><a href="#fragment-forms">Relic</a>: the needle’s case</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The Seneschal (Tier II).<br><strong>Cause Fragment</strong> (<a href="#fragment-forms">Relic</a>, a Thread): the needle, the king’s death itself.<br><strong>Reckoning task revealed:</strong> Drive the needle into the king’s heart.<br><strong>Omen:</strong> The city’s bells ring for a coronation that never comes.<br><strong>Success:</strong> The Seneschal falls, and the city wakes.</p>
+</details>
+<h3 id="unfallen-king-reckoning">The Reckoning: The King’s Death</h3>
+<p><strong>The Heart:</strong> A Vision of the king’s hall, its throne room heaped with a century of tribute, the king on his throne, young and beautiful and rotting underneath.</p>
+<p>Each of the six Major Ordeals’ Threads reveals one task below. The Reckoning uses the five tasks revealed by the Threads the party holds, plus one task per <a href="#holds">Hold</a>, all at <a href="Bleak-Forest-Core.html#bam-formidable">Formidable (22)</a>.</p>
+<div class="table-scroll"><table><thead><tr><th>Thread from</th><th>Attribute</th><th>Task</th></tr></thead><tbody>
+<tr><td><a href="#uk-major-1">Major 1, The Isle of the Oak</a></td><td>Spiritus</td><td>Speak the shape of the king’s death, from the oak’s root, aloud in his hall</td></tr>
+<tr><td><a href="#uk-major-2">Major 2, The Iron Chest</a></td><td>Corpus</td><td>Carry the iron chest through the king’s guard</td></tr>
+<tr><td><a href="#uk-major-3">Major 3, The Hare of the Long Fields</a></td><td>Corpus</td><td>Loose the hare in the hall, where the king’s hounds will chase it</td></tr>
+<tr><td><a href="#uk-major-4">Major 4, The Duck of the Black Lake</a></td><td>Anima</td><td>Hold the court back while the duck is opened</td></tr>
+<tr><td><a href="#uk-major-5">Major 5, The Egg in the Rookery</a></td><td>Spiritus</td><td>Break the egg without breaking the needle</td></tr>
+<tr><td><a href="#uk-major-6">Major 6, The Needle at the Palace</a></td><td>Corpus</td><td>Drive the needle into the king’s heart</td></tr>
+</tbody></table></div>
+<p><strong>Cause encounter:</strong> The Unfallen King (Tier III).<br><strong>Success:</strong> The king dies, a hundred years late. His court crumbles to dust around him, and the land breathes. The first rain in years falls on the fields.</p>
+</section>
+
+<section id="making-your-own-goal">
+<h2>Making Your Own Goal</h2>
+<p>The Unfallen King shows everything a Goal needs. To write your own, give it the same parts:</p>
+<ol type="1" class="indent">
+<li><strong>A premise:</strong> what holds the world in its death, and what the characters must do to end it.</li>
+<li><strong>An Adversary</strong> and the ranks who serve it: servants (Might 0), lieutenants (up to Tier I), champions (up to Tier II) and the Adversary itself (Tier III). Build them with <a href="adversary-servants.html">The Adversary’s Servants</a>.</li>
+<li><strong>A favourite lie, a signature Taint, six signature encounters</strong> and an extra effect for a failed Doom save.</li>
+<li><strong>Six Ordeals at each tier,</strong> built with the <a href="#ordeal-generator">Ordeal Generator</a> or written to fit: 2 tasks for Minor, 3 for Moderate and 4 for Major, each with its Fragment, plus a Cause, a Cause Fragment, an Omen and what success brings.</li>
+<li><strong>A Reckoning:</strong> one task for each Major Ordeal’s Thread, the Heart, and what ending the age looks like.</li>
+</ol>
+</section>
+    </main>
+
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+</script>
+
+
+    <script src="js/back-to-top.js"></script>
+</body>
+    </html>

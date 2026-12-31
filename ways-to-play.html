@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Ways to Play</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <style>
+        /* Page-specific additions; everything else comes from CSS/styles.css */
+        .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+        .table-scroll table { margin: 0; }
+        .chapter-title { margin-top: 3em; }
+        main ol li, main ul li { margin-bottom: 0.35em; }
+        main ul ul, main li > ol, main li > ul { margin-top: 0.35em; }
+        main h5 { font-size: 1.05em; margin: 1.2em 0 0.4em; }
+        main h6 { font-size: 0.95em; margin: 1em 0 0.3em; }
+        .roll-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1em; margin: 1em 0 2em; }
+        .roll-card h5, .roll-card h6 { margin-top: 0; }
+        .roll-card table { width: 100%; margin: 0; }
+        main section table td:first-child { white-space: normal; }
+    </style>
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+
+</head>
+<body>
+
+    <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Ways to Play</h3>
+        <ul>
+            <li><a href="#ways-intro">Choosing</a></li>
+            <li><a href="#lean-play">Lean Play</a></li>
+            <li><a href="#guided-play">Guided Play</a></li>
+            <li><a href="#optional-rules">Optional Rules by Section</a></li>
+            <li><a href="#solo-play">Solo Play</a></li>
+            <li><a href="#co-op-play">Co-Op Play</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html" aria-current="page">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+
+    <!-- MAIN BOOK PAGE -->
+    <main>
+        <div class="top-title">
+            <div class="crest">
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+                <h1>Bleak Forest</h1>
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            </div>
+            <h2>Core Rules: Ways to Play</h2>
+            <h2>Created by Johnathan L. Bingham</h2>
+        </div>
+  
+    <h1>Ways to Play</h1>
+    
+
+<section id="ways-intro">
+
+<p>The full rules can seem daunting when taken as a whole. They are written so that one book can accommodate three different modes of play: a party with a Narrator, a lone player with no Narrator at all, and everything between (Co-Op). Not every table needs every procedure. This page gathers the ways to trim the game to the table you have. None of these modifications change the core game mechanics; they only streamline play.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Option</th><th>For</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><a href="#lean-play">Lean Play</a></td><td>Any table</td><td>Switches off the subsystems that nothing else depends on.</td></tr>
+<tr><td><a href="#guided-play">Guided Play</a></td><td>A Narrator-led party</td><td>Replaces the game’s oracles with the Narrator’s judgment, but keeps the feel of the game intact.</td></tr>
+<tr><td><a href="#solo-play">Solo Play</a></td><td>One player, no Narrator</td><td>Keeps every oracle: they are the Narrator.</td></tr>
+<tr><td><a href="#co-op-play">Co-Op Play</a></td><td>Several players, no Narrator</td><td>Keeps every oracle, and shares the Narrator’s jobs around the table.</td></tr>
+</tbody></table></div>
+<div class="callout"><strong>Note:</strong> You can use Lean Play combined with either of the ways of playing. Make the game the way you want to play it.</div>
+</section>
+        <img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head"> 
+<section id="lean-play">
+<h2>Lean Play</h2>
+<p>The full rules give the Narrator a good deal to track. For a lighter
+game, you can switch off any of the subsystems below. Nothing else
+depends on them, so the rest of the game works exactly as written. Choose
+before play begins, and tell the players which are off.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Switch off</th>
+<th>Play it this way instead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="Terrain.html#Weather">Weather</a></td>
+<td>Make no weather rolls. Terrain alone sets travel speed and the Danger Die.</td>
+</tr>
+<tr>
+<td><a href="Equipment.html#durability">Item durability</a></td>
+<td>Weapons and armour never lose Durability. An item breaks only when the story calls for it, and the Narrator says so.</td>
+</tr>
+<tr>
+<td><a href="action&encounters.html#diminishing-returns">Mishap dice for extra actions</a></td>
+<td>Take one action per turn, with no pushing for more (unless a Skill or Focus allows for it). No Mishap or Misfire dice build up. A natural 1 still rolls on the <a href="mishaps-misfires.html#skill-mishap">Skill Mishap</a> table.</td>
+</tr>
+<tr>
+<td><a href="mishaps-misfires.html#corruption">The Corruption pool</a></td>
+<td>Apply a Magical Misfire’s immediate result only. It adds nothing lasting.</td>
+</tr>
+<tr>
+<td><a href="paths-arcane.html#components-by-availability">Named components</a></td>
+<td>Use Components by Availability: track only Common, Uncommon and Rare.</td>
+</tr>
+<tr>
+<td><a href="ordeals.html#red-herrings">Red herrings in Minor Ordeals</a></td>
+<td>Seed no False Fragments in Minor Ordeals. Moderate and Major Ordeals keep theirs. In the Ordeal Generator, ignore any False Fragment it seeds in a Minor Ordeal.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><strong>Always keep</strong> the core roll and
+Advantage, Vitality and Conditions, the Danger Die, Fragments and Omens,
+Doom and Boon, and the Fated Road. They are the game itself; lean play
+only trims what is not necessary for Narrator-guided play.</div>
+</section>
+          <img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head"> 
+<section id="guided-play">
+<h2>Guided Play</h2>
+<p>Many Bleak Forest subsystems are oracles: they answer questions that a solo player or unprepared Narrator would otherwise have to answer themselves. A Narrator at the table can replace any of these subsystems and oracles with their own judgment and lose nothing. The test for any subsystem is simple: <strong>If a subsystem works behind the scenes and is not player-facing, the Narrator may decide it. If the players watch it unfold, keep it: it is part of the feel of the Bleak Forest system.</strong></p>
+<h3 id="guided-drop">Let the Narrator decide</h3>
+<div class="table-scroll"><table>
+<thead><tr><th>Subsystem</th><th>In guided play</th></tr></thead>
+<tbody>
+<tr><td><a href="ordeals.html#fated-path-omen">Omen rolls</a></td><td>An event must still be Prepared. Then the Omen comes when the story is ready for it, not when a d6 says so.</td></tr>
+<tr><td><a href="Terrain.html#Weather">Weather rolls</a></td><td>Describe the weather when it matters and assign any effects as desired.</td></tr>
+<tr><td><a href="ordeals.html#setbacks-and-the-ruin-die">The Setback table</a> and the <a href="Danger-dice-and-encounter-tables.html#Special-Events">Wyrd die’s Special Events</a></td><td>Choose the Setback or Special Event that fits the scene. A Setback still lowers the <a href="ordeals.html#setbacks-and-the-ruin-die">Ruin die</a>.</td></tr>
+<tr><td><a href="action&encounters.html#parley">Reaction and disposition rolls</a></td><td>Play creatures as you see them. Keep the reaction roll only if you want to be surprised yourself.</td></tr>
+<tr><td>Fragment forms and <a href="Danger-dice-and-encounter-tables.html#encounter-tables">encounter tables</a></td><td>Use them, or the <a href="ordeals.html#ordeal-generator">Ordeal Generator</a>, to prepare between sessions rather than at the table.</td></tr>
+<tr><td><a href="ordeals.html#party-size">Party-size scaling</a></td><td>Judge it by eye.</td></tr>
+<tr><td><a href="DistanceMovementTime.html#the-league-and-the-travel-budget">The travel budget and terrain multipliers</a></td><td>Narrate travel in Watches and days.</td></tr>
+</tbody></table></div>
+<h3 id="guided-simplify">Simplify</h3>
+<ul>
+<li><strong><a href="Danger-dice-and-encounter-tables.html#Danger-Die">Danger Die</a>:</strong> roll it in the open: a growing pool of dice is part of the dread. For Explore, a single roll for the Watch can stand in for the four.</li>
+<li><strong><a href="DistanceMovementTime.html#distance-time-and-the-hex-hierarchy">Hex scales</a>:</strong> use the Overland map and Watches. Zoom in only for a site that matters.</li>
+<li><strong><a href="conditions-death.html#encumbered-cond">Inventory</a>:</strong> keep the slots, drop the load bands. Full is full.</li>
+<li><strong><a href="conditions-death.html#fatigue-cond">Fatigue</a>:</strong> only for forced marches, hunger and nights without rest.</li>
+<li><strong><a href="ordeals.html#red-herrings">Red herrings</a>:</strong> write False Fragments on purpose rather than seeding them by the rules. Let the players reason them out instead of rolling to test them, but keep Insight as their reward.</li>
+<li><strong><a href="#lean-play">Lean Play</a>:</strong> its five switch-offs suit guided play well.</li>
+</ul>
+<h3 id="guided-keep">Keep: this is the essence of the Bleak Forest</h3>
+<ul>
+<li><strong>The core roll and <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage/Disadvantage</a></strong>, including Advantage from completed tasks.</li>
+<li><strong><a href="doom-and-boon.html#doom">Doom &amp; Boon</a></strong>, and above all <a href="doom-and-boon.html#earning-boon">accepting trouble</a>. The Narrator offers the Adversaries lie or a character’s Complication; the player decides whether to take the Boon. That exchange is where the dread and the players’ agency meet.</li>
+<li><strong>The <a href="ordeals.html#the-fated-road">Fated Road</a>’s shape:</strong> the Goal, Ordeals, Fragments, Threads, Holds, the Heart and the Reckoning. Players feel it through what they find and what they lose.</li>
+<li><strong>The <a href="ordeals.html#setbacks-and-the-ruin-die">Ruin die</a>, keep it on the table where everyone can see it.</strong> A visible countdown does more than any description to build a sense of impending doom.</li>
+<li><strong>The <a href="ordeals.html#decisive-check">decisive check</a> and the <a href="ordeals.html#near-miss">near miss</a>.</strong> Everything in an Ordeal leads to one roll.</li>
+<li><strong><a href="conditions-death.html#minor-conditions">Conditions</a></strong>, not Vitality alone adds a cost with lasting impact. Being Maimed or Traumatised is what makes the Forest bite.</li>
+<li><strong><a href="identity-traits.html#complication-and-drive">Drive and Complication</a></strong>: each character’s handles for the Narrator to play off of to add dramatic elements for narrative effect. They are optional, but they give the Narrator the most to work with.</li>
+</ul>
+</section>
+          <img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head"> 
+<section id="optional-rules">
+<h2>Optional Rules by Section</h2>
+<p>These are the rules a Narrator-led table can drop or decide by judgment, gathered in one place. Each one is marked <strong>Optional</strong> where it appears in the rules. Two whole pages are optional too, and the sidebar lists them under <em>Optional in guided play</em>. Everything else under <em>Playing the Game</em> is considered a core element of the game.</p>
+<div class="table-scroll"><table>
+
+<thead>
+<tr>
+<th>Optional rule</th>
+<th>Where</th>
+<th>Without it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></td>
+<td>The Quick Chase and Detailed Pursuit</td>
+<td>Run a chase as a scene, by judgment.</td>
+</tr>
+<tr>
+<td><a href="forage-loot-tables.html">Forage and Loot tables</a></td>
+<td>The whole page</td>
+<td>Decide what is found, or roll on the tables between sessions.</td>
+</tr>
+<tr>
+<td><a href="ordeals.html#omen-timing">Omen Timing</a></td>
+<td>Ordeals</td>
+<td>An Ordeal must still be Prepared; the Omen comes when the story is ready.</td>
+</tr>
+<tr>
+<td><a href="Terrain.html#Weather">Weather</a></td>
+<td>Terrain, Weather, &amp; Danger</td>
+<td>Describe the weather when it matters, or switch it off (Lean Play).</td>
+</tr>
+<tr>
+<td><a href="ordeals.html#weather-on-the-day">Weather on the day</a></td>
+<td>Ordeals</td>
+<td>As Weather.</td>
+</tr>
+<tr>
+<td><a href="DistanceMovementTime.html#the-league-and-the-travel-budget">The League and the Travel Budget</a></td>
+<td>Distance, Movement, and Time</td>
+<td>Narrate travel in Watches and days.</td>
+</tr>
+<tr>
+<td><a href="Danger-dice-and-encounter-tables.html#Special-Events">Special Events</a></td>
+<td>Danger Die and Encounter Tables</td>
+<td>Choose the Special Event that fits the scene.</td>
+</tr>
+<tr>
+<td><a href="action&encounters.html#encounter-behaviour-table-by-demeanour-d20">Encounter Behaviour by Demeanour</a></td>
+<td>Actions, Encounters, &amp; Mishaps</td>
+<td>Play creatures as you see them.</td>
+</tr>
+<tr>
+<td><a href="action&encounters.html#diminishing-returns">Mishap dice for extra actions</a></td>
+<td>Actions, Encounters, &amp; Mishaps</td>
+<td>One action per turn (Lean Play) unless a Skill Focus allows for more. A natural 1 still rolls on the Skill Mishap table.</td>
+</tr>
+<tr>
+<td><a href="mishaps-misfires.html#the-corruption-pool">The Corruption Pool</a></td>
+<td>Actions, Encounters, &amp; Mishaps</td>
+<td>Apply a Magical Misfire’s immediate result only (Lean Play) and apply Fatigue instead of Corruption.</td>
+</tr>
+<tr>
+<td><a href="Equipment.html#durability">Durability</a></td>
+<td>Equipment</td>
+<td>Items break only when the story calls for it (Lean Play).</td>
+</tr>
+<tr>
+<td><a href="ordeals.html#setback-table">The Setback table</a></td>
+<td>Ordeals</td>
+<td>Choose the Setback that fits. A Setback still lowers the Ruin die.</td>
+</tr>
+<tr>
+<td><a href="ordeals.html#encounters-by-party-size">Encounters and enemies by party size</a></td>
+<td>Ordeals</td>
+<td>Judge it by eye.</td>
+</tr>
+<tr>
+<td><a href="ordeals.html#red-herrings">Red herrings in Minor Ordeals</a></td>
+<td>Ordeals</td>
+<td>Seed none in Minor Ordeals (Lean Play), or write them on purpose.</td>
+</tr>
+<tr>
+<td><a href="ordeals.html#deepening-taint">Deepening Taint</a></td>
+<td>Ordeals</td>
+<td>An optional rule for any table.</td>
+</tr>
+<tr>
+<td><a href="identity-traits.html">Identity Traits</a></td>
+<td>Identity Traits</td>
+<td>No Complication or Drive; trouble for Boon comes from the Adversary’s lie and Setbacks.</td>
+</tr>
+<tr>
+<td><a href="paths-arcane.html#components-by-availability">Components by Availability</a></td>
+<td>Paths Arcane</td>
+<td>Track components and herbs only as Common, Uncommon or Rare.</td>
+</tr>
+<tr>
+<td><a href="arcana.html#spell-duels">Spell Duels</a></td>
+<td>Arcana</td>
+<td>Each spell resolves on its own casting roll and saves; end another practitioner’s magic with Dispel.</td>
+</tr>
+</tbody>
+</table></div>
+
+</section>
+  <img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head"> 
+<section id="solo-play">
+<h2>Solo Play</h2>
+<p>A lone player keeps every oracle, because together they are the Narrator: Omen rolls, the Setback table, the Wyrd die, weather, reaction rolls, and the Fragment and encounter tables. The rules for one character are already built in:</p>
+<ul>
+<li><a href="ordeals.html#party-size">Party Size</a>: fewer encounters and enemies, and the character Leads every task.</li>
+<li><a href="ordeals.html#companions-as-seconds">Companions as Seconds</a>: Devoted Followers and Soul Bound animals <a href="ordeals.html#companions-as-seconds">support tasks</a> in place of other characters.</li>
+<li><a href="doom-and-boon.html#earning-boon">Accepting trouble</a>: a solo player takes it from Setbacks and Wyrd die results.</li>
+<li>The <a href="ordeals.html#ordeal-generator">Ordeal Generator</a> builds Ordeals off the road, and the <a href="dice-roller.html">Die Roller</a> does the rolling.</li>
+<li>The <a href="oracles.html">Oracles</a> answer every question no other rule covers: a yes or no oracle, meaning tables, people and Rumours.</li>
+<li><a href="oracles.html#keeping-the-road-secret">Keeping the Road Secret</a> shows how to read the Goal tables without spoiling them, and <a href="oracles.html#a-solo-session">A Solo Session</a> shows how a session runs.</li>
+</ul>
+
+</section>
+<section id="co-op-play">
+<h2>Co-Op Play</h2>
+<p>Co-Op Play is two or more players and no Narrator. Everything in Solo Play applies: the oracles run the world. The players share the Narrator’s jobs as follows.</p>
+<ul>
+<li><strong>The Keeper of the Road.</strong> One player holds the Goal tables and the Ordeal Generator, and reads out only what has been revealed (see <a href="oracles.html#keeping-the-road-secret">Keeping the Road Secret</a>). Pass the role to the next player at the start of each new Ordeal, so no one carries the secrets for long. The Keeper still plays their character, but never uses what they have read and not yet revealed.</li>
+<li><strong>Rolling the oracles.</strong> Whoever’s character is least involved in the scene rolls the oracle and the encounter tables, and describes what they show. That player also plays the people the characters meet in that scene.</li>
+<li><strong>Setting the likelihood.</strong> The player who rolls the yes or no oracle sets how likely a yes is. Anyone may object once; if the table disagrees, take the more likely of the two.</li>
+<li><strong>Deciding as a party.</strong> Talk it through, then the characters whose lives it risks decide. If the table is split, the Lead of the current task decides; outside a task, roll the oracle.</li>
+<li><strong>Accepting trouble.</strong> As in Solo Play, trouble comes from Setbacks and Wyrd die results. Any player may also offer trouble to another player’s character from that character’s Complication; the player decides whether to take the Boon (see <a href="doom-and-boon.html#earning-boon">Accepting trouble</a>).</li>
+<li><strong>Sharing the spotlight.</strong> Go round the table when choosing Watch actions, and give each character a task they Lead in every Ordeal where you can (see <a href="ordeals.html#party-size">Party Size</a>).</li>
+<li><strong>Safety still matters.</strong> Agree on lines, veils and a pause signal before play, just as with a Narrator.</li>
+</ul>
+<div class="example-box"><strong>Example:</strong> Three players start a Moderate Ordeal, and Sam becomes its Keeper. When the party questions a toll-keeper, Ana’s character is keeping watch outside (and thus the least involved in the current scene), so Ana acts as the toll-keeper and rolls his disposition, plays him, and rolls the yes or no oracle when the party asks whether he is lying. When the party finds the Ordeal’s second Fragment, Sam reads out that Fragment and nothing more, and notes it with a question mark, since it may be false.</div>
+</section>
+ </main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+
+// Close the menu after jumping to a section on this page (mobile)
+sidebar.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', closeSidebar);
+});
+</script>
+
+
+    <script src="js/back-to-top.js"></script>
+</body>
+</html>

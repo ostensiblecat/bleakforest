@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bleak Forest Engine: Identity Traits</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <style>
+        /* Page-specific additions; everything else comes from CSS/styles.css */
+        .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+        .table-scroll table { margin: 0; }
+        .chapter-title { margin-top: 3em; }
+        main ol li, main ul li { margin-bottom: 0.35em; }
+        main ul ul, main li > ol, main li > ul { margin-top: 0.35em; }
+        main h5 { font-size: 1.05em; margin: 1.2em 0 0.4em; }
+        main h6 { font-size: 0.95em; margin: 1em 0 0.3em; }
+        .roll-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1em; margin: 1em 0 2em; }
+        .roll-card h5, .roll-card h6 { margin-top: 0; }
+        .roll-card table { width: 100%; margin: 0; }
+    </style>
+    <script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+    <script src="js/section-highlight.js" defer></script>
+
+</head>
+<body>
+
+    <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Identity Traits</h3>
+        <ul>
+            <li><a href="#complication-and-drive">Complication and Drive</a></li>
+            <li><a href="#drives">Drives</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html" aria-current="page">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+
+    <!-- MAIN BOOK PAGE -->
+    <!-- MAIN BOOK PAGE -->
+    <main>
+        <div class="top-title">
+            <div class="crest">
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+                <h1>Bleak Forest</h1>
+                <img src="images/BFSigil3.png" alt="Sigil" class="title-sigil">
+            </div>
+            <h2>Character Options: Identity Traits</h2>
+            <h2>Created by Johnathan L. Bingham</h2>
+        </div>
+    <h1>Identity Traits</h1>
+        <p>Identity traits define your character beyond attributes and skills. They add drama with a small mechanical bite: a pull you struggle against, and a reason to keep going.</p>
+        <p><strong>Complications and Drives</strong> are inherent traits. Their effect is always Minor: +1 or −1 to a roll. A Complication triggers <strong>no more than once per scene</strong>; a Drive can be invoked whenever you have the Boon to spend on it.</p>
+<div class="callout"><strong>Optional rule.</strong> Identity traits are optional. Without Complications and Drives, trouble for <a href="doom-and-boon.html#earning-boon">Earning Boon</a> comes from the Adversary’s lie, Setbacks and Wyrd die results.</div>
+
+<section id="complication-and-drive">
+<h2 class="optional-rule" title="Optional rule: see Ways to Play">Complication and Drive</h2>
+<p>Every character has one Complication and one Drive. Roll 1d6 on each table below or choose.</p>
+<ul>
+<li><strong>Complication:</strong> a personal quality you struggle against. When it takes hold, you act on its pull and suffer <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Disadvantage</a> (−1) on the rolls it names.</li>
+<li><strong>Drive:</strong> what keeps you going through adversity. When you act directly in pursuit of it, you may spend 1 Boon Point for <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Advantage</a> (+1) on the roll.</li>
+</ul>
+
+<h3 id="triggering-a-complication">Triggering a Complication</h3>
+<p>A Complication triggers when the Narrator presents trouble that fits it, or when an Adversary deliberately presses on it. It triggers <strong>no more than once per scene</strong>. When it does, the player chooses one of three answers.</p>
+<ol>
+<li class="indent"><strong>Accept it.</strong> Act on the Complication’s pull before the Watch ends and take its penalty for the rest of the scene. Gain 1 Boon Point (see <a href="doom-and-boon.html#earning-boon">Earning Boon</a>; the session limit applies).</li>
+<li class="indent"><strong>Buy it off.</strong> Spend 1 <a href="doom-and-boon.html#spending-boon">Boon Point</a>. The moment passes: no penalty, no save and no Boon earned.</li>
+<li class="indent"><strong>Resist it.</strong> The Narrator may let the moment pass, or force a Spiritus save against a BAM! of <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a>.
+<ul>
+<li><strong class="indent">Failure:</strong> the Complication takes hold anyway. Act on its pull and take its penalty for the rest of the scene. You gain no Boon for failure.</li>
+<li><strong class="indent">Success:</strong> you master it this time. Gain Minor Advantage (+1) on the single roll named in the <em>When mastered</em> column, if you make it before the end of the next Watch.</li>
+</ul></li>
+</ol>
+<div class="callout">A scene ends when the situation changes: the fight is over, the party leaves, or the talk is done. In combat, a penalty that lasts the scene lasts until the encounter ends.<br>
+<strong>While Pressed.</strong> If your Doom is Pressed, a Complication you resist that takes hold anyway also costs 1 Boon Point. Accepting it still earns 1, and buying it off costs only its 1 (see <a href="doom-and-boon.html#doom-states">Doom states</a>).</div>
+
+<h3>Complications</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>d6</th>
+<th>Complication</th>
+<th>Its pull</th>
+<th>Penalty (−1 for the scene)</th>
+<th>When mastered (+1 once)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><p><strong>Apathy</strong></p><p>“Why does this matter?”</p></td>
+<td>Let the task at hand drop and leave it to someone else.</td>
+<td>You lose the next action for your turn and every subsequent Corpus Save for the scene is at Minor Disadvantage.</td>
+<td>Your next Corpus save is made at a Minor Advantage.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><p><strong>Grief</strong></p><p>“This loss is not survivable.”</p></td>
+<td>Overcome with an intense sense of loss.</td>
+<td>Retreat from the immediate situation and weep uncontrollably. You lose the next action for your turn, and Anima saves for the remainder of the scene are at a minor Disadvantage.</td>
+<td>Your next Anima save is made at a Minor Advantage.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><p><strong>Distrust</strong></p><p>“They will only let me down.”</p></td>
+<td>Your concentration is hindered by an overwhelming sense of distrust that your allies are acting in your best interest.</td>
+<td> Spiritus saves are at a Minor Disadvantage for the scene/task.</td>
+<td>Your next Spiritus save during the watch is made with Minor Advantage.</td>
+</tr>
+<tr>
+<td>4</td>
+<td><p><strong>Wrath</strong></p><p>“There was no other way.”</p></td>
+<td>Start or escalate violence where a peaceful resolution was available.</td>
+<td>Your perception is clouded with rage. All non-allied people's or creatures' dispositions are wary towards you. All Corpus Checks for the scene are at Minor Disadvantage.</td>
+<td>Your next Corpus check is made at Minor Advantage.</td>
+</tr>
+<tr>
+<td>5</td>
+<td><p><strong>Arrogance</strong></p><p>“They wouldn’t understand.”</p></td>
+<td>Rudely dismiss the need of one NPC or group.</td>
+<td>The disposition of the dismissed party becomes Wary toward you. Guile checks made for the scene are made at Minor Disadvantage.</td>
+<td>Your next Anima check is made at Minor Advantage.</td>
+</tr>
+<tr>
+<td>6</td>
+<td><p><strong>Greed</strong></p><p>“No one will miss it.”</p></td>
+<td>Avarice clouds your better judgement. Take something you should leave.</td>
+<td>Someone notices, and their disposition drops to wary. Spiritus checks for the remainder of the scene are made at Minor Disadvantage.</td>
+<td>Your next Anima check is made at Minor Advantage.</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+ <img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head">
+<section id="drives">
+<h2 class="optional-rule" title="Optional rule: see Ways to Play">Drives</h2>
+<p>Whenever you act directly in pursuit of your Drive, you may spend 1 Boon Point to gain <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Advantage</a> (+1) on that roll (see <a href="doom-and-boon.html#spending-boon">Spending Boon</a>). Say how the roll serves the Drive; the Narrator has the final word on whether it does or not (but be judicious).</p>
+<div class="callout">There is no limit on how often you invoke your Drive: Boon is the limit. It is scarce, and a Drive competes with every other use for it: a reroll, a cancelled Setback, a declared detail, buying off your Complication. Only one Minor Advantage counts on a roll, so a Drive never adds more than +1. Accepting your Complication is one way to earn the Boon your Drive spends.</div>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>d6</th>
+<th>Drive</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>Vengeance</strong></td><td>Someone wronged you, and they will answer for it.</td></tr>
+<tr><td>2</td><td><strong>Redemption</strong></td><td>You did something unforgivable and mean to earn forgiveness anyway.</td></tr>
+<tr><td>3</td><td><strong>Protection</strong></td><td>Someone depends on you surviving.</td></tr>
+<tr><td>4</td><td><strong>Knowledge</strong></td><td>There is a truth you must uncover, whatever it costs.</td></tr>
+<tr><td>5</td><td><strong>Freedom</strong></td><td>You will not be bound by debt, oath or chain again.</td></tr>
+<tr><td>6</td><td><strong>Homecoming</strong></td><td>Somewhere, someone is waiting for you to return.</td></tr>
+</tbody>
+</table></div>
+</section>
+ </main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+
+// Close the menu after jumping to a section on this page (mobile)
+sidebar.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', closeSidebar);
+});
+</script>
+
+
+    <script src="js/back-to-top.js"></script>
+</body>
+</html>

@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bleak Forest Engine: Alchemy</title>
+<link href="CSS/styles.css" rel="stylesheet"/>
+<script src="js/readable-font.js"></script>
+    <script src="js/site-search.js" defer></script>
+</head>
+<body>
+     <!-- TABLE CONTENTS SIDEBAR -->
+    <button class="hamburger" aria-label="Menu">
+    ☰
+    </button>
+   
+    <nav>
+        <button class="close-sidebar" aria-label="Close Menu">✕</button>
+        <img class="sidebar-logo" src="images/ocd-logo-small.png" alt="Ostensible Cat Logo">
+        <h3>Getting Started</h3>
+        <ul>
+            <li><a href="quick-start.html">Quick Start</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+        <h3>Alchemy</h3>
+        <ul>
+            <li><a href="#arcane-index">Alchemy Index</a></li>
+            <li><a href="#alchemy-overview">Alchemy</a></li>
+        </ul>
+        <h3>Core Rules</h3>
+        <ul>
+            <li><a href="Bleak-Forest-Core.html#introduction">Introduction</a></li>
+            <li><a href="Bleak-Forest-Core.html#core-mechanic">Core Mechanic</a></li>
+            <li><a href="Bleak-Forest-Core.html#succeed-with-style">Succeed with Style</a></li>
+            <li><a href="Bleak-Forest-Core.html#checks-and-saves">Checks and Saves</a></li>
+            <li><a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Advantage and Disadvantage</a></li>
+            <li><a href="ways-to-play.html">Ways to Play</a></li>
+        </ul>
+        <h3>Character Options</h3>
+        <ul>
+            <li><a href="character-creation.html">Character Creation</a></li>
+            <li><a href="attributes-might.html">Attributes &amp; Might</a></li>
+            <li><a href="skills.html">Skills &amp; Focus</a></li>
+            <li><a href="identity-traits.html">Identity Traits</a></li>
+            <li><a href="Equipment.html">Equipment</a></li>
+            <li><a href="Advancement.html">Advancement</a></li>
+        </ul>
+        <h3>Paths Arcane</h3>
+        <ul>
+            <li><a href="paths-arcane.html">The Arcane Framework</a></li>
+            <li><a href="alchemy.html" aria-current="page">Alchemy</a></li>
+            <li><a href="arcana.html">Arcana</a></li>
+            <li><a href="conjuration.html">Conjuration</a></li>
+            <li><a href="focus-objects.html">Focus Objects</a></li>
+            <li><a href="healing-arts.html">Healing Arts</a></li>
+            <li><a href="psionics.html">Psionics</a></li>
+            <li><a href="sigilcraft.html">Sigilcraft</a></li>
+        </ul>
+        <h3>Playing the Game</h3>
+        <ul>
+            <li class="nav-subhead">Essential</li>
+            <li><a href="order-of-play.html">Order of Play</a></li>
+            <li><a href="action&amp;encounters.html">Actions &amp; Encounters</a></li>
+            <li><a href="conditions-death.html">Conditions &amp; Death</a></li>
+            <li><a href="mishaps-misfires.html">Mishaps, Misfires, &amp; Corruption</a></li>
+            <li><a href="rest-and-recovery.html">Rest &amp; Recovery</a></li>
+            <li><a href="DistanceMovementTime.html">Distance, Movement, &amp; Time</a></li>
+            <li><a href="Terrain.html">Terrain, Weather, &amp; Danger</a></li>
+            <li><a href="Danger-dice-and-encounter-tables.html">Danger Die &amp; Encounter Tables</a></li>
+            <li><a href="doom-and-boon.html">Doom &amp; Boon</a></li>
+            <li><a href="creature-compendium.html">Creature Compendium</a></li>
+            <li class="nav-subhead">Optional in guided play</li>
+            <li><a href="Pursuit-and-Evade.html">Pursuit &amp; Evasion</a></li>
+            <li><a href="forage-loot-tables.html">Forage &amp; Loot</a></li>
+            <li><a href="oracles.html">Oracles</a></li>
+            <li><a href="ways-to-play.html#optional-rules">Optional Rules by Section</a></li>
+        </ul>
+        <h3>Campaign Play</h3>
+        <ul>
+            <li><a href="ordeals.html">Ordeals &amp; the Fated Road</a></li>
+            <li><a href="adversary-servants.html">The Adversary’s Servants</a></li>
+            <li><a href="settlements.html">Settlements, Trade, &amp; Hirelings</a></li>
+        </ul>
+        <h3>Tools</h3>
+        <ul>
+            <li><a href="dice-roller.html">Dice Roller</a></li>
+            <li><a href="character-generator.html">Character Generator</a></li>
+        </ul>
+        <h3>Site</h3>
+        <ul>
+            <li><a href="index.html">Back to the Main Site</a></li>
+            <li><a href="BFLicense-1.html">Bleak Forest Game Engine Open-ish License v1.0</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="downloads.html">Downloads</a></li>
+            <li><a href="credits.html">Credits</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+        <h3>Ostensible Cat</h3>
+        <ul>
+            <li><a href="about-me.html">About me &amp; the Game</a></li>
+            <li><a href="https://www.youtube.com/watch?v=BFqxut20Oxk">Bleak Forest on YouTube</a></li>
+            <li><a href="https://discord.gg/EZ2afvUhq">Bleak Forest on Discord</a></li>
+            <li><a href="https://www.drivethrurpg.com/en/publisher/4620/ostensible-cat-design">Ostensible Cat DriveThruRPG Store</a></li>
+            <li><a href="https://prints.format.com/shop/u/johnathanbinghamart/t-shirts">My Store: Prints &amp; T-Shirts!</a></li>
+            <li><a href="https://substack.com/@johnathanlbingham">Ostensible Cat SubStack</a></li>
+            <li><a href="https://www.instagram.com/johnathanlbingham/">Ostensible Cat Instagram</a></li>
+            <li><a href="https://ko-fi.com/ostensiblecat">Stock Art on Ko-Fi (Tips Are Appreciated)</a></li>
+        </ul>
+        <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
+        <div class="sidebar-copyright">
+            © Ostensible Cat Games 2026<br>
+            by Johnathan L. Bingham
+        </div>
+    </nav>
+<div class="sidebar-overlay"></div>
+
+<!-- MAIN BOOK PAGE -->
+<main>
+<div class="top-title">
+<div class="crest">
+<img alt="Sigil" class="title-sigil" src="images/BFSigil3.png"/>
+<h1>Bleak Forest</h1>
+<img alt="Sigil" class="title-sigil" src="images/BFSigil3.png"/>
+</div>
+<h2>Paths Arcane: Alchemy</h2>
+<h2>Created by Johnathan L. Bingham</h2>
+</div>
+<img alt="Necromancer" class="coming-soon" src="images/Haruspisy spell.png"/>
+<section aria-labelledby="alchemy-index-title" class="reference-index" id="arcane-index"><h2 id="alchemy-index-title">Alchemy Index</h2><div class="reference-index-grid"><div class="reference-index-group"><h3><a href="#alchemy-overview">Alchemy</a></h3><ul><li><a href="#alchemy-overview">Alchemy</a></li><li><a href="#alchemical-products">Alchemical Products</a></li></ul></div><div class="reference-index-group"><h3>1st Order Formulae</h3><ul><li><a href="#alchemy-acid-burn">Acid Burn</a></li><li><a href="#alchemy-minor-transformation-elixir">Minor Transformation Elixir</a></li><li><a href="#alchemy-oil-of-enervation">Oil of Enervation</a></li><li><a href="#alchemy-potion-of-invigoration">Potion of Invigoration</a></li><li><a href="#alchemy-restorative-balm">Restorative Balm</a></li><li><a href="#alchemy-vigour-draught">Vigour Draught</a></li></ul></div><div class="reference-index-group"><h3>2nd Order Formulae</h3><ul><li><a href="#alchemy-alchemists-fire">Alchemist’s Fire</a></li><li><a href="#alchemy-draught-of-fortitude">Draught of Fortitude</a></li><li><a href="#alchemy-night-eyes-potion">Night Eyes Potion</a></li><li><a href="#alchemy-oil-of-armoured-skin">Oil of Armoured Skin</a></li><li><a href="#alchemy-quickening-salve">Quickening Salve</a></li><li><a href="#alchemy-transmutation-potion">Transmutation Potion</a></li><li><a href="#alchemy-veiled-eyes-potion">Veiled Eyes Potion</a></li></ul></div><div class="reference-index-group"><h3>3rd Order Formulae</h3><ul><li><a href="#alchemy-distillation-of-shadows">Distillation of Shadows</a></li><li><a href="#alchemy-elixir-of-arcane-sight">Elixir of Arcane Sight</a></li><li><a href="#alchemy-elixir-of-elements">Elixir of Elements</a></li><li><a href="#alchemy-major-transformation-elixir">Major Transformation Elixir</a></li><li><a href="#alchemy-oil-of-petrification">Oil of Petrification</a></li><li><a href="#alchemy-philosophers-tincture">Philosopher’s Tincture</a></li></ul></div></div></section>
+
+<h1>Alchemy</h1>
+
+<section id="alchemy-overview">
+<p>Alchemists use their skills to boost allies, weaken enemies, change
+bodies, and produce offensive and defensive capabilities to augment the
+consumer. They make potions, oils, elixirs, powders, and salves that can
+give benefits, cause harm, or change things in different ways.</p>
+<div class="example-box"><strong>Known formulae:</strong> you start with 1st Order formulae equal to your Focus rank + 1, and learn more in play, of any Order, by copying them into your Grimoire or through training. Higher Orders are harder and riskier, but never forbidden. See <a href="paths-arcane.html#known-workings">Known Workings</a>.</div>
+<div class="callout"><strong>Optional:</strong> with <a href="paths-arcane.html#components-by-availability">Components by Availability</a>, a formula needs only components of the listed availability (Common, Uncommon or Rare), not the named ones.</div>
+
+<p>To make alchemical items, an Alchemist needs the right ingredients
+ <a href="paths-arcane.html#components">(see Components tables)</a> and must pass an Occultism check against the
+item’s <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> (the Alchemy Focus grants Advantage), spend the crafting
+time to prepare it, and finally imbue the product with their own
+Vitality to activate it. Most alchemical products are drunk or applied
+to the skin. Some, like Alchemist’s Fire or Acid, can be thrown up to
+Near range (25 m). Healing Herbs <a href="healing-arts.html#herb-compendium">(see Herb Compendium)</a> are not
+alchemical ingredients and can only be used in recipes if specifically
+listed as both a herb and a component.</p>
+<div class="callout">Stacking brews: drinking a second alchemical item before the first
+has expired risks a Magical Misfire (see The Alchemist in Playing the
+Game).</div>
+<div class="example-box">
+<p><strong>EXAMPLE: Crafting an Alchemical Item</strong></p>
+<p>Elan (Spiritus +0, Occultism Skilled +2, Alchemy Competent)
+brews a Quickening Salve (2nd Order, Difficult 16). They have Claw
+(Common), Mercury (Uncommon) and a Magic Feather (Uncommon), and spend 2
+Watches in camp. Competent Alchemy gives <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a>, so the
+target drops one step to <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>.</p>
+<p><strong>Roll:</strong> d20 + 0 (Spiritus) + 2 (Occultism) vs. 13. Result: 9 +
+2 = 11. Failure. The components are spoiled, no Vitality is spent, and
+they roll on the Magical Misfire table. They must find more before
+trying again.</p>
+<p>Next attempt, with fresh components: 15 + 2 = 17. Success. They pay 4
+Vitality and the salve is ready. Used in combat, it grants one extra
+action per round and half again the movement rate for 1d6 rounds, then a
+Corpus save (Average 13) or 1 Fatigue marker.</p>
+</div>
+<div id="alchemical-products"><h2>Alchemical Products</h2></div>
+<p>Alchemists’ products are one of the following categories:</p>
+<ul>
+<li id="alchemy-elixir"><strong>Elixir:</strong> a thick, tarry liquid (requires a sap or
+tar base). Can be applied over an area. Can be thrown if in a vial up to
+Near range (25 m)</li>
+<li id="alchemy-oil"><strong>Oil:</strong> a viscous fluid suspension (requires an oil
+base). Can be applied topically, ingested, spread over an area, or
+thrown if in a vial</li>
+<li id="alchemy-potion"><strong>Potion:</strong> a liquid suspension (requires a liquid
+base such as water, wine, or blood). Usually ingested but can be applied
+over an object or area. Can be sprayed from a container up to Near range
+(25 m) or thrown in a vial up to Near Range.</li>
+<li id="alchemy-powder"><strong>Powder:</strong> a fine dusty substance (requires a dry
+solid base ground into a powder). Can be used to coat an object or area.
+Can be thrown at Close range (3 m) or further if blown by wind (up to
+Near range until dispersed)</li>
+<li id="alchemy-salt"><strong>Salt:</strong> a crystalline substance coarser than
+powder (requires a salt base). Can be spread over an object, creature or
+area. Can be thrown at Close range (3 m) or further if blown by wind (up
+to Near range until dispersed)</li>
+<li id="alchemy-salve"><strong>Salve:</strong> a fatty spreadable compound (requires a
+lipid base such as tallow or wax). Can be applied topically to a
+creature or object. Cannot be thrown.</li>
+</ul>
+<p>The following circles define the difficulty of crafting certain
+alchemical items:</p>
+<h3>1st Order</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Item Name</th>
+<th>BAM!</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1</td>
+<td>Acid Burn</td>
+<td rowspan="6"><a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></td>
+</tr>
+<tr class="centered-column">
+<td>2</td>
+<td>Restorative Balm</td>
+</tr>
+<tr class="centered-column">
+<td>3</td>
+<td>Oil of Enervation</td>
+</tr>
+<tr class="centered-column">
+<td>4</td>
+<td>Potion of Invigoration</td>
+</tr>
+<tr class="centered-column">
+<td>5</td>
+<td>Vigour Draught</td>
+</tr>
+<tr class="centered-column">
+<td>6</td>
+<td>Minor Transformation Elixir</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2nd Order</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Die Roll (d20)</th>
+<th>Item Name</th>
+<th>BAM!</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1–3</td>
+<td>Alchemist's Fire</td>
+<td rowspan="7"><a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></td>
+</tr>
+<tr class="centered-column">
+<td>4–6</td>
+<td>Draught of Fortitude</td>
+</tr>
+<tr class="centered-column">
+<td>7–9</td>
+<td>Night Eyes Potion</td>
+</tr>
+<tr class="centered-column">
+<td>10–11</td>
+<td>Oil of Armoured Skin</td>
+</tr>
+<tr class="centered-column">
+<td>12–14</td>
+<td>Quickening Salve</td>
+</tr>
+<tr class="centered-column">
+<td>15–17</td>
+<td>Veiled Eyes Potion</td>
+</tr>
+<tr class="centered-column">
+<td>18–20</td>
+<td>Transmutation Potion</td>
+</tr>
+</tbody>
+</table></div>
+<h3>3rd Order</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Die Roll (d6)</th>
+<th>Item Name</th>
+<th>BAM!</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td>1</td>
+<td>Distillation of Shadows</td>
+<td rowspan="6"><a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></td>
+</tr>
+<tr class="centered-column">
+<td>2</td>
+<td>Elixir of Elements</td>
+</tr>
+<tr class="centered-column">
+<td>3</td>
+<td>Elixir of Arcane Sight</td>
+</tr>
+<tr class="centered-column">
+<td>4</td>
+<td>Oil of Petrification</td>
+</tr>
+<tr class="centered-column">
+<td>5</td>
+<td>Philosopher's Tincture</td>
+</tr>
+<tr class="centered-column">
+<td>6</td>
+<td>Major Transformation Elixir</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="alchemy-acid-burn">Acid Burn</h3>
+<ul>
+<li><em><strong><a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a>:</strong></em> <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></li>
+<li><em><strong>Duration:</strong></em> 3 <a href="DistanceMovementTime.html#time-round">rounds</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-near">Near (25 m)</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-potion">Potion</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Acid</a> (C) and <a href="paths-arcane.html#components">Lamp Oil</a> (C)</li>
+<li><em><strong>Damage/Effect:</strong></em> 1D2 points of damage per round (3 rounds) to an item’s <a href="Equipment.html#durability">durability</a>. If armour is reduced to zero durability before 3 rounds, then 2 points of Vitality per round for the remaining duration (max 3 rounds). If no armour is worn, then this does 1d2 Vitality damage per round for 3 rounds.</li>
+</ul>
+<h3 id="alchemy-alchemists-fire">Alchemist’s Fire</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></li>
+<li><em><strong>Duration:</strong></em> 1d6+1 <a href="DistanceMovementTime.html#time-round">rounds</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-near">Near (25 m)</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-elixir">Elixir</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Bane Tree Sap</a> (UC), <a href="paths-arcane.html#components">Phosphorus</a> (UC), and <a href="paths-arcane.html#components">Tallow</a> (C) (all consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> Creates a flaming gel that does 1d3 points of damage per round and cannot be doused with water. Only smothering in dirt or with a blanket can stanch the effects after 2 rounds.</li>
+</ul>
+<h3 id="alchemy-distillation-of-shadows">Distillation of Shadows</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></li>
+<li><em><strong>Duration:</strong></em> 1 <a href="DistanceMovementTime.html#time-watch">watch</a> (4 hours)</li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-elixir">Elixir</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Shadow Essence</a> (R), <a href="paths-arcane.html#components">Ectoplasm</a> (UC), <a href="paths-arcane.html#components">Grave Dust</a> (C), and <a href="paths-arcane.html#components">Ashes</a> (C) (all consumed)</li>
+<li><em><strong>Effect:</strong></em> You become a creature of shadow for the duration. You gain <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Extreme Advantage</a> on all stealth checks and cannot be perceived by mundane sight in anything less than full daylight. You become intangible and cannot touch or be touched by anyone. You may move through gaps large enough for smoke (cracks under doors, through keyholes, etc.). You cannot attack while intangible. You may end the effect at will as a free action; if you make a melee attack in the same round, that attack deals +1d6 cold damage as shadow-chill (bypassing armour but not magic) and the effect ends. Sunlight or strong magical light (Light spell) suppresses the effect for 1d3 rounds. You cast no shadow while under this effect, which is immediately noticeable to observant creatures.</li>
+</ul>
+<h3 id="alchemy-draught-of-fortitude">Draught of Fortitude</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></li>
+<li><em><strong>Duration:</strong></em> 1 <a href="DistanceMovementTime.html#time-watch">Watch</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a> or Touch</li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-potion">Potion</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Bone</a> (C), <a href="paths-arcane.html#components">Iron</a> (C), and <a href="paths-arcane.html#components">Pother Berry</a> (UC) (all consumed)</li>
+<li><em><strong>Effect:</strong></em> The drinker gains +2 <a href="Equipment.html#armour">Armour rating</a> (stacks with existing armour) against all physical attacks for the duration and ignores the first Minor or Moderate Condition inflicted during this time (after which the effects of the potion are expended). Multiple draughts do not stack; subsequent draughts extend the duration only. Once the effect ends, make a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> (<a href="Bleak-Forest-Core.html#bam-average">Average 13</a>) or gain 1 <a href="conditions-death.html#fatigue-cond">Fatigue</a> immediately.</li>
+</ul>
+<h3 id="alchemy-elixir-of-arcane-sight">Elixir of Arcane Sight</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></li>
+<li><em><strong>Duration:</strong></em> 1 <a href="DistanceMovementTime.html#time-watch">watch</a> (4 hours)</li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-elixir">Elixir</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Lambent Moth Wings</a> (UC), <a href="paths-arcane.html#components">Magic Blood</a> (UC), <a href="paths-arcane.html#components">Tree Resin</a> (C) and <a href="paths-arcane.html#components">Shimmer flower Pollen</a> (R) (all consumed)</li>
+<li><em><strong>Effect:</strong></em> Your sight reveals every active working as a coloured aura out to <a href="DistanceMovementTime.html#range-far">Far range (100 m)</a>. Each discipline has its own hue: Alchemy amber, Arcana silver-blue, Conjuration deep red, Healing Arts gold, Psionics violet and Sigilcraft green. Hidden or invisible glyphs, wards, runes, brands and other sigils show clearly, as do magical traps. Your eyes glow with shifting colours that cannot be concealed. Within <a href="DistanceMovementTime.html#range-near">Near range (25 m)</a> the sight goes deeper:</li>
+<li><em><strong>Read the working:</strong></em> You can name any working you see, its Order, and roughly how long it has left. Once per dose, you can follow its thread back to whoever cast or holds it, learning their direction and rough distance.</li>
+<li><em><strong>See through magic:</strong></em> Illusions show as faint outlines. You see invisible beings, possessing spirits and creatures in a magically changed form (including anyone under a Transformation Elixir) as they truly are, and a summoned or bound creature shows the chain to its master. Mundane disguise, ordinary darkness and secret doors are beyond it; that is the work of the Psionic power <a href="psionics.html#psionic-true-sight">True Sight</a>.</li>
+<li><em><strong>Forewarned:</strong></em> <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Advantage</a> on saves against any working whose aura you see before it reaches you, and <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a> on checks to disarm, dispel or avoid a sigil or magical trap you can see.</li>
+<li><em><strong>Reading the Taint:</strong></em> The <a href="ordeals.html#taint">Taint</a> of an Ordeal’s Cause shows as a stain in an aura. Once per dose, you can test one Fragment that carries magic for truth without a check, as if you had spent a Boon.</li>
+<li><em><strong>Dazzled:</strong></em> When a 3rd Order working takes effect within Near range, its light floods your sight: <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Disadvantage</a> on sight-based checks until the end of your next round.</li>
+</ul>
+<h3 id="alchemy-elixir-of-elements">Elixir of Elements</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></li>
+<li><em><strong>Duration:</strong></em> 1 <a href="DistanceMovementTime.html#time-watch">watch</a> (4 hours)</li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-elixir">Elixir</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Mandrake Root</a> (UC), <a href="paths-arcane.html#components">Elemental Salts</a> (Air, Earth, Fire, or Water) (R), <a href="paths-arcane.html#components">Tree Resin</a> (C), and <a href="paths-arcane.html#components">Magic Blood</a> (all consumed)</li>
+<li><em><strong>Effect:</strong></em> You adopt the physical form of a creature of the chosen element. Your Attributes, Vitality and attacks do not change. You gain only the elemental’s <strong>Elemental Form</strong> (immunity to damage from that element) and its way of moving: Air flies (Flight II), Earth ignores difficult terrain, Fire ignites flammable objects you touch, Water swims at full speed and breathes water. You do not gain the elemental’s Might, Intangibility, Toughness, special attacks or other traits (see <a href="creature-compendium.html">Creature Compendium</a>). The change is visible and obvious. You remain in the new form for the duration of the potion. You retain all memories, skills, and mental faculties.</li>
+</ul>
+<h3 id="alchemy-night-eyes-potion">Night Eyes Potion</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-watch">Watches</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a> or <a href="DistanceMovementTime.html#range-near">Near</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-potion">Potion</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Lambent Moth Wings</a> (UC), <a href="paths-arcane.html#components">Spring Water</a> (C), and <a href="paths-arcane.html#components">Glow Worm</a> (C) (all consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> The drinker sees clearly in total darkness, including magical darkness, to <a href="DistanceMovementTime.html#range-far">Far range (100 m)</a>, and perceives shapes and movement beyond. Unlike the Night Eyes spell, anyone can drink it, and one flask can be shared between two drinkers (each gets half the duration, rounded up).</li>
+</ul>
+<h3 id="alchemy-vigour-draught">Vigour Draught</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-round">Rounds</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a> or Touch</li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-potion">Potion</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Mushroom/Toadstool</a> (C) and <a href="paths-arcane.html#components">Wine</a> (C)</li>
+<li><em><strong>Damage/Effect:</strong></em> <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a> on all <a href="Bleak-Forest-Core.html#saves">Corpus saves</a> for the duration. Multiple draughts do not stack; later draughts extend the duration only. When the effect expires, make a Corpus save (<a href="Bleak-Forest-Core.html#bam-average">Average 13</a>) or gain 1 <a href="conditions-death.html#fatigue-cond">Fatigue marker</a>.</li>
+</ul>
+<h3 id="alchemy-restorative-balm">Restorative Balm</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></li>
+<li><em><strong>Duration:</strong></em> Instantaneous</li>
+<li><em><strong>Range:</strong></em> Touch</li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-salve">Salve</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Tallow</a> (C) and <a href="paths-arcane.html#components">Moss</a> (C) (both consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> Rubbed into aching muscles, the balm removes 1 <a href="conditions-death.html#fatigue-cond">Fatigue marker</a> and ends the <a href="conditions-death.html#exhausted-cond">Exhausted</a> condition. It heals no Vitality and removes no other condition; that is the work of the Healing Arts.</li>
+</ul>
+<h3 id="alchemy-oil-of-enervation">Oil of Enervation</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-round">Rounds</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-near">Near (25 m)</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-oil">Oil</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Venom</a> (C) and <a href="paths-arcane.html#components">Olive Oil</a> (C) (both consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> Reduce Corpus by 1 point per draught (with impacts on saves and vigour for the duration). Multiple draughts do not stack. Subsequent draughts extend the duration only.</li>
+</ul>
+<h3 id="alchemy-potion-of-invigoration">Potion of Invigoration</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-round">Rounds</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-potion">Potion</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Spring Water</a> and <a href="paths-arcane.html#components">Mushroom/Toadstool</a> (both consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> Increase one Attribute Stat by 1 point per draught for the duration (Choose Stat at consumption). Cannot raise an Attribute above 18. Multiple draughts do not stack for a stat, only the highest active bonus applies. Subsequent draughts extend the duration only.</li>
+</ul>
+<h3 id="alchemy-oil-of-petrification">Oil of Petrification</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></li>
+<li><em><strong>Duration:</strong></em> Progressive onset (see below)</li>
+<li><em><strong>Range:</strong></em> Touch or thrown at <a href="DistanceMovementTime.html#range-near">Near range (25 m)</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-oil">Oil</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Iron shavings</a> (C), <a href="paths-arcane.html#components">Lamp Oil</a> (C), <a href="paths-arcane.html#components">Ectoplasm</a> (UC) and <a href="paths-arcane.html#components">Earth Salts</a> (R) (all consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> Applied to or thrown at a target, this oil begins to harden exposed skin and tissue. Round 1: the target makes a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> (<a href="Bleak-Forest-Core.html#bam-challenging">Challenging 19</a>) or gains the <a href="conditions-death.html#slowed-cond">Slowed</a> condition (movement halved, one action per round). Round 2: on a failed save, the target is <a href="conditions-death.html#restrained-or-held-cond">Restrained</a> (cannot move). Round 3: on a failed save, the target is <a href="conditions-death.html#petrified-cond">Petrified</a> (fully immobile, Armour 6 but cannot act) for 1d6 watches. Each round the target may attempt a new Corpus save (<a href="Bleak-Forest-Core.html#bam-challenging">Challenging 19</a>) to halt progression at their current stage. The <a href="healing-arts.html#healing-restoration">Restoration healing power</a> ends the effect immediately.</li>
+</ul>
+<h3 id="alchemy-philosophers-tincture">Philosopher’s Tincture</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></li>
+<li><em><strong>Duration:</strong></em> Permanent</li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-potion">Potion</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Gold Coin</a>, <a href="paths-arcane.html#components">Dragon Blood</a>, <a href="paths-arcane.html#components">Mandrake Root</a>, and <a href="paths-arcane.html#components">Phosphorus</a> (all consumed)</li>
+<li><em><strong>Effect:</strong></em> The pinnacle of the alchemical arts. Permanently raise one Attribute (Corpus, Anima, or Spiritus) by 1 point, to a maximum of 18. No Attribute may be raised above 18 by this tincture. The increase is permanent and survives Recursion. On a failed crafting check, all components are destroyed and no Vitality is spent. This is not a recipe to attempt lightly.</li>
+<li><em><strong>Once per band:</strong></em> Only one tincture can take effect for each character in each <a href="Advancement.html#bands-and-gates">Degree band</a> (1st–3rd, 4th–5th and 6th–9th Degree). A second tincture drunk in the same band always fails: it raises nothing and is wasted. The body also rebels against it: make a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> (<a href="Bleak-Forest-Core.html#bam-challenging">Challenging 19</a>) or add 1d6 to your <a href="mishaps-misfires.html#the-corruption-pool">Corruption Pool</a>. The second dose fails whether the save succeeds or not.</li>
+</ul>
+<h3 id="alchemy-quickening-salve">Quickening Salve</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-round">rounds</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a> or <a href="DistanceMovementTime.html#range-close">Close</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-salve">Salve</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Claw</a>, <a href="paths-arcane.html#components">Mercury</a>, and <a href="paths-arcane.html#components">magic feather</a> (all consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> You gain one extra action per round (attack, move, or cast a cantrip only) and your movement rate increases by half. The extra action adds no Mishap or Misfire die under Diminishing Returns. Multiple doses do not grant more actions; later doses extend the duration only. When the effect ends, make a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> (<a href="Bleak-Forest-Core.html#bam-average">Average 13</a>) or gain 1 <a href="conditions-death.html#fatigue-cond">Fatigue marker</a>.</li>
+</ul>
+<h3 id="alchemy-oil-of-armoured-skin">Oil of Armoured Skin</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></li>
+<li><em><strong>Duration:</strong></em> 1 <a href="DistanceMovementTime.html#time-watch">watch</a> (4 hours)</li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-oil">Oil</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Iron shavings</a> (C), <a href="paths-arcane.html#components">Life’s Blood</a> (C) and <a href="paths-arcane.html#components">Bane Tree Sap</a> (UC) (all consumed upon use)</li>
+<li><em><strong>Damage/Effect:</strong></em> Your skin hardens like bark for the duration: +2 <a href="Equipment.html#armour">Armour rating</a> against physical attacks, and you ignore the first <a href="conditions-death.html#condition-bloodied">Bloodied</a> condition inflicted on you. While the oil lasts, Wiles checks to move silently are at <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Disadvantage</a>.</li>
+</ul>
+<h3 id="alchemy-major-transformation-elixir">Major Transformation Elixir</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-watch">watches</a> (4–24 hours)</li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-elixir">Elixir</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Dragon’s Blood</a> (R), <a href="paths-arcane.html#components">Mandrake Root</a> (UC), <a href="paths-arcane.html#components">Fae Dust</a> (UC) and <a href="paths-arcane.html#components">Fur/Pelt</a> (C) (all consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> You assume the physical form of an animal medium size category (Choose or roll: 1 = boar, 2 = large bat, 3 = large cat, 4 = giant rat, 5 = spider, 6 = wolf). Your Attributes do not change, but your physical capabilities match your new form (swim if frog, fly if bird, etc.). You retain your own memories and skills. Clothing and carried items do not transform. The form lasts for the duration or until you choose to end it. You can speak while in animal form.</li>
+</ul>
+<h3 id="alchemy-minor-transformation-elixir">Minor Transformation Elixir</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-tick">Ticks</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a></li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-elixir">Elixir</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Mandrake Root</a> and <a href="paths-arcane.html#components">Fae Dust</a> (consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> You assume the physical form of an animal small size category (Choose or roll: 1 = cat, 2 = fox, 3 = owl, 4 = raven, 5 = serpent, 6 = toad). Your Attributes do not change, but your physical capabilities match your new form (swim if frog, fly if bird, etc.). You retain your own memories and skills. Clothing and carried items do not transform. The form lasts for the duration or until you choose to end it. You cannot speak while in animal form.</li>
+</ul>
+<h3 id="alchemy-transmutation-potion">Transmutation Potion</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-watch">watches</a> (4–24 hours)</li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a> or Touch</li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-potion">Potion</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Mandrake Root</a>, <a href="paths-arcane.html#components">Spider Venom</a>, and <a href="paths-arcane.html#components">Frog/Toad Skin</a> (all consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> The drinker’s body subtly changes for the duration. Choose one: gain a minor physical trait (claws deal 1d3 damage, gills allow water breathing, eyes grant low-light vision). The change is obvious to observers.</li>
+<li><em><strong>Overdose:</strong></em> The body can only bend so far. On a third dose before your next <a href="rest-and-recovery.html">Full Rest</a>, make a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> (<a href="Bleak-Forest-Core.html#bam-challenging">Challenging 19</a>). On a failure, the most recent change becomes permanent and you are <strong>Marked</strong>.</li>
+<li><em><strong>Marked:</strong></em> The permanent trait keeps working, but your body is visibly wrong. You have <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Minor Disadvantage</a> on Influence and Guile checks with anyone who can see the change. In a settlement whose folk are wary of strangers, your <a href="settlements.html#standing">Standing</a> starts one step lower. The <a href="healing-arts.html#healing-restoration">Restoration healing power</a> removes the change and the mark, as does a Philosopher’s Tincture spent on it instead of an Attribute.</li>
+</ul>
+<h3 id="alchemy-veiled-eyes-potion">Veiled Eyes Potion</h3>
+<ul>
+<li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></li>
+<li><em><strong>Duration:</strong></em> 6 <a href="DistanceMovementTime.html#time-round">rounds</a></li>
+<li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a> or Touch</li>
+<li><em><strong>Type:</strong></em> <a href="#alchemy-potion">Potion</a></li>
+<li><em><strong>Alchemical Components:</strong></em> <a href="paths-arcane.html#components">Lambent Moth Wings</a>, <a href="paths-arcane.html#components">Spring Water</a>, and <a href="paths-arcane.html#components">Lichen</a> (all consumed)</li>
+<li><em><strong>Damage/Effect:</strong></em> Allows you to see hidden or invisible objects. This effect lasts 6 rounds per draught</li>
+</ul>
+</section>
+</main>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('nav');
+const overlay = document.querySelector('.sidebar-overlay');
+const closeBtn = document.querySelector('.close-sidebar');
+
+function openSidebar() {
+    sidebar.classList.add('open');
+    overlay.classList.add('active');
+}
+
+function closeSidebar() {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+hamburger.addEventListener('click', openSidebar);
+closeBtn.addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+
+// Close the menu after jumping to a section on this page (mobile)
+sidebar.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', closeSidebar);
+});
+</script>
+    <script src="js/back-to-top.js"></script>
+   
+</body>
+</html>
